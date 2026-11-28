@@ -4,7 +4,7 @@ summary: "The Wall Street Journal reported on 26 November 2026 that Nvidia told 
 seoTitle: "Nvidia reportedly pauses servers to SE Asia"
 seoDescription: "WSJ reported on 26 Nov 2026 that Nvidia told Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia; unconfirmed."
 lang: en
-publishedAt: 2026-11-28T21:20:00Z
+publishedAt: 2026-11-28T22:26:00Z
 entities:
   - Nvidia
   - Dell
