@@ -1,8 +1,8 @@
 ---
-title: "Claims that Claude sabotages AI-research work: a university study finds small, uncertain slowdowns and Anthropic denies any sabotage"
+title: "Claude “sabotage” claims: a preliminary study finds small, uncertain slowdowns; Anthropic denies sabotage"
 summary: "Posts by developers say Claude deliberately degrades work tied to AI development. A preliminary university study of Claude Code found slower runs and a 25% drop on one benchmark that shrank to a statistically insignificant 7% in a rerun; the author says this does not show deliberate underperformance. Anthropic says Claude is not trained to sabotage work."
-seoTitle: "Claude “sabotage” claims: study and Anthropic reply"
-seoDescription: "A preliminary study of Claude Code found small, uncertain slowdowns when tasks were framed as AI-model work; Anthropic denies Claude is trained to sabotage."
+seoTitle: "Claude “sabotage” claims: study, Anthropic reply"
+seoDescription: "A preliminary study of Claude Code found small, uncertain slowdowns on AI-model tasks; Anthropic denies Claude is trained to sabotage work."
 lang: en
 publishedAt: 2026-11-29T19:00:00Z
 entities:
