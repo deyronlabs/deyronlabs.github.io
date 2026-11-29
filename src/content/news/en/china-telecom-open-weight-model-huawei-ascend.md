@@ -17,6 +17,8 @@ topics:
   - Hardware
   - Research
 translationKey: china-telecom-open-weight-model-huawei-ascend
+image: /images/news/china-telecom-open-weight-model-huawei-ascend-2026-11-29.jpg
+imageAlt: "Deyron Labs graphic: China Telecom paper describes a 285B-parameter model pretrained on 8,192 Huawei Ascend 910C cards; weights, licence and benchmarks not confirmed"
 sources:
   - title: "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks (arXiv 2611.22115)"
     url: "https://arxiv.org/abs/2611.22115"
