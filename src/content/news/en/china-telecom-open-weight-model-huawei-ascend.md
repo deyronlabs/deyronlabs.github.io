@@ -4,7 +4,7 @@ summary: "A paper from China Telecom's Xingchen AGI Lab, posted to arXiv on 17 N
 seoTitle: "China Telecom Xing 4: 285B model on Ascend"
 seoDescription: "China Telecom's arXiv paper (17 Nov 2026) describes a 285B model pretrained on 8,192 Huawei Ascend 910C cards; weights and licence unconfirmed."
 lang: en
-publishedAt: 2026-11-29T18:15:00Z
+publishedAt: 2026-11-29T18:19:00Z
 entities:
   - China Telecom
   - Xingchen AGI Lab
