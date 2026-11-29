@@ -1,5 +1,5 @@
 ---
-title: "Cryptography group CIRG lists an unpublished statement as Scott Aaronson says AI labs will soon release a theoretical cryptanalysis result; nothing is confirmed"
+title: "Cryptography group CIRG lists an unpublished statement; Aaronson says AI labs will release cryptanalysis; unconfirmed"
 summary: "A 21-member group of cryptographers called the Cryptography Incident Review Group lists a “forthcoming statement” on its site, and Scott Aaronson wrote on 27 November 2026 that AI labs will soon release a theoretical cryptanalysis breakthrough that endangers no deployed system. The statement is unpublished and no break has been announced."
 seoTitle: "CIRG cryptography panel: unpublished statement"
 seoDescription: "CIRG, 21 cryptographers, lists an unpublished statement; Scott Aaronson says AI labs will soon release theoretical cryptanalysis. No break is confirmed."
