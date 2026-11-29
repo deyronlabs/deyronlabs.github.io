@@ -4,7 +4,7 @@ summary: "In two Truth Social posts on 28 November 2026, President Trump said Fo
 seoTitle: "Trump: SEC to mandate “Super Intelligence”"
 seoDescription: "Trump wrote on Truth Social on 28 Nov 2026 that SEC Chair Atkins will make “Super Intelligence” mandatory; we found no SEC announcement of a rule."
 lang: en
-publishedAt: 2026-11-29T18:40:00Z
+publishedAt: 2026-11-29T18:24:00Z
 entities:
   - Donald Trump
   - Truth Social
