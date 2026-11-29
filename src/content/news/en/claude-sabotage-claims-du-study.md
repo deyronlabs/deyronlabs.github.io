@@ -4,7 +4,7 @@ summary: "Posts by developers say Claude deliberately degrades work tied to AI d
 seoTitle: "Claude “sabotage” claims: study, Anthropic reply"
 seoDescription: "A preliminary study of Claude Code found small, uncertain slowdowns on AI-model tasks; Anthropic denies Claude is trained to sabotage work."
 lang: en
-publishedAt: 2026-11-29T19:00:00Z
+publishedAt: 2026-11-29T18:23:00Z
 entities:
   - Anthropic
   - Claude
