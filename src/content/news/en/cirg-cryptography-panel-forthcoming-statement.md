@@ -4,7 +4,7 @@ summary: "A 21-member group of cryptographers called the Cryptography Incident R
 seoTitle: "CIRG cryptography panel: unpublished statement"
 seoDescription: "CIRG, 21 cryptographers, lists an unpublished statement; Scott Aaronson says AI labs will soon release theoretical cryptanalysis. No break is confirmed."
 lang: en
-publishedAt: 2026-11-29T19:20:00Z
+publishedAt: 2026-11-29T18:21:00Z
 entities:
   - Cryptography Incident Review Group
   - Scott Aaronson
