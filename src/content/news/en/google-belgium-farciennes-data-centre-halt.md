@@ -2,7 +2,7 @@
 title: "Google halts construction of its AI data centre at Farciennes, Belgium, after Walloon authorities cite a missing permit"
 summary: "Google confirmed to POLITICO on 29 November 2026 that it has halted works at its data centre site in Farciennes, near Charleroi, Belgium, following direction from local authorities in a dispute over a water-related permit. Google says it holds other valid permits; a Council of State hearing is set for 7 January."
 seoTitle: "Google halts Belgian data centre at Farciennes"
-seoDescription: "Google said on 29 Nov 2026 it halted works at its Farciennes data centre in Belgium after Walloon authorities raised a permit problem; a hearing is set for 7 January."
+seoDescription: "Google said on 29 Nov 2026 it halted works at its Farciennes data centre in Belgium after local authorities raised a permit issue."
 lang: en
 publishedAt: 2026-11-29T18:15:00Z
 entities:
