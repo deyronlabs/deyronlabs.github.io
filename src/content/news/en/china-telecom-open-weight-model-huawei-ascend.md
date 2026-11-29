@@ -2,7 +2,7 @@
 title: "China Telecom paper describes a 285B-parameter Xing 4 model pretrained on 8,192 Huawei Ascend 910C cards"
 summary: "A paper from China Telecom's Xingchen AGI Lab, posted to arXiv on 17 November 2026, describes pretraining a 285-billion-parameter model on 8,192 Huawei Ascend 910C cards. The South China Morning Post reported it on 29 November; weights, licence and benchmarks are not confirmed."
 seoTitle: "China Telecom Xing 4: 285B model on Ascend"
-seoDescription: "China Telecom's arXiv paper (17 Nov 2026) describes a 285B-parameter model pretrained on 8,192 Huawei Ascend 910C cards; weights and licence are unconfirmed."
+seoDescription: "China Telecom's arXiv paper (17 Nov 2026) describes a 285B model pretrained on 8,192 Huawei Ascend 910C cards; weights and licence unconfirmed."
 lang: en
 publishedAt: 2026-11-29T18:15:00Z
 entities:
