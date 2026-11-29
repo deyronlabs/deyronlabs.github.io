@@ -4,7 +4,7 @@ summary: "Google confirmed to POLITICO on 29 November 2026 that it has halted wo
 seoTitle: "Google halts Belgian data centre at Farciennes"
 seoDescription: "Google said on 29 Nov 2026 it halted works at its Farciennes data centre in Belgium after local authorities raised a permit issue."
 lang: en
-publishedAt: 2026-11-29T18:15:00Z
+publishedAt: 2026-11-29T18:20:00Z
 entities:
   - Google
   - POLITICO
