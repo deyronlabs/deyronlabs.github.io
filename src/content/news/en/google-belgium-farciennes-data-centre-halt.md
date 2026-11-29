@@ -15,6 +15,8 @@ topics:
   - Policy
   - Hardware
 translationKey: google-belgium-farciennes-data-centre-halt
+image: /images/news/google-belgium-farciennes-data-centre-halt-2026-11-29.jpg
+imageAlt: "Deyron Labs graphic: Google halts its Farciennes data centre in Belgium after Walloon authorities cite a permit problem; Council of State hearing on 7 January"
 sources:
   - title: "Google halts Belgian data center construction amid permit dispute"
     url: "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/"
