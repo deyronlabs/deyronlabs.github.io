@@ -1,7 +1,7 @@
 ---
-title: "Trump writes on Truth Social that “Super Intelligence” should replace “AI” and says SEC Chair Atkins will make the term mandatory"
+title: "Trump posts that SEC Chair Atkins will make “Super Intelligence” mandatory in place of “AI”"
 summary: "In two Truth Social posts on 28 November 2026, President Trump said Fox News and the Wall Street Journal should say “Super Intelligence” instead of “Artificial Intelligence”, and that SEC Chairman Paul Atkins “will soon be making that term mandatory”. We found no SEC announcement of such a rule. We read the posts through an independent archive."
-seoTitle: "Trump: SEC to make “Super Intelligence” mandatory"
+seoTitle: "Trump: SEC to mandate “Super Intelligence”"
 seoDescription: "Trump wrote on Truth Social on 28 Nov 2026 that SEC Chair Atkins will make “Super Intelligence” mandatory; we found no SEC announcement of a rule."
 lang: en
 publishedAt: 2026-11-29T18:40:00Z
