@@ -4,7 +4,7 @@ summary: "On 30 November 2026 NVIDIA announced expanded national security and ex
 seoTitle: "NVIDIA expands export-control compliance"
 seoDescription: "NVIDIA said on 30 Nov 2026 it will require Fleet Intelligence for non-US neoclouds and add a Chief Compliance Officer and Chief Security Officer."
 lang: en
-publishedAt: 2026-12-01T18:50:00Z
+publishedAt: 2026-12-01T11:32:00Z
 entities:
   - NVIDIA
   - Fleet Intelligence
