@@ -4,7 +4,7 @@ summary: "SpaceXSI announced on 30 November 2026 that Cursor is now Grok Build. 
 seoTitle: "Cursor is now Grok Build (SpaceXSI)"
 seoDescription: "SpaceXSI says Cursor is now Grok Build; from 7 December 2026, @Cursor mentions in Slack, GitHub, Linear and Jira become @Build."
 lang: en
-publishedAt: 2026-12-01T02:35:00Z
+publishedAt: 2026-12-01T03:01:00Z
 entities:
   - SpaceXSI
   - SpaceX
