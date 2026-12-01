@@ -4,8 +4,7 @@ summary: "On 30 November 2026 Anthropic released four lattice-cryptography paper
 seoTitle: "Anthropic quantum lattice attack: ML-KEM, ML-DSA"
 seoDescription: "Anthropic published four lattice papers on 30 Nov 2026, incl. a quantum algorithm; Anthropic and CIRG say it is not practical against ML-KEM or ML-DSA."
 lang: en
-publishedAt: 2026-12-01T19:30:00Z
-updatedAt: 2026-12-01T21:30:00Z
+publishedAt: 2026-12-01T11:32:00Z
 entities:
   - Anthropic
   - Claude
@@ -17,6 +16,7 @@ topics:
   - Research
   - Security
 translationKey: anthropic-lattice-quantum-algorithm-four-papers
+video: "https://www.youtube.com/shorts/9BiglIn4gN4"
 image: /images/news/anthropic-lattice-quantum-algorithm-four-papers-2026-12-01.jpg
 imageAlt: "Deyron Labs graphic: Anthropic publishes four lattice-cryptography papers on 30 November 2026; quantum algorithm for module lattices; CIRG calls it galactic and not practical against ML-KEM and ML-DSA; no classical attack improved"
 sources:
