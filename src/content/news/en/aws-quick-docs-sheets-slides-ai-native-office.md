@@ -4,7 +4,7 @@ summary: "Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slide
 seoTitle: "AWS Quick Docs, Sheets, Slides announced"
 seoDescription: "AWS announced Quick Docs, Sheets and Slides on 30 Nov 2026: AI-native office tools, with Docs in preview in December and the rest in January 2027."
 lang: en
-publishedAt: 2026-12-01T07:30:00Z
+publishedAt: 2026-12-01T06:59:00Z
 entities:
   - Amazon Web Services
   - AWS Quick
