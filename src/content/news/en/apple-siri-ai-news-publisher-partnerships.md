@@ -4,7 +4,7 @@ summary: "On 30 November 2026 Apple announced commercial partnerships with more 
 seoTitle: "Apple signs news publishers for Siri AI"
 seoDescription: "Apple announced on 30 Nov 2026 deals with publishers incl. AP, BBC and CNN for Siri AI answers with source links; unavailable in the EU."
 lang: en
-publishedAt: 2026-12-01T18:40:00Z
+publishedAt: 2026-12-01T11:32:00Z
 entities:
   - Apple
   - Siri AI
