@@ -4,7 +4,7 @@ summary: "In a November 2026 essay, Anthropic CEO Dario Amodei says the company 
 seoTitle: "Anthropic pauses frontier model releases"
 seoDescription: "Dario Amodei says Anthropic paused general release of new frontier models and delayed next-model pretraining by at least six weeks."
 lang: en
-publishedAt: 2026-12-01T02:30:00Z
+publishedAt: 2026-12-01T03:01:00Z
 entities:
   - Anthropic
   - Dario Amodei
@@ -40,6 +40,8 @@ sources:
     url: "https://www.anthropic.com/responsible-scaling-policy"
     publisher: "Anthropic (page last updated 14 August 2026)"
     primary: false
+video: https://youtube.com/shorts/daSOZoQfNVM
+videoPublishedAt: 2026-12-01T03:01:00Z
 ---
 
 ## What happened
