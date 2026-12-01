@@ -13,7 +13,7 @@ entities:
 topics:
   - Models
   - Open-weight
-  - Europe
+  - Embeddings
 translationKey: mistral-multimodal-embed-clipstral-open-weights
 image: /images/news/mistral-multimodal-embed-clipstral-2026-12-01.jpg
 imageAlt: "Deyron Labs graphic: Mistral Multimodal Embed (Clipstral), 1.24B parameters, Apache 2.0, image retrieval 80.2 mean R@1 and video retrieval 64.0 as reported by Mistral"
