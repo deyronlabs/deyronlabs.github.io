@@ -4,7 +4,7 @@ summary: "NVIDIA announced on 30 November 2026 that it and partners will build A
 seoTitle: "NVIDIA Israel AI factories: 200,000+ GPUs"
 seoDescription: "NVIDIA and partners announced AI factories in Israel on 30 Nov 2026: over 200,000 Blackwell and Rubin GPUs, built in phases through 2030."
 lang: en
-publishedAt: 2026-12-01T07:45:00Z
+publishedAt: 2026-12-01T07:01:00Z
 entities:
   - NVIDIA
   - Nebius
