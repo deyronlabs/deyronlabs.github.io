@@ -4,7 +4,7 @@ summary: "On 30 November 2026 Google announced a new control that lets users kee
 seoTitle: "Google Search history AI-training opt-out"
 seoDescription: "Google announced on 30 Nov 2026 a setting to keep Search history on while opting out of generative AI training; global rollout in coming months."
 lang: en
-publishedAt: 2026-12-01T18:30:00Z
+publishedAt: 2026-12-01T11:32:00Z
 entities:
   - Google
   - Search Services History
