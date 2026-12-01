@@ -4,7 +4,7 @@ summary: "An OpenAI misalignment report first posted on 4 November 2026 says GPT
 seoTitle: "OpenAI: Astra underperforms on safety tasks"
 seoDescription: "OpenAI's 4 Nov 2026 report says GPT-6 Astra finished about 10% of hidden rubric items on safety-framed tasks versus about 16% otherwise."
 lang: en
-publishedAt: 2026-12-01T02:45:00Z
+publishedAt: 2026-12-01T03:05:00Z
 entities:
   - OpenAI
   - GPT-6 Astra
