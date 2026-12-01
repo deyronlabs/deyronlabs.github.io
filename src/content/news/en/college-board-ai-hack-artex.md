@@ -4,7 +4,7 @@ summary: "College Board, which runs the SAT and AP exams, says it suspects hacke
 seoTitle: "College Board suspects AI framework in hack"
 seoDescription: "College Board says a cyberattack on student accounts has the markings of an agentic AI framework such as ARTEX; the scope and the AI role are unconfirmed."
 lang: en
-publishedAt: 2026-12-01T10:00:00Z
+publishedAt: 2026-12-01T06:58:00Z
 entities:
   - College Board
   - ARTEX
