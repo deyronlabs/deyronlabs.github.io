@@ -4,7 +4,7 @@ summary: "The Allen Institute for AI (Ai2) released Olmicro on 30 November 2026:
 seoTitle: "Ai2 Olmicro: open 275M to 2.7B models"
 seoDescription: "Ai2 released Olmicro on 30 Nov 2026: five open hybrid models from 275M to 2.7B parameters with data, code and 1,707 checkpoints."
 lang: en
-publishedAt: 2026-12-01T02:40:00Z
+publishedAt: 2026-12-01T03:02:00Z
 entities:
   - Ai2
   - Allen Institute for AI
