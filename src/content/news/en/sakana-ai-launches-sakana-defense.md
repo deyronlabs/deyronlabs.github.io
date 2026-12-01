@@ -4,7 +4,7 @@ summary: "Sakana AI announced on 30 November 2026 that it established Sakana Def
 seoTitle: "Sakana AI launches Sakana Defense unit"
 seoDescription: "Sakana AI said on 30 Nov 2026 it set up Sakana Defense K.K. on 27 Nov for defense and intelligence work with Japan's defense ministry."
 lang: en
-publishedAt: 2026-12-01T02:55:00Z
+publishedAt: 2026-12-01T03:04:00Z
 entities:
   - Sakana AI
   - Sakana Defense
