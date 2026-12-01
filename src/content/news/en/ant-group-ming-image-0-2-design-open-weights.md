@@ -4,7 +4,7 @@ summary: "inclusionAI, Ant Group's open-model group, released the weights of Min
 seoTitle: "Ming-Image-0.2-Design: 6B MIT image model"
 seoDescription: "Ant Group's inclusionAI released Ming-Image-0.2-Design, a 6B text-to-image model for design work, with open weights under the MIT license."
 lang: en
-publishedAt: 2026-12-01T02:50:00Z
+publishedAt: 2026-12-01T03:03:00Z
 entities:
   - Ant Group
   - inclusionAI
