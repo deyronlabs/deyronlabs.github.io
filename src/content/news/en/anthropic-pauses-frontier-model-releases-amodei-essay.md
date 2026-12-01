@@ -1,6 +1,6 @@
 ---
 title: "Anthropic says it paused general release of new frontier models and delayed next-model pretraining by at least six weeks"
-summary: "In an essay published in November 2026, Anthropic CEO Dario Amodei says the company recently paused the general release of new frontier models, delayed pretraining of its next model from November to January at the earliest, and is moving over 100 more employees to safety and security work. He says the delay was not caused by a safety or security incident. OpenAI separately says it paused training of its most capable models in September."
+summary: "In a November 2026 essay, Anthropic CEO Dario Amodei says the company recently paused the general release of new frontier models, delayed next-model pretraining from November to January at the earliest, and is moving over 100 more staff to safety work. He says no incident caused the delay. OpenAI says it paused training of its top models in September."
 seoTitle: "Anthropic pauses frontier model releases"
 seoDescription: "Dario Amodei says Anthropic paused general release of new frontier models and delayed next-model pretraining by at least six weeks."
 lang: en
