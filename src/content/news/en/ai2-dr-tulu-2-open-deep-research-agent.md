@@ -4,7 +4,7 @@ summary: "Ai2 released DR Tulu 2 on 1 December 2026, a 4-billion-parameter open 
 seoTitle: "Ai2 DR Tulu 2: 4B open deep research agent"
 seoDescription: "Ai2's DR Tulu 2 is a 4B open deep research agent trained in simulated search environments; Ai2 reports it leads open agents on 9 of 10 benchmarks."
 lang: en
-publishedAt: 2026-12-02T06:00:00Z
+publishedAt: 2026-12-02T02:42:00Z
 entities:
   - "Ai2"
   - "DR Tulu 2"
