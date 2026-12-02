@@ -4,7 +4,7 @@ summary: "On 1 December 2026 Google announced four Search Console updates for ge
 seoTitle: "Search Console gets AI query groups and clicks"
 seoDescription: "Google's 1 Dec 2026 Search Console update adds AI query groups, clicks and CTR in generative AI reports, platform properties and property groups."
 lang: en
-publishedAt: 2026-12-02T12:05:00Z
+publishedAt: 2026-12-02T02:42:00Z
 entities:
   - Google
   - Google Search Console
