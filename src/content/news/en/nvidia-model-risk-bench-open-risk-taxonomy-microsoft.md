@@ -4,7 +4,7 @@ summary: "NVIDIA announced Model Risk Bench on 1 December 2026, a suite of share
 seoTitle: "NVIDIA Model Risk Bench: open AI risk tests"
 seoDescription: "NVIDIA's Model Risk Bench combines a risk taxonomy built with Microsoft, partner evaluations and post-training for open AI models. Code is on GitHub."
 lang: en
-publishedAt: 2026-12-02T06:00:00Z
+publishedAt: 2026-12-02T02:43:00Z
 entities:
   - "NVIDIA"
   - "Microsoft"
