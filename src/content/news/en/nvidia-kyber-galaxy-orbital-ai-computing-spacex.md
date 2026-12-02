@@ -4,7 +4,7 @@ summary: "At GTC Washington on 1 December 2026, NVIDIA announced Kyber Galaxy, a
 seoTitle: "NVIDIA Kyber Galaxy: AI computing for orbit"
 seoDescription: "NVIDIA announced Kyber Galaxy at GTC Washington, an orbital AI computing system codesigned with SpaceX. NVIDIA gives no specs or launch date yet."
 lang: en
-publishedAt: 2026-12-02T06:00:00Z
+publishedAt: 2026-12-02T02:43:00Z
 entities:
   - "NVIDIA"
   - "SpaceX"
