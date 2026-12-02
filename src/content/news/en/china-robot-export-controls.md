@@ -4,7 +4,7 @@ summary: "China's Ministry of Commerce and the General Administration of Customs
 seoTitle: "China export controls on legged robots"
 seoDescription: "MOFCOM and Customs Announcement No. 63 (30 Nov 2026) puts legged robots, joints over 200 N·m and robot software under export licensing from 29 Dec."
 lang: en
-publishedAt: 2026-12-02T12:00:00Z
+publishedAt: 2026-12-02T02:42:00Z
 entities:
   - Ministry of Commerce of China
   - General Administration of Customs of China
