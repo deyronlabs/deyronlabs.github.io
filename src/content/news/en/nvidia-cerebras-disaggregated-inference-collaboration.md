@@ -4,7 +4,7 @@ summary: "NVIDIA and Cerebras announced on 1 December 2026 a multiyear collabora
 seoTitle: "NVIDIA and Cerebras split inference: GPU + CS-3"
 seoDescription: "NVIDIA and Cerebras announced a multiyear inference collaboration: GB300 NVL72 for prefill, CS-3 for decode, via Dynamo. No benchmarks were published."
 lang: en
-publishedAt: 2026-12-02T06:00:00Z
+publishedAt: 2026-12-02T02:42:00Z
 entities:
   - "NVIDIA"
   - "Cerebras"
