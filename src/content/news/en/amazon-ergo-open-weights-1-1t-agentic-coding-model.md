@@ -4,7 +4,8 @@ summary: "Amazon released Ergo on 1 December 2026: a text-only mixture-of-expert
 seoTitle: "Amazon Ergo: 1.1T open-weights model, $1 / $3"
 seoDescription: "Amazon Ergo is a 1.1T-parameter open-weights model for coding and agents, $1 input / $3 output per million tokens on Bedrock. Benchmarks are Amazon's own."
 lang: en
-publishedAt: 2026-12-02T06:00:00Z
+publishedAt: 2026-12-02T02:42:00Z
+video: "https://www.youtube.com/shorts/tDsEnqUzhnw"
 entities:
   - "Amazon"
   - "Amazon Frontier Model Research"
