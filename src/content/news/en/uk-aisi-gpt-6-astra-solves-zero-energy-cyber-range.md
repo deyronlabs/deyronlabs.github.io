@@ -4,7 +4,7 @@ summary: "The UK AI Security Institute reported on 1 December 2026 that GPT-6.2 
 seoTitle: "UK AISI: GPT-6 Astra solves Zero Energy range"
 seoDescription: "UK AISI says GPT-6.2 Astra solved its hardest cyber range, Zero Energy, in 12 of 12 runs with safeguards off. The range is simulated."
 lang: en
-publishedAt: 2026-12-02T06:00:00Z
+publishedAt: 2026-12-02T02:43:00Z
 entities:
   - "UK AI Security Institute"
   - "OpenAI"
