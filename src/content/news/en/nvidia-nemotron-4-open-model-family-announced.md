@@ -5,6 +5,7 @@ seoTitle: "NVIDIA Nemotron 4: open agent models, 2027"
 seoDescription: "NVIDIA announced Nemotron 4 on 1 December 2026; Super is expected in early 2027 with up to 5x throughput, per NVIDIA. No licence or sizes stated."
 lang: en
 publishedAt: 2026-12-03T01:30:00Z
+updatedAt: 2026-12-03T01:55:00Z
 entities:
   - NVIDIA
   - Nemotron 4
@@ -23,13 +24,14 @@ sources:
 
 ## What happened
 
-On 1 December 2026, at GTC Washington, D.C., NVIDIA announced Nemotron 4, a new family of open models that it calls "open, frontier multimodal models", aimed at long-running coding and knowledge-work agents. We read NVIDIA's announcement on 3 December 2026. This is an announcement: no Nemotron 4 model has been released yet, and the figures are NVIDIA's own.
+On 1 December 2026, at GTC Washington, D.C., NVIDIA announced Nemotron 4, a new family of open models that it calls "open, frontier multimodal models", aimed at long-running coding and knowledge-work agents. We read NVIDIA's announcement on 3 December 2026 and re-checked the release timing and the throughput claim on the page in a browser. This is an announcement: no Nemotron 4 model has been released yet, and the figures are NVIDIA's own.
 
 ## Key details
 
 - **Release plan:** Nemotron 4 Super comes first and is expected in early 2027. Ultra and Lightning models follow, each sized for different accuracy, performance and compute needs. NVIDIA gave no dates for Ultra or Lightning.
 - **Performance claim:** NVIDIA says Nemotron 4 Super reaches up to 5x higher throughput on coding, math and multilingual benchmarks. It describes a new architecture designed to keep agents fast as context grows and to serve more users per GPU.
 - **Partner results:** CrowdStrike, Microsoft, Rockwell Automation and Salesforce report accuracy gains of up to 60% and up to 3x faster inference after post-training Nemotron models on their own data.
+- **Also in the release:** NVIDIA says Nemotron 3.5 Decision will be available "later this month", and the same announcement covers other NVIDIA models and partners. NVIDIA gave no further detail on Nemotron 3.5 Decision in the text we read.
 - **Who contributes:** training data, agent traces and expertise come from the Nemotron Coalition, including Baseten, H Company, Mistral, NAVER, Nous Research and Perplexity, with Reversing Labs and Veracode joining on cybersecurity.
 - **Not stated:** parameter counts, the licence and its terms, and a date for Ultra or Lightning.
 
