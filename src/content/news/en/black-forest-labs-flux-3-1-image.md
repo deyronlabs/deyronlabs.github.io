@@ -4,7 +4,7 @@ summary: "On 3 December 2026 Black Forest Labs released FLUX 3.1 Image, availabl
 seoTitle: "FLUX 3.1 Image: 3-second images, from $0.015"
 seoDescription: "Black Forest Labs released FLUX 3.1 Image on 3 Dec 2026: about 3 s per 1 MP image, 4K output, $0.015 fast and $0.030 quality per image."
 lang: en
-publishedAt: 2026-12-04T08:25:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Black Forest Labs
   - FLUX 3.1 Image
