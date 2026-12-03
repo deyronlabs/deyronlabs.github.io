@@ -4,8 +4,7 @@ summary: "On 2 December 2026 Discovery Loop, a public benefit corporation founde
 seoTitle: "Discovery Loop raises $1.2B seed round"
 seoDescription: "Discovery Loop announced a $1.2B oversubscribed seed round on 2 Dec 2026, led by Radical Ventures and Khosla Ventures; it did not state a valuation."
 lang: en
-publishedAt: 2026-12-03T23:40:00Z
-updatedAt: 2026-12-03T23:55:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Discovery Loop
   - Jeff Dean
