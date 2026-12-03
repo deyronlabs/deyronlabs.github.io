@@ -4,7 +4,7 @@ summary: "On 2 December 2026 OpenAI said dots, its proactive personal assistants
 seoTitle: "OpenAI dots now on ChatGPT Plus worldwide"
 seoDescription: "OpenAI expanded dots on 2 Dec 2026 to ChatGPT Plus worldwide and to the EEA, UK and Switzerland, adding logins, Wallet checkout and a Privacy Center."
 lang: en
-publishedAt: 2026-12-04T08:00:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - OpenAI
   - ChatGPT
