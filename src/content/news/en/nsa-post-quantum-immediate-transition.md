@@ -4,7 +4,7 @@ summary: "On 2 December 2026 the NSA advised owners, operators and vendors of na
 seoTitle: "NSA urges faster post-quantum cryptography move"
 seoDescription: "NSA told national security system owners on 2 Dec 2026 to accelerate post-quantum migration; a joint ONCD, NSA and CISA statement sees no immediate threat."
 lang: en
-publishedAt: 2026-12-03T17:45:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - NSA
   - ONCD
