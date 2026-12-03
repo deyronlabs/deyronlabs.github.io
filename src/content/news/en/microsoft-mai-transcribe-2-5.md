@@ -4,7 +4,7 @@ summary: "On 3 December 2026 Microsoft AI released MAI Transcribe 2.5, a speech 
 seoTitle: "MAI Transcribe 2.5: $0.10 per audio hour"
 seoDescription: "Microsoft AI released MAI Transcribe 2.5 on 3 Dec 2026: 65 languages, under 6 s per hour of audio, $0.10 per hour; benchmark claims are Microsoft's."
 lang: en
-publishedAt: 2026-12-04T08:30:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Microsoft AI
   - MAI Transcribe 2.5
