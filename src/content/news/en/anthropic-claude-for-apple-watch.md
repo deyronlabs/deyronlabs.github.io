@@ -4,8 +4,7 @@ summary: "Anthropic released Claude for Apple Watch on 1 December 2026, accordin
 seoTitle: "Claude for Apple Watch: voice from your wrist"
 seoDescription: "Anthropic's Claude for Apple Watch needs watchOS 26 and the Claude iOS app and is offered on Free, Pro, Max, Ultra, Team and Enterprise plans."
 lang: en
-publishedAt: 2026-12-03T23:35:00Z
-updatedAt: 2026-12-03T23:50:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Anthropic
   - Claude
