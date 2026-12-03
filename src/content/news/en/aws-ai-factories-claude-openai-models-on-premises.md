@@ -4,8 +4,7 @@ summary: "On 2 December 2026 AWS announced that AWS AI Factories now offer Anthr
 seoTitle: "AWS AI Factories run Claude, OpenAI on-prem"
 seoDescription: "AWS said on 2 Dec 2026 its AI Factories offer Claude and OpenAI models via Bedrock inside customer data centers; no model versions or pricing given."
 lang: en
-publishedAt: 2026-12-03T23:45:00Z
-updatedAt: 2026-12-04T00:00:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - AWS
   - AWS AI Factories
