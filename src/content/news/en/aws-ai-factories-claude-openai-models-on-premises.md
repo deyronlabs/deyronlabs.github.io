@@ -4,7 +4,8 @@ summary: "On 2 December 2026 AWS announced that AWS AI Factories now offer Anthr
 seoTitle: "AWS AI Factories run Claude, OpenAI on-prem"
 seoDescription: "AWS said on 2 Dec 2026 its AI Factories offer Claude and OpenAI models via Bedrock inside customer data centers; no model versions or pricing given."
 lang: en
-publishedAt: 2026-12-04T08:15:00Z
+publishedAt: 2026-12-03T23:45:00Z
+updatedAt: 2026-12-04T00:00:00Z
 entities:
   - AWS
   - AWS AI Factories
@@ -21,7 +22,7 @@ translationKey: aws-ai-factories-claude-openai-models-on-premises
 image: /images/news/aws-ai-factories-claude-openai-models-on-premises-2026-12-04.jpg
 imageAlt: "Deyron Labs graphic: AWS AI Factories now offer Claude and OpenAI models through Amazon Bedrock inside customers' own data centers, announced 2 December 2026; availability varies by geography"
 sources:
-  - title: "AWS AI Factories now support frontier models on premises"
+  - title: "AWS AI Factories now bring Anthropic and OpenAI models to customers' own data centers"
     url: "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises"
     publisher: "Amazon Web Services, What's New, 2 December 2026"
     primary: true
@@ -43,4 +44,4 @@ On 2 December 2026 Amazon Web Services posted that AWS AI Factories now offer Cl
 
 Governments and regulated companies that cannot send data to a public cloud have had few ways to use leading models. If the offering works as described, it brings two of the best-known model families into customer-controlled sites through one API. The missing details (which models, where, at what price) decide how many organisations can actually use it.
 
-> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article, and Anthropic's Claude models are part of the announcement, which creates a conflict of interest. We read AWS's post on 4 December 2026; all claims are AWS's.
+> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article, and Anthropic's Claude models are part of the announcement, which creates a conflict of interest. We read AWS's post in Chrome on 3 December 2026; all claims are AWS's.
