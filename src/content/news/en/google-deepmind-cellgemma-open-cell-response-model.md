@@ -5,6 +5,7 @@ seoTitle: "Google DeepMind CellGemma: open cell model"
 seoDescription: "Google DeepMind's CellGemma, released under Apache 2.0, predicts cell responses to drugs and was trained on 564 million cell states, Google says."
 lang: en
 publishedAt: 2026-12-03T01:30:00Z
+updatedAt: 2026-12-03T02:05:00Z
 entities:
   - Google DeepMind
   - CellGemma
@@ -24,7 +25,7 @@ sources:
 
 ## What happened
 
-Google DeepMind published CellGemma, an open foundation model for predicting how human cells respond to candidate treatments such as drugs, cytokines and genetic perturbations. The announcement appears on Google's blog with a December 2026 date. We read it on 3 December 2026. All results below are Google's own.
+Google DeepMind published CellGemma, an open foundation model for predicting how human cells respond to candidate treatments such as drugs, cytokines and genetic perturbations. Google's blog post is dated 1 December 2026. We read it on 3 December 2026 and re-checked the key figures on the page in a browser. All results below are Google's own, and the lab results come from a preprint that we have not seen peer-reviewed.
 
 ## Key details
 
@@ -33,7 +34,7 @@ Google DeepMind published CellGemma, an open foundation model for predicting how
 - **Licence and availability:** Apache 2.0. Weights are on Hugging Face, and it can be tried on Hugging Face, Google Colab or Google AI Studio. A scientific preprint is available, and Google is seeking a small number of research partners.
 - **Benchmarks (Google's figures):** it captures nearly 50% more true biological signal than a simple statistical average and is the only model in the study to beat the population average on all 32 evaluations.
 - **Lab check:** Google ran over a million virtual simulations screening nearly 20,000 genes and 15,000 drugs. The prioritised drugs raised GPNMB expression in thyroid cancer cell lines, and pretreated tumour cells were eliminated by GPNMB CAR T cells, which could not clear them alone.
-- **Not stated:** parameter count and independent replication.
+- **Not stated:** parameter count, independent replication and peer review of the preprint. Google presents this as research, not as medical advice or a clinical tool.
 
 ## Why it matters
 
