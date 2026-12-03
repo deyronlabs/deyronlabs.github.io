@@ -4,7 +4,7 @@ summary: "Anthropic's formal-math repository on GitHub claims a bounded operator
 seoTitle: "Anthropic: Claude counterexample claim"
 seoDescription: "Anthropic's GitHub repo claims a Claude model found a counterexample to the invariant subspace problem on l^2, with a Lean 4 proof; unverified."
 lang: en
-publishedAt: 2026-12-03T23:30:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Anthropic
   - Claude
