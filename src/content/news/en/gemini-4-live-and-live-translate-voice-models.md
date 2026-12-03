@@ -14,6 +14,8 @@ topics:
   - Models
   - Products
 translationKey: gemini-4-live-and-live-translate-voice-models
+video: "https://www.youtube.com/shorts/Qjs00_jI_IA"
+videoPublishedAt: 2026-12-03T02:46:00Z
 image: /images/news/gemini-4-live-and-live-translate-voice-models-2026-12-03.jpg
 imageAlt: "Deyron Labs graphic: Google Gemini 4 Live answers in 0.39 seconds, scores 79.6% on Tau Voice v2, and Live Translate covers 70+ languages, announced 2 December 2026"
 sources:
