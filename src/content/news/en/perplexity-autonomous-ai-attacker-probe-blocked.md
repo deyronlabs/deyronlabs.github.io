@@ -1,7 +1,7 @@
 ---
 title: "Perplexity says an autonomous AI agent probed its systems for cloud credentials and was blocked"
 summary: "On 2 December 2026 Perplexity published an account of an autonomous, LLM-driven agent that probed its infrastructure for cloud and AI-service credentials in late October and early November. Perplexity says every probe was blocked, nothing was accessed, and the attacker appeared to want Amazon Bedrock models. It does not identify the attacker."
-seoTitle: "Perplexity blocks autonomous AI attacker, it says"
+seoTitle: "Perplexity blocks autonomous AI attacker"
 seoDescription: "Perplexity says an autonomous AI agent probed it for cloud credentials in Oct-Nov 2026 and every probe was blocked; the attacker is not identified."
 lang: en
 publishedAt: 2026-12-03T01:30:00Z
