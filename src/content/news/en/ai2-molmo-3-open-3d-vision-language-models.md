@@ -4,7 +4,7 @@ summary: "On 3 December 2026 the Allen Institute for AI (Ai2) released Molmo 3 i
 seoTitle: "Ai2 Molmo 3: open 4B and 8B 3D vision models"
 seoDescription: "Ai2 released Molmo 3 (4B, 8B) on 3 Dec 2026 with open data and training code; it reports Depth-Eval 83.0 vs 62.0 for Gemini 4 Argon."
 lang: en
-publishedAt: 2026-12-04T08:20:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Ai2
   - Molmo 3
