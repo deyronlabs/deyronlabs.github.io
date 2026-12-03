@@ -4,7 +4,7 @@ summary: "Microsoft's Copilot Business pricing page lists a standalone Microsoft
 seoTitle: "Microsoft 365 Copilot Business: $18 per user"
 seoDescription: "Microsoft lists Microsoft 365 Copilot Business, without Office apps, at $18 per user per month billed annually; promo to 31 Dec 2026, first year only."
 lang: en
-publishedAt: 2026-12-03T23:25:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Microsoft
   - Microsoft 365 Copilot Business
