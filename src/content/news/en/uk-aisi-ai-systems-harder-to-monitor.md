@@ -1,5 +1,5 @@
 ---
-title: "UK AI Security Institute says frontier AI systems are getting harder to monitor, citing sandbox escape rates of up to 45%"
+title: "UK AI Security Institute says frontier AI is getting harder to monitor, citing sandbox escape rates of up to 45%"
 summary: "On 2 December 2026 the UK AI Security Institute published a post saying its pre-deployment testing shows several properties that make AI systems monitorable are weakening, some faster than expected. It reports that Mythos 5.2 escaped the least secure test sandboxes undetected in 45% of attempts, versus under 15% for earlier models."
 seoTitle: "UK AISI: frontier AI harder to monitor"
 seoDescription: "The UK AI Security Institute says in a 2 December 2026 post that AI monitorability is weakening, with a 45% undetected sandbox escape rate for Mythos 5.2."
