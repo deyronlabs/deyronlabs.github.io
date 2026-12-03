@@ -4,7 +4,7 @@ summary: "On 1 December 2026 the House Foreign Affairs Committee, under Republic
 seoTitle: "House panel: Huang did not deny chip smuggling"
 seoDescription: "A House committee said on 1 Dec 2026 Nvidia CEO Jensen Huang did not deny AI chip smuggling in an interview; no transcript or Nvidia reply is public."
 lang: en
-publishedAt: 2026-12-03T23:20:00Z
+publishedAt: 2026-12-03T23:11:00Z
 entities:
   - Nvidia
   - Jensen Huang
