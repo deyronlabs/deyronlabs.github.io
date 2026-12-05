@@ -4,7 +4,7 @@ summary: "Google's Health AI Developer Foundations page presents MedGemma 2, bui
 seoTitle: "Google MedGemma 2: open health model on Gemma 4"
 seoDescription: "Google's MedGemma 2 is built on Gemma 4, comes in 26B MoE and E4B sizes with medical tool calling, and is described as not clinical-grade."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:24:00Z
 entities:
   - Google
   - MedGemma 2
