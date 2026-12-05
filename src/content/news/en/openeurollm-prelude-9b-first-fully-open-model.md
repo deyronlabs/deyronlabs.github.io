@@ -4,7 +4,7 @@ summary: "OpenEuroLLM announced Prelude, a dense 9B text-only base model trained
 seoTitle: "OpenEuroLLM Prelude: 9B base model, Apache 2.0"
 seoDescription: "OpenEuroLLM announced Prelude, a 9B base model trained on ~10T tokens in 35 languages, with model, data, code and logs under Apache 2.0."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:25:00Z
 entities:
   - OpenEuroLLM
   - Prelude
