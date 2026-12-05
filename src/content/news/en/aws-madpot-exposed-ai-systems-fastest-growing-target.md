@@ -4,7 +4,7 @@ summary: "An AWS report on its MadPot honeypot network says exploitation attempt
 seoTitle: "AWS MadPot: AI system attacks up ~800% in 2026"
 seoDescription: "AWS's MadPot report says exploit attempts on AI software rose from ~680,000 to 6.2 million between Q1 and Q3 2026, ~+800%; the data is AWS's own."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:23:00Z
 entities:
   - AWS
   - Amazon
