@@ -4,7 +4,7 @@ summary: "On 4 December 2026 Hugging Face published a post, written with Alibaba
 seoTitle: "Qwen4-35B-A3B: open weights, 1M context"
 seoDescription: "Hugging Face and Alibaba's Qwen team introduced Qwen4-35B-A3B on 4 December 2026: ~3.8B active parameters, 1M context, Apache-2.0 listed, GGUF available."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:22:00Z
 entities:
   - Alibaba
   - Qwen
