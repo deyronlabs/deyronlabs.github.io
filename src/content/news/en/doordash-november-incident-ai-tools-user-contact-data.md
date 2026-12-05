@@ -4,7 +4,7 @@ summary: "DoorDash says in a help-center notice that in November 2026 unauthoriz
 seoTitle: "DoorDash: AI tools used in data incident"
 seoDescription: "DoorDash says attackers used AI tools in November 2026 to access user contact data; it says cards, passwords and bank accounts were not affected."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:27:00Z
 entities:
   - DoorDash
 topics:
