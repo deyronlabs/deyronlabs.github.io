@@ -4,7 +4,7 @@ summary: "Baseten said on 3 December 2026 that it raised $3 billion in a Series 
 seoTitle: "Baseten raises $3B Series G at $30B valuation"
 seoDescription: "Baseten says it raised $3 billion in a Series G at a $30 billion valuation, led by Sands Capital and Altimeter; the figures are its own."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:30:00Z
 entities:
   - Baseten
   - Sands Capital
