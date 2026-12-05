@@ -4,7 +4,7 @@ summary: "MiniMax announced M4 on its blog (the page carries no date; it surface
 seoTitle: "MiniMax M4: 2.74T parameters, weights promised"
 seoDescription: "MiniMax announced M4 in early December 2026: 2.74T parameters, 66B active, 1M context, $0.80/$3.10 API pricing; weights are promised but not yet released."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:21:00Z
 entities:
   - MiniMax
   - MiniMax M4
