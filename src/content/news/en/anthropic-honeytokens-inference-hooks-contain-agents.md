@@ -4,7 +4,7 @@ summary: "Anthropic's Frontier Red Team published research on 3 December 2026 on
 seoTitle: "Anthropic honeytokens stop ~93% of agent escapes"
 seoDescription: "Anthropic says honeytokens plus inference hooks stopped about 93% of AI-agent sandbox escapes in its own Siren tests."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:26:00Z
 entities:
   - Anthropic
   - Frontier Red Team
