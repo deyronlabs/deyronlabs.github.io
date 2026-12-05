@@ -4,7 +4,7 @@ summary: "Cognition, the maker of the Devin coding agent, said in a blog post da
 seoTitle: "Cognition raises $3B at a $78B valuation"
 seoDescription: "Cognition says it raised over $3 billion at a $78 billion valuation and that run-rate revenue passed $1.4 billion; the figures are its own."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:29:00Z
 entities:
   - Cognition
   - Devin
