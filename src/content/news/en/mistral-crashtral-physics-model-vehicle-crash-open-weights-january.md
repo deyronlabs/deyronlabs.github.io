@@ -4,7 +4,7 @@ summary: "Mistral AI announced Crashtral, the first physics model in its \"Forge
 seoTitle: "Mistral Crashtral: crash physics model preview"
 seoDescription: "Mistral previewed Crashtral, a physics model that predicts frontal-crash deformation in seconds, with open weights promised for January 2027."
 lang: en
-publishedAt: 2026-12-05T01:00:00Z
+publishedAt: 2026-12-05T00:28:00Z
 entities:
   - Mistral AI
   - Crashtral
