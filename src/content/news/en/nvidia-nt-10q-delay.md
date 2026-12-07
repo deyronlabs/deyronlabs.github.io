@@ -4,7 +4,7 @@ summary: "Nvidia's investor site lists a Form NT 10-Q dated 4 December 2026, a n
 seoTitle: "Nvidia says its quarterly report will be late"
 seoDescription: "Nvidia's investor site lists an NT 10-Q dated 4 December 2026, a notice that its quarterly report will be late; we have not read the reason."
 lang: en
-publishedAt: 2026-12-07T17:45:00Z
+publishedAt: 2026-12-07T22:12:00Z
 entities:
   - NVIDIA
   - U.S. Securities and Exchange Commission
