@@ -4,7 +4,7 @@ summary: "Meta said on 7 December 2026 that Muse, its personal AI agent, is now 
 seoTitle: "Meta's Muse AI agent arrives in the EU"
 seoDescription: "Meta launched its Muse AI agent in the EU on 7 December 2026 for adults, free for most everyday use, on iOS, Android and muse.ai."
 lang: en
-publishedAt: 2026-12-07T17:30:00Z
+publishedAt: 2026-12-07T22:10:00Z
 entities:
   - Meta
   - Muse
