@@ -4,7 +4,7 @@ summary: "Boson AI announced Higgs Realtime 1.5 on 3 December 2026, a real-time 
 seoTitle: "Boson Higgs Realtime 1.5: $0.40 per audio hour"
 seoDescription: "Boson AI's Higgs Realtime 1.5 voice model, announced 3 December 2026, is listed at $0.40 per hour of input audio; output price not stated."
 lang: en
-publishedAt: 2026-12-07T19:00:00Z
+publishedAt: 2026-12-07T22:14:00Z
 entities:
   - Boson AI
   - Higgs Realtime 1.5
