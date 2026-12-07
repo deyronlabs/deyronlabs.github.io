@@ -4,7 +4,7 @@ summary: "Google DeepMind has published Formal Papers on GitHub, a collection of
 seoTitle: "DeepMind opens AI-written Lean formalizations"
 seoDescription: "Google DeepMind's Formal Papers repository holds AI-generated Lean 4 formalizations under Apache 2.0, with a warning to expect mistakes."
 lang: en
-publishedAt: 2026-12-07T19:00:00Z
+publishedAt: 2026-12-07T22:16:00Z
 entities:
   - Google DeepMind
   - Lean 4
