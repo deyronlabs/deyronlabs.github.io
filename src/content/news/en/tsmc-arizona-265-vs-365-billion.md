@@ -4,7 +4,7 @@ summary: "TSMC broke ground on its fifth advanced chip fab in Arizona on 4 Decem
 seoTitle: "TSMC Arizona: $265B or $365B? What was said"
 seoDescription: "TSMC broke ground on a fifth Arizona fab on 4 December 2026; the White House cites $365B, while TSMC reportedly says the total is still $265B."
 lang: en
-publishedAt: 2026-12-07T17:35:00Z
+publishedAt: 2026-12-07T22:09:00Z
 entities:
   - TSMC
   - TSMC Arizona
