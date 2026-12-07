@@ -4,7 +4,7 @@ summary: "In a blog post dated 4 December 2026, YouTube says it is starting to r
 seoTitle: "YouTube: fully AI tracks lose subscription pay"
 seoDescription: "YouTube said on 4 December 2026 it is excluding fully AI tracks from subscription payouts and rolling out singing voice detection for artists."
 lang: en
-publishedAt: 2026-12-07T06:50:00Z
+publishedAt: 2026-12-07T22:11:00Z
 entities:
   - YouTube
   - YouTube Music
