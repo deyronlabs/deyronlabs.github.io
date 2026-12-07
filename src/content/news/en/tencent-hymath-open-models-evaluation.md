@@ -4,7 +4,7 @@ summary: "Tencent's Hunyuan team published HYM140 on 2 December 2026, a set of 1
 seoTitle: "Tencent HYM140: Hy4 solves 52 open problems"
 seoDescription: "Tencent's 2 December 2026 HYM140 test of seven models on 140 open math problems reports 52 solved by Hy4; proofs not independently checked."
 lang: en
-publishedAt: 2026-12-07T19:00:00Z
+publishedAt: 2026-12-07T22:15:00Z
 entities:
   - Tencent
   - Hunyuan
