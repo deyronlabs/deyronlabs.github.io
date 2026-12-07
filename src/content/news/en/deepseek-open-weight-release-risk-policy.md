@@ -4,7 +4,7 @@ summary: "DeepSeek published a transparency document in December 2026 describing
 seoTitle: "DeepSeek risk policy: open-weight safety margin"
 seoDescription: "DeepSeek's December 2026 risk policy: top-tier (L3) models can be open-weighted only with a documented safety margin; it keeps its open-weight pledge."
 lang: en
-publishedAt: 2026-12-05T01:15:00Z
+publishedAt: 2026-12-07T22:05:00Z
 entities:
   - DeepSeek
 topics:
