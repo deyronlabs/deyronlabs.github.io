@@ -4,7 +4,7 @@ summary: "On 5 December 2026 OpenAI added six manuscripts on exotic four-spheres
 seoTitle: "OpenAI claims smooth 4D Poincaré disproof"
 seoDescription: "OpenAI added AI-written manuscripts on 5 December 2026 claiming to disprove the smooth 4D Poincaré conjecture; no independent review yet."
 lang: en
-publishedAt: 2026-12-07T19:00:00Z
+publishedAt: 2026-12-07T22:17:00Z
 entities:
   - OpenAI
   - Poincaré conjecture
