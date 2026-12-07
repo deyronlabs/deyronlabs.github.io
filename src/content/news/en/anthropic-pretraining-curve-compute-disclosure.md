@@ -4,7 +4,7 @@ summary: "In an essay dated 4 December 2026, Anthropic's Jared Kaplan publishes 
 seoTitle: "Anthropic: most 2026 Claude used <1e26 FLOPs"
 seoDescription: "Anthropic's Jared Kaplan publishes a pretraining-loss curve and says most 2026 Claude models used under 1e26 FLOPs of training compute."
 lang: en
-publishedAt: 2026-12-05T18:30:00Z
+publishedAt: 2026-12-07T22:06:00Z
 entities:
   - Anthropic
   - Jared Kaplan
