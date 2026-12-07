@@ -4,7 +4,7 @@ summary: "In a public service announcement dated 5 December 2026, the FBI says t
 seoTitle: "FBI warns of AI-automated attacks with ARTEX"
 seoDescription: "The FBI said on 5 December 2026 that AI agent frameworks such as ARTEX automate intrusions, and listed 102 IP addresses as indicators."
 lang: en
-publishedAt: 2026-12-07T06:50:00Z
+publishedAt: 2026-12-07T22:08:00Z
 entities:
   - FBI
   - IC3
