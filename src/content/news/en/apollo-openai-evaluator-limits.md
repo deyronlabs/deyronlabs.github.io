@@ -4,7 +4,7 @@ summary: "TechCrunch reported on 4 December 2026 that Alex Meinke of Apollo Rese
 seoTitle: "Apollo and OpenAI dispute evaluator access"
 seoDescription: "TechCrunch reported on 4 December 2026 that an Apollo Research executive says OpenAI limited its assessment; OpenAI disputes that account."
 lang: en
-publishedAt: 2026-12-07T19:00:00Z
+publishedAt: 2026-12-07T22:13:00Z
 entities:
   - OpenAI
   - Apollo Research
