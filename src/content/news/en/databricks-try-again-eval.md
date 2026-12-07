@@ -4,7 +4,7 @@ summary: "Databricks researchers published on 3 December 2026 a Try Again evalua
 seoTitle: "Databricks: coding agents gain 55-67% on retry"
 seoDescription: "Databricks says GPT-6 coding agents solve about 55-67% more SWE-bench-Live tasks on a fifth attempt than a first, in its own Try Again eval."
 lang: en
-publishedAt: 2026-12-05T18:30:00Z
+publishedAt: 2026-12-07T22:04:00Z
 entities:
   - Databricks
   - OpenAI
