@@ -4,7 +4,7 @@ summary: "Chinese lab StepFun announced on 1 December 2026 that Step 5, its flag
 seoTitle: "StepFun Step 5 is live; weights still to come"
 seoDescription: "StepFun says Step 5, a 600B model with 27B active parameters and 1M context, is available on its platform from 1 December 2026; weights are coming."
 lang: en
-publishedAt: 2026-12-07T17:40:00Z
+publishedAt: 2026-12-07T22:07:00Z
 entities:
   - StepFun
   - Step 5
