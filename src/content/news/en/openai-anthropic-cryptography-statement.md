@@ -4,7 +4,7 @@ summary: "In a joint statement dated 5 December 2026, OpenAI and Anthropic say t
 seoTitle: "OpenAI, Anthropic: AI found crypto weaknesses"
 seoDescription: "OpenAI and Anthropic said on 5 December 2026 that unreleased models found cryptography weaknesses; they report no immediate threat to the public."
 lang: en
-publishedAt: 2026-12-07T06:50:00Z
+publishedAt: 2026-12-07T22:18:00Z
 entities:
   - OpenAI
   - Anthropic
