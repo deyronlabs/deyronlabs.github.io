@@ -4,7 +4,7 @@ summary: "On 8 December 2026 Reflection said it had completed pretraining Beam 2
 seoTitle: "Reflection Beam 2 pretraining finished"
 seoDescription: "Reflection said on 8 December 2026 that Beam 2, with 839B parameters and 39B active, has finished pretraining; the model is not yet released."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "Reflection"
   - "Beam 2"
