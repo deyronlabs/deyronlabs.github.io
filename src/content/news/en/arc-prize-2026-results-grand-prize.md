@@ -4,7 +4,7 @@ summary: "ARC Prize published its 2026 results on 4 December. Yi-Chia Chen of Fi
 seoTitle: "ARC Prize 2026: ARC-AGI-2 prize won at 91.25%"
 seoDescription: "ARC Prize 2026 results: 91.25% wins the 275,000 dollar ARC-AGI-2 Grand Prize, the ARC-AGI-3 prize is unclaimed and ARC-AGI-4 is due in Q1 2027."
 lang: en
-publishedAt: 2026-12-08T07:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - ARC Prize
   - ARC-AGI-2
