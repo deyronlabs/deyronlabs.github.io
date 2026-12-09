@@ -4,7 +4,7 @@ summary: "On 7 December 2026 Cohere released two open-weight speech recognition 
 seoTitle: "Cohere Transcribe 2: open speech-to-text"
 seoDescription: "Cohere released Transcribe 2 and Nano on 7 December 2026: Apache 2.0 speech-to-text in 14 languages, with word timestamps and a free rate-limited API."
 lang: en
-publishedAt: 2026-12-08T07:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - Cohere
   - Cohere Transcribe 2
