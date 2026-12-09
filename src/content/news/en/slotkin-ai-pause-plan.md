@@ -4,7 +4,7 @@ summary: "On 7 December 2026 US Senator Elissa Slotkin of Michigan released an A
 seoTitle: "Senator Slotkin's AI plan seeks a pause"
 seoDescription: "Senator Elissa Slotkin's AI plan of 7 December 2026 calls for pausing frontier model development, data center builds and top chip sales to China."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "Elissa Slotkin"
   - "US Senate"
