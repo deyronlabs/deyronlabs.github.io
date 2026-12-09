@@ -4,7 +4,7 @@ summary: "In a post dated 7 December 2026, the UK AI Security Institute summaris
 seoTitle: "UK AISI: AI can out-persuade experts"
 seoDescription: "The UK AI Security Institute said on 7 December 2026 that AI can beat human experts at persuasion in short text chats, based on controlled studies."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "UK AI Security Institute"
 topics:
