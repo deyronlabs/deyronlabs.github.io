@@ -4,7 +4,7 @@ summary: "On 7 December 2026 Alibaba announced HappyWan, a video generation mode
 seoTitle: "Alibaba HappyWan: 45-second AI video"
 seoDescription: "Alibaba announced HappyWan on 7 December 2026: it says the model makes 45-second videos in one pass and takes up to 70 reference files."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "Alibaba"
   - "HappyWan"
