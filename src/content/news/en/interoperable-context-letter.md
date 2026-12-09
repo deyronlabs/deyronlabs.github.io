@@ -4,7 +4,7 @@ summary: "An open letter on interoperable context, reported on 7 December 2026, 
 seoTitle: "Agent context letter: OpenAI, Microsoft"
 seoDescription: "OpenAI, Notion, Microsoft and NVIDIA appear on an open letter, reported 7 December 2026, backing standards for portable context between AI agents."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "OpenAI"
   - "Microsoft"
