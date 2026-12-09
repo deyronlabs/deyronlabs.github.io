@@ -4,7 +4,7 @@ summary: "Google's API pricing page, checked on 8 December 2026, shows Gemini 3.
 seoTitle: "Gemini Flash API prices double 1 January"
 seoDescription: "Gemini 3.8 and 3.6 Flash API prices double on 1 January 2027, and Argon requests move to Carbon on 15 December, per Google's pricing page."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "Google"
   - "Gemini 3.8 Flash"
