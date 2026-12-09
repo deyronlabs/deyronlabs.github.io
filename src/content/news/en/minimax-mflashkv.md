@@ -4,7 +4,7 @@ summary: "On 7 December 2026 MiniMax said MFlashKV, a key-value cache engine, mo
 seoTitle: "MiniMax MFlashKV: KV cache on SSD"
 seoDescription: "MiniMax said on 7 December 2026 that MFlashKV puts most KV cache on SSD and gave 39% higher output throughput in its own M4 replay."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "MiniMax"
   - "MFlashKV"
