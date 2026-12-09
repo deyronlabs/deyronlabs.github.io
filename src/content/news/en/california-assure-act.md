@@ -4,7 +4,7 @@ summary: "Supporters of AB 1, the AI Safety Standards, Uniform Review, and Enfor
 seoTitle: "California AB 1: AI ASSURE Act proposed"
 seoDescription: "California's AB 1, publicised on 7 December 2026, would add state-appointed AI evaluators and 24-hour incident reports for large developers."
 lang: en
-publishedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - "California"
   - "AB 1"
