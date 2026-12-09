@@ -4,8 +4,7 @@ summary: "Google launched Nano Banana 3 on 8 December 2026. It edits single obje
 seoTitle: "Nano Banana 3: object editing, layers, 8K"
 seoDescription: "Google launched Nano Banana 3 on 8 Dec 2026 with object-level editing, transparent backgrounds, layered SVG output and images up to 8K."
 lang: en
-publishedAt: 2026-12-08T17:00:00Z
-updatedAt: 2026-12-09T01:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - Google
   - Google DeepMind
