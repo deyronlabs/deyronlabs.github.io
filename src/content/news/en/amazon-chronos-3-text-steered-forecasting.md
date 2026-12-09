@@ -4,7 +4,7 @@ summary: "Amazon Science introduced Chronos-3 on 4 December 2026, a family of ti
 seoTitle: "Amazon Chronos-3: forecasts steered by text"
 seoDescription: "Amazon's Chronos-3 forecasting models, released 4 December 2026 under Apache 2.0, accept plain-language context about upcoming events."
 lang: en
-publishedAt: 2026-12-08T07:00:00Z
+publishedAt: 2026-12-09T01:06:00Z
 entities:
   - Amazon
   - Chronos-3
