@@ -5,7 +5,7 @@ seoTitle: "Riemann Hypothesis proof claimed with Claude"
 seoDescription: "Anthropic mathematician Levent Alpöge posted a four-page note on 20 Nov 2026 claiming a Riemann Hypothesis proof made with Claude; it is unreviewed."
 lang: en
 publishedAt: 2026-11-20T20:26:00Z
-updatedAt: 2026-12-09T20:00:00Z
+updatedAt: 2026-12-10T03:34:00Z
 entities:
   - Anthropic
   - Claude
