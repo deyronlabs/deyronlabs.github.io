@@ -5,6 +5,7 @@ seoTitle: "Meta Muse Ember: $0.10/$0.50 per 1M tokens"
 seoDescription: "Meta released Muse Ember on 9 Nov 2026: 1M context, $0.10 input and $0.50 output per million tokens, with benchmark results reported by Meta."
 lang: en
 publishedAt: 2026-11-10T08:00:00Z
+updatedAt: 2026-12-10T03:34:00Z
 entities:
   - Meta
   - Meta Superintelligence Labs
@@ -27,6 +28,10 @@ sources:
     url: "https://research.meta.ai/blog/muse-ember"
     publisher: "Meta"
     primary: true
+  - title: "Muse Ember 1.1 (Meta research blog, 8 Dec 2026)"
+    url: "https://research.meta.ai/blog/muse-ember-1-1"
+    publisher: "Meta"
+    primary: true
   - title: "AI News Today, November 10 (aggregator, secondary)"
     url: "https://aiweekly.co/ai-news-today"
     publisher: "AI Weekly"
@@ -34,6 +39,8 @@ sources:
 ---
 
 ## What happened
+
+**Update, 9 December 2026:** on 8 December Meta published "Muse Ember 1.1" on its research blog (model ID `muse-ember-1.1`, on Muse Code and the Meta Model API). Meta says it is free to use until 15 December and then costs $0.07 per million input tokens and $0.35 per million output tokens, 30% below the figures below, with cache reads 50% cheaper, no long-context premium and a 1 million token context. Meta reports an Artificial Analysis Intelligence Index score of 41 against 36 for Muse Ember 1.0, a cost per task of $0.077 against $0.116, and 54.0 on Terminal-Bench 4.1-AA against 41.9. These are Meta's figures, with the third-party index cited by Meta; we read the post on 9 December. Meta says the model is below its high-risk thresholds under its Meta Superintelligence Scaling Framework. The rest of this article describes the 1.0 launch of 9 November.
 
 Meta published "Introducing Our Smallest, Most Efficient Model: Muse Ember" on its research blog on 9 November 2026. Meta describes Muse Ember as designed for complex reasoning execution and "the work agents repeat all day": tool calls, coding subtasks, routing, extraction and long document parsing. We read the Meta post on 10 November 2026. All figures below come from that post and are Meta's own unless stated otherwise.
 
