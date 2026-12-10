@@ -23,7 +23,7 @@ sources:
 
 ## What happened
 
-Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act on 9 December 2026. TechCrunch describes it as the first such bill from a Republican. We read the senator's release.
+Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act on 9 December 2026. We read the senator's release.
 
 ## Key details
 
@@ -35,6 +35,6 @@ Senator Josh Hawley of Missouri introduced the Moratorium on AI Data Centers Act
 
 ## Why it matters
 
-Local opposition to data centers over power bills and water now has a Republican bill behind it, not only Democratic and state efforts. For AI users the link is indirect but real: where and how fast capacity gets built affects the cost and supply of AI services. The bill's chances are unknown.
+Local concerns over data center power bills and water now have a Republican senator's bill behind them. For AI users the link is indirect but real: where and how fast capacity gets built affects the cost and supply of AI services. The bill's chances are unknown.
 
 > Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article.
