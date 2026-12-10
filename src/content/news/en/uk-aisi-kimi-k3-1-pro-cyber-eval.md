@@ -4,7 +4,7 @@ summary: "On 8 December 2026 the UK AI Security Institute (AISI) reported that M
 seoTitle: "AISI: Kimi K3.1 Pro matches Claude Mythos 5"
 seoDescription: "On 8 Dec 2026 the UK AISI said open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on three new cyber ranges; no model beat the hardest one."
 lang: en
-publishedAt: 2026-12-09T18:00:00Z
+publishedAt: 2026-12-10T03:34:00Z
 entities:
   - UK AI Security Institute
   - Moonshot AI
