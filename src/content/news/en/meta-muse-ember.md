@@ -5,7 +5,7 @@ seoTitle: "Meta Muse Ember: $0.10/$0.50 per 1M tokens"
 seoDescription: "Meta released Muse Ember on 9 Nov 2026: 1M context, $0.10 input and $0.50 output per million tokens, with benchmark results reported by Meta."
 lang: en
 publishedAt: 2026-11-10T08:00:00Z
-updatedAt: 2026-12-09T18:00:00Z
+updatedAt: 2026-12-10T03:34:00Z
 entities:
   - Meta
   - Meta Superintelligence Labs
