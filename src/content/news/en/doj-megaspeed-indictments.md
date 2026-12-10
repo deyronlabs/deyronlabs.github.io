@@ -4,7 +4,7 @@ summary: "On 8 December 2026 the U.S. Justice Department announced a superseding
 seoTitle: "DOJ adds Sam Shao to $2.5B Nvidia GPU case"
 seoDescription: "On 8 Dec 2026 the DOJ announced a superseding indictment adding Shuwei Shao to a case over about $2.5B of Nvidia GPU servers allegedly diverted to China."
 lang: en
-publishedAt: 2026-12-09T18:00:00Z
+publishedAt: 2026-12-10T03:34:00Z
 entities:
   - U.S. Department of Justice
   - Megaspeed
@@ -41,3 +41,5 @@ On 8 December 2026 the U.S. Department of Justice announced a superseding indict
 ## Why it matters
 
 Export controls on advanced chips only work if servers cannot be resold onward, and this case tests that on the scale of billions of dollars rather than individual shipments. Two of the three defendants are described as outside U.S. custody, so a trial of all three is not close. For readers following the chip supply chain, the practical takeaway is the allegation of a resale route through a third country, not the outcome, which is not yet known.
+
+> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article.
