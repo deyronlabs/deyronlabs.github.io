@@ -4,7 +4,7 @@ summary: "The New York Times Company sued SpaceX Super Intelligence on 7 Decembe
 seoTitle: "NYT sues SpaceX AI unit over Grok training"
 seoDescription: "The New York Times sued SpaceX's AI unit on 7 December 2026, alleging copyright infringement by Grok, according to a report on the complaint."
 lang: en
-publishedAt: 2026-12-09T20:00:00Z
+publishedAt: 2026-12-10T03:34:00Z
 entities:
   - The New York Times
   - SpaceX Super Intelligence
