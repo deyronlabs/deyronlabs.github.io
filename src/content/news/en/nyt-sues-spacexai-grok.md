@@ -11,7 +11,6 @@ entities:
   - Grok
 topics:
   - Policy
-  - Publishing
 translationKey: nyt-sues-spacexai-grok
 image: /images/news/nyt-sues-spacexai-grok-2026-12-07.jpg
 imageAlt: "Deyron Labs graphic: reported New York Times lawsuit against SpaceX's AI unit over Grok, filed 7 December 2026, two counts; allegations only, complaint not read by us"
