@@ -4,7 +4,7 @@ summary: "Anthropic's updated Usage Policy, effective 8 December 2026, adds a se
 seoTitle: "Anthropic bans crypto-attack work in its policy"
 seoDescription: "Anthropic's Usage Policy, effective 8 Dec 2026, bars using its products to develop new or improved attacks on widely deployed cryptography."
 lang: en
-publishedAt: 2026-12-09T18:00:00Z
+publishedAt: 2026-12-10T03:34:00Z
 entities:
   - Anthropic
   - Claude Opus 5.5
