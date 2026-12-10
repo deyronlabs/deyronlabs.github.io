@@ -4,7 +4,7 @@ summary: "On 8 December 2026 Microsoft Vice Chair and President Brad Smith asked
 seoTitle: "Microsoft seeks power to halt AI releases"
 seoDescription: "On 8 Dec 2026 Microsoft's Brad Smith asked Congress for an AI law in early 2027 with government authority to halt and delay frontier model releases."
 lang: en
-publishedAt: 2026-12-09T20:00:00Z
+publishedAt: 2026-12-10T03:34:00Z
 entities:
   - Microsoft
   - Brad Smith
