@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Google released Gemini Transcribe 1 for recorded a
 seoTitle: "Google releases Gemini Transcribe 1"
 seoDescription: "Google's Gemini Transcribe 1 and Live 1, released 10 December 2026, cover 93 and 88 languages and are in the Gemini API."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Google"
   - "Gemini Transcribe 1"
