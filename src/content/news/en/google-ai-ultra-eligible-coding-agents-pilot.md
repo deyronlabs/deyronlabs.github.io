@@ -4,7 +4,7 @@ summary: "Google says individual AI Ultra subscribers can use a separate monthly
 seoTitle: "Google AI Ultra works in outside coding agents"
 seoDescription: "Google's 30-day pilot lets AI Ultra subscribers use their plan in seven third-party coding agents until 9 January 2027."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Google"
   - "Google AI Ultra"
