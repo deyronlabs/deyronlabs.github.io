@@ -4,7 +4,7 @@ summary: "On 10 December 2026 the UK AI Security Institute published three draft
 seoTitle: "UK AISI drafts frontier AI best practices"
 seoDescription: "The UK AI Security Institute published three voluntary draft best practices for frontier AI developers on 10 December 2026."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - "UK AI Security Institute"
   - "Anthropic"
