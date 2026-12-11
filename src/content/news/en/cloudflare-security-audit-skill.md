@@ -4,7 +4,7 @@ summary: "On 9 December 2026 Cloudflare published a new version of its security-
 seoTitle: "Cloudflare open-sources security audit skill"
 seoDescription: "Cloudflare released an MIT-licensed security audit skill for coding agents on 9 December 2026; it found 7 of 10 known bugs in its test."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Cloudflare"
 topics:
