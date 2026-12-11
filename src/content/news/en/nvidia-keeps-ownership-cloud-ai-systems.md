@@ -1,5 +1,5 @@
 ---
-title: "Nvidia would keep ownership of its newest AI systems at regional cloud providers, according to reports on Huang's House testimony"
+title: "Nvidia would keep ownership of its newest AI systems at regional cloud providers, reports on Huang's House testimony say"
 summary: "Axios and TechCrunch report that Jensen Huang's prepared statement to the House Intelligence Committee says Nvidia would keep ownership of its newest AI systems shipped to regional cloud providers abroad. We have not read the statement, and the committee's own release does not describe any change."
 seoTitle: "Nvidia to keep ownership of AI cloud systems"
 seoDescription: "Axios and TechCrunch report on 10 Dec 2026 that Nvidia would keep ownership of its newest AI systems sent to regional cloud providers; unconfirmed."
