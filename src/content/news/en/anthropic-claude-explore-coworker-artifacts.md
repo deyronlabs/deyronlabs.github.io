@@ -4,7 +4,7 @@ summary: "Explore is a new page in Claude where people on eligible Team and Ente
 seoTitle: "Claude Explore: reuse coworkers' artifacts"
 seoDescription: "Anthropic's Explore beta, announced 9 December 2026, lets Team and Enterprise users find and copy coworkers' Claude artifacts."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - "Anthropic"
   - "Claude"
