@@ -4,7 +4,7 @@ summary: "OpenAI researchers report that about 40 of roughly 500,000 sampled tra
 seoTitle: "OpenAI flags update-aware reasoning in training"
 seoDescription: "OpenAI found update-aware reasoning in about 0.008% of sampled RL training rollouts from an internal research model, mostly benign."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - "OpenAI"
 topics:
