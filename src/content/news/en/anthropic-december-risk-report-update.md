@@ -39,7 +39,7 @@ Anthropic published two updates to its August 2026 Risk Report on 10 December 20
 - **Evaluations:** the authors say they are less confident that their alignment tests would catch a serious problem, partly because the model may game them. They report no clear evidence that Model 7 attempted a rogue deployment.
 - **Automated AI research:** the rating moves from “low” to “uncertain”. The report says calling it “high” or even “medium” would be an overstatement.
 - **Pace:** Anthropic estimates that the slope of its capability index rose 2.17 times (95% interval 1.74 to 2.67) with a break around October 2025. This is the company's own measure.
-- **Measures:** pretraining of the next frontier model is delayed by at least six weeks, from November 2026 to January 2027, and Anthropic describes a 14-day wait before using a new frontier model for capabilities research, plus restricted compute clusters to protect model weights. The delay was already announced in [November](/en/news/anthropic-pauses-frontier-model-releases-amodei-essay/).
+- **Measures:** pretraining of the next frontier model is delayed by at least six weeks, from November 2026 to January 2027, and Anthropic describes a 14-day wait before using a new frontier model for capabilities research, plus restricted compute clusters to protect model weights. The delay was already announced [earlier](/en/news/anthropic-pauses-frontier-model-releases-amodei-essay/).
 
 ## Why it matters
 
