@@ -1,5 +1,5 @@
 ---
-title: "Nscale pauses work on its 8 GW Monarch Compute Campus in West Virginia, a site tied to Anthropic, while it seeks financing"
+title: "Nscale pauses work on its 8 GW Monarch Compute Campus in West Virginia, tied to Anthropic, while it seeks financing"
 summary: "TechCrunch reports that Nscale is beginning a managed ramp-down of work at its Monarch Compute Campus in West Virginia, expected to pause temporarily while it addresses project financing. The campus is 8 GW, and Anthropic is reported to have been a customer. Anthropic made Claude, the tool used to draft this article."
 seoTitle: "Nscale pauses 8 GW West Virginia AI campus"
 seoDescription: "Nscale is pausing its 8 GW Monarch Compute Campus in West Virginia to address financing, TechCrunch reported on 10 Dec 2026."
