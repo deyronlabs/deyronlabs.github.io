@@ -4,7 +4,7 @@ summary: "Nvidia's delayed 10-Q says the SEC, the U.S. Justice and Commerce depa
 seoTitle: "Nvidia 10-Q: SEC and DOJ probes disclosed"
 seoDescription: "Nvidia's quarterly filing, reported on 9 Dec 2026, discloses SEC, DOJ and Commerce investigations tied to Megaspeed and a control weakness."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - NVIDIA
   - Jensen Huang
