@@ -4,7 +4,7 @@ summary: "Anthropic reports that University of Toronto PhD student Nolan Koblisc
 seoTitle: "Claude helps find a dwarf planet candidate"
 seoDescription: "A U of Toronto student used Claude to find a dwarf planet candidate, about 700 km by one estimate, that is not yet officially recognized."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - "Anthropic"
   - "Claude Fable 5.2"
