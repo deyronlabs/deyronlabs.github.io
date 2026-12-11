@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Proton released Lumo Code, a coding agent for macO
 seoTitle: "Proton launches Lumo Code and Lumo API"
 seoDescription: "Proton released the Lumo Code agent and Lumo API on 10 December 2026, with API prices from $0.25 per million input tokens."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - "Proton"
   - "Lumo Code"
