@@ -4,7 +4,7 @@ summary: "Broadcom says AI semiconductor revenue reached $22.3 billion in its fi
 seoTitle: "Broadcom AI chip revenue hits $22.3 billion"
 seoDescription: "Broadcom's fiscal Q4 2026 AI semiconductor revenue was $22.3 billion, up 245%, with $26.0 billion guided for the next quarter."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Broadcom"
 topics:
