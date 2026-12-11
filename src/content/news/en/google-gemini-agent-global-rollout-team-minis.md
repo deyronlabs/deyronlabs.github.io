@@ -4,7 +4,7 @@ summary: "Google Cloud began a phased global rollout of the Gemini agent on 9 De
 seoTitle: "Google Gemini agent goes global with minis"
 seoDescription: "Google began rolling out the Gemini agent worldwide on 9 Dec 2026, with team minis, optional Claude models and OpenAI models in preview soon."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - Google Cloud
   - Gemini agent
