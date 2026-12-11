@@ -4,7 +4,7 @@ summary: "The Competition and Markets Authority opened an investigation on 9 Dec
 seoTitle: "UK probes Meta over AI agents on WhatsApp"
 seoDescription: "The UK CMA opened a probe on 9 Dec 2026 into Meta restricting rival AI agents on WhatsApp and is minded to impose interim measures."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - Competition and Markets Authority
   - Meta
