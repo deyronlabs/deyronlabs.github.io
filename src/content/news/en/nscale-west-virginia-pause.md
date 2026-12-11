@@ -4,7 +4,7 @@ summary: "TechCrunch reports that Nscale is beginning a managed ramp-down of wor
 seoTitle: "Nscale pauses 8 GW West Virginia AI campus"
 seoDescription: "Nscale is pausing its 8 GW Monarch Compute Campus in West Virginia to address financing, TechCrunch reported on 10 Dec 2026."
 lang: en
-publishedAt: 2026-12-11T21:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - Nscale
   - Monarch Compute Campus
