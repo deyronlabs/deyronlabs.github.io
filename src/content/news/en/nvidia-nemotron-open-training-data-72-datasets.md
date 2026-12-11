@@ -4,7 +4,7 @@ summary: "On 10 December 2026 NVIDIA said 72 Hugging Face datasets used to train
 seoTitle: "NVIDIA opens Nemotron 3 data: 72 datasets"
 seoDescription: "NVIDIA said on 10 Dec 2026 that 72 Hugging Face datasets behind Nemotron 3 and 3.5 are public; it calls the release a subset of its training data."
 lang: en
-publishedAt: 2026-12-11T18:10:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - NVIDIA
   - Nemotron
