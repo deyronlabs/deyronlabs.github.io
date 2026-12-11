@@ -4,7 +4,7 @@ summary: "Ideogram published the weights of Ideogram 4.6 Dev on 9 December 2026 
 seoTitle: "Ideogram 4.6 Dev: open-weight image editor"
 seoDescription: "Ideogram released 4.6 Dev on 9 Dec 2026: 9.3B open weights for image editing; commercial use only under $1M annual revenue."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - Ideogram
   - Ideogram 4.6 Dev
