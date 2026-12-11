@@ -1,7 +1,7 @@
 ---
-title: "Cochise County planning commission approves rezoning for SpaceX's Colossus 3 data-center campus, local outlet KJZZ reports"
+title: "Cochise County planning commission approves rezoning for SpaceX's Colossus 3 data-center campus, KJZZ reports"
 summary: "KJZZ reports that Cochise County, Arizona, approved a rezoning request for SpaceX's proposed Colossus 3 data-center campus after a hearing of nearly 10 hours. It is a land-use step, not a permit to build. We could not confirm the 7-2 vote or the $50 billion and 6 GW figures in the text we read."
-seoTitle: "Cochise County approves SpaceX Colossus 3 rezoning"
+seoTitle: "Cochise approves SpaceX Colossus 3 rezoning"
 seoDescription: "KJZZ reported on 10 Dec 2026 that Cochise County approved rezoning for SpaceX's Colossus 3 data center; a land-use step, not a building permit."
 lang: en
 publishedAt: 2026-12-11T21:00:00Z
