@@ -4,7 +4,7 @@ summary: "Longrun describes itself as a technical research organization focused 
 seoTitle: "Longrun: alignment lab from Magic's team"
 seoDescription: "Longrun, a research organization with talent from Magic, says it will work on robust alignment and tools for pacing frontier AI."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Longrun"
   - "Magic"
