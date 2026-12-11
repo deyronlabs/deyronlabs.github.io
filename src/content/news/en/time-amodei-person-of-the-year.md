@@ -4,7 +4,7 @@ summary: "TIME published its 2026 Person of the Year profile of Anthropic CEO Da
 seoTitle: "TIME names Dario Amodei Person of the Year 2026"
 seoDescription: "TIME's 10 Dec 2026 Person of the Year profile of Anthropic CEO Dario Amodei draws on interviews with more than 40 people and includes critics."
 lang: en
-publishedAt: 2026-12-11T21:00:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - TIME
   - Dario Amodei
