@@ -4,7 +4,7 @@ summary: "Midjourney V9 became the default image model on 9 December 2026. Midjo
 seoTitle: "Midjourney V9 is now the default"
 seoDescription: "Midjourney V9 became the default on 9 December 2026, adding a 4K upscaler and Thinking mode. Edits still use the V8.2 model."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Midjourney"
   - "Midjourney V9"
