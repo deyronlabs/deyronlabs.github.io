@@ -4,7 +4,7 @@ summary: "Republican Senator Josh Hawley introduced the Moratorium on AI Data Ce
 seoTitle: "Hawley bill would pause AI data centers"
 seoDescription: "Sen. Josh Hawley's 9 Dec 2026 bill would pause AI data center construction and upgrades for a year unless five conditions are met."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - Josh Hawley
   - Moratorium on AI Data Centers Act
