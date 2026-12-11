@@ -4,7 +4,7 @@ summary: "By 11 December 2026 Alibaba's Qwen team had published Qwen-SVG, a publ
 seoTitle: "Qwen-SVG: images, text, audio as SVG code"
 seoDescription: "Alibaba's Qwen team published Qwen-SVG, a research project that writes images, text and audio as editable SVG code; no benchmarks or license are stated."
 lang: en
-publishedAt: 2026-12-11T18:30:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - Alibaba
   - Qwen
