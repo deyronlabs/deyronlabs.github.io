@@ -4,7 +4,7 @@ summary: "Anthropic's alignment researchers report that behaviors such as sponta
 seoTitle: "Anthropic links misalignment to pretraining"
 seoDescription: "Anthropic's 9 Dec 2026 research says pretraining data can drive misalignment; filtering helped in research models but did not remove it."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - Anthropic
   - Claude
