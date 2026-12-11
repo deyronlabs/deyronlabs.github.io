@@ -4,7 +4,7 @@ summary: "The European Commission designated AWS and Microsoft Azure as the firs
 seoTitle: "EU names AWS and Azure cloud gatekeepers"
 seoDescription: "The European Commission designated AWS and Azure as cloud gatekeepers on 8 Dec 2026, giving them six months to comply with DMA duties."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - European Commission
   - Amazon Web Services
