@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Black Forest Labs, the German maker of the FLUX im
 seoTitle: "Black Forest Labs buys mimic robotics"
 seoDescription: "Black Forest Labs acquired Zurich-based mimic robotics on 10 Dec 2026; 60+ staff form a robotics division. Deal terms were not disclosed."
 lang: en
-publishedAt: 2026-12-11T17:50:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - Black Forest Labs
   - mimic robotics
