@@ -1,7 +1,7 @@
 ---
 title: "Apple's HomeView 27.3 lets third-party voice conversation apps appear on HomeView when paired with an iPhone on iOS 27.3"
 summary: "Apple released HomeView Software 27.3 on 10 December 2026. Supported third-party voice-based conversation apps appear on HomeView when connected to an iPhone running iOS 27.3 or later. Apple does not name the apps; press reports have said ChatGPT, Claude and Gemini."
-seoTitle: "Apple HomeView 27.3 adds third-party voice AI apps"
+seoTitle: "Apple HomeView 27.3 adds third-party voice apps"
 seoDescription: "Apple's HomeView 27.3, released 10 Dec 2026, shows supported third-party voice conversation apps from an iPhone on iOS 27.3 or later."
 lang: en
 publishedAt: 2026-12-11T21:00:00Z
