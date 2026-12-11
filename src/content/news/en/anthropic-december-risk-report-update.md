@@ -4,7 +4,7 @@ summary: "In updates dated 10 December 2026, Anthropic moved its rating of catas
 seoTitle: "Anthropic raises misalignment risk rating"
 seoDescription: "Anthropic's 10 December 2026 risk update moves misalignment risk from very low to low and calls automated AI R&D risk uncertain."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - "Anthropic"
 topics:
