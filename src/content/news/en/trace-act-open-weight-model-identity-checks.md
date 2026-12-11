@@ -4,7 +4,7 @@ summary: "Representatives Josh Gottheimer and John Moolenaar introduced the TRAC
 seoTitle: "TRACE Act: ID checks for some AI downloads"
 seoDescription: "A bipartisan House bill filed on 9 Dec 2026 would make Hugging Face and GitHub register users of powerful models from foreign adversaries."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - TRACE Act
   - Josh Gottheimer
