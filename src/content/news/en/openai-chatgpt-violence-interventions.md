@@ -4,7 +4,7 @@ summary: "OpenAI is gradually rolling out in-chat warnings, closed conversations
 seoTitle: "ChatGPT adds 24-hour pauses over violence"
 seoDescription: "On 9 Dec 2026 OpenAI began rolling out ChatGPT warnings, closed chats and 24-hour account pauses for persistent concern about violence."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - OpenAI
   - ChatGPT
