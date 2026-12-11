@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Meta launched Muse for Small Business in Australia
 seoTitle: "Meta Muse for Small Business in Australia"
 seoDescription: "Meta launched Muse for Small Business in Australia on 10 December 2026, free to start, with Xero, HubSpot and Zendesk connectors."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Meta"
   - "Muse"
