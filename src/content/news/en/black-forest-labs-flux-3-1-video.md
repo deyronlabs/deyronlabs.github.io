@@ -4,7 +4,7 @@ summary: "Black Forest Labs released FLUX 3.1 Video, a reference-to-video model 
 seoTitle: "FLUX 3.1 Video: images, clips, audio to video"
 seoDescription: "Black Forest Labs' FLUX 3.1 Video turns image, clip and audio references into video; the lab cites Design Arena rankings dated 9 Dec 2026."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - Black Forest Labs
   - FLUX 3.1 Video
