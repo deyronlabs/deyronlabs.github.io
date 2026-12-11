@@ -4,7 +4,7 @@ summary: "On 8 December 2026 Intuit and Anthropic announced two plugins for Clau
 seoTitle: "QuickBooks plugin comes to Claude"
 seoDescription: "Intuit and Anthropic launched a QuickBooks plugin in Claude on 8 December 2026, with ledger read and write access, in the US."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Anthropic"
   - "Intuit"
