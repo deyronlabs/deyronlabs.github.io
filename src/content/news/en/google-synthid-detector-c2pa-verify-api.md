@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Google said SynthID Detector now checks uploaded i
 seoTitle: "SynthID Detector adds C2PA checks"
 seoDescription: "Since 10 December 2026, Google's SynthID Detector also reads C2PA credentials, and a Verify AI API for images is generally available."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Google"
   - "SynthID"
