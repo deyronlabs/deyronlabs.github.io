@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Anthropic said Claude Duet, its proactive agent, i
 seoTitle: "Claude Duet leaves preview in 150+ countries"
 seoDescription: "Anthropic's Claude Duet left research preview on 10 Dec 2026: no waitlist, 150+ countries, Pro, Max, Ultra and Team plans; EEA, UK, Switzerland not yet."
 lang: en
-publishedAt: 2026-12-11T17:40:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - Anthropic
   - Claude Duet
