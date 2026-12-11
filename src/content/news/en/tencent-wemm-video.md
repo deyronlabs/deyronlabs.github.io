@@ -4,7 +4,7 @@ summary: "Tencent published the WeMM-Video model family on Hugging Face, with a 
 seoTitle: "Tencent WeMM-Video: open 9B and 35B models"
 seoDescription: "Tencent's WeMM-Video, updated on Hugging Face on 8 Dec 2026, understands video with sound; 9B and 35B-A3B models under Apache 2.0."
 lang: en
-publishedAt: 2026-12-11T21:00:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - Tencent
   - WeMM-Video
