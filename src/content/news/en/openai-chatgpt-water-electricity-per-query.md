@@ -4,7 +4,7 @@ summary: "OpenAI published per-query estimates for July 2026: a median of 0.33 w
 seoTitle: "OpenAI: 0.33 Wh per median ChatGPT query"
 seoDescription: "OpenAI's 9 Dec 2026 report puts a median ChatGPT or Codex query at 0.33 Wh and 0.002 mL of on-site water; the average is 2.9 Wh."
 lang: en
-publishedAt: 2026-12-10T06:30:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - OpenAI
   - ChatGPT
