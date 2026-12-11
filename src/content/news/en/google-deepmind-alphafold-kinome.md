@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Google DeepMind introduced AlphaFold Kinome, a mod
 seoTitle: "DeepMind releases AlphaFold Kinome"
 seoDescription: "AlphaFold Kinome, announced 10 December 2026, ships 150 million kinase predictions across six species for non-commercial research."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:24:00Z
 entities:
   - "Google DeepMind"
   - "AlphaFold Kinome"
