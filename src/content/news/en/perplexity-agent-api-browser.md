@@ -4,7 +4,7 @@ summary: "On 10 December 2026 Perplexity added a Chromium browser to its Agent A
 seoTitle: "Perplexity Agent API gets a browser"
 seoDescription: "Perplexity added a Chromium browser tool to its Agent API on 10 December 2026, with no separate browser fee."
 lang: en
-publishedAt: 2026-12-11T07:00:00Z
+publishedAt: 2026-12-11T20:25:00Z
 entities:
   - "Perplexity"
 topics:
