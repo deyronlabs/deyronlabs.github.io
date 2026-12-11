@@ -4,7 +4,7 @@ summary: "Anthropic made async tools generally available in the Claude Messages 
 seoTitle: "Claude async tools: no more waiting on calls"
 seoDescription: "Anthropic's async tools, announced 9 December 2026, let Claude keep working while a long-running tool call finishes in the background."
 lang: en
-publishedAt: 2026-12-10T17:45:00Z
+publishedAt: 2026-12-11T20:23:00Z
 entities:
   - "Anthropic"
   - "Claude"
