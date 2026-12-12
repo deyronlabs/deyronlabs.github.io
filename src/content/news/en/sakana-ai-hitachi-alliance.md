@@ -4,7 +4,7 @@ summary: "Sakana AI and Hitachi announced a strategic alliance on 11 December 20
 seoTitle: "Sakana AI and Hitachi form AI security pact"
 seoDescription: "Sakana AI and Hitachi announced an alliance on 11 December 2026 on cybersecurity and sovereign AI for social infrastructure in Japan."
 lang: en
-publishedAt: 2026-12-12T06:54:00Z
+publishedAt: 2026-12-12T18:23:13Z
 entities:
   - "Sakana AI"
   - "Hitachi"
