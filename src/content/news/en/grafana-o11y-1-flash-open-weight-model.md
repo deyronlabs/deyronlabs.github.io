@@ -4,7 +4,7 @@ summary: "Grafana Labs released O11y-1 Flash on 10 December 2026, a fine-tune of
 seoTitle: "Grafana releases open-weight O11y-1 Flash"
 seoDescription: "Grafana Labs released O11y-1 Flash, a Qwen3.8-27B fine-tune under Apache 2.0, on 10 December 2026 and reports 81.3% on o11y-bench."
 lang: en
-publishedAt: 2026-12-12T17:30:00Z
+publishedAt: 2026-12-12T18:23:00Z
 entities:
   - Grafana Labs
   - O11y-1 Flash
