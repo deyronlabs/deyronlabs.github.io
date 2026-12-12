@@ -41,7 +41,7 @@ On 11 December 2026 OpenAI introduced GPT-6.3 Astra, a new version of its top mo
 
 - **Price (OpenAI):** unchanged from GPT-6.2 Astra at $8 per million input tokens, $0.40 for cached input and $40 for output. The API model ID is `gpt-6.3-astra`.
 - **Availability:** rolling out from launch day in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users.
-- **Usage and speed:** OpenAI says it is giving Plus, Pro and Business users 3x the GPT-6.3 Astra usage they had with GPT-6.2 Astra, and that standard and fast API modes are 25% faster.
+- **Usage and speed:** OpenAI says it is giving Plus, Pro and Business users three times as much usage of this model as they had of GPT-6.2 Astra, and that standard and fast API modes are 25% faster.
 - **Audio and video:** the model can process sound directly as tokens. Audio and video understanding is rolling out in ChatGPT and Codex, and is available through the Responses API and the Agents API.
 - **Persistent mode:** in Codex and the Responses API the model can keep working for hours, sometimes more than a day. On a math research set OpenAI reports 78.5%, against 67.3% at maximum effort.
 - **Benchmarks (OpenAI):** on Terminal-Bench 4.1 OpenAI reports 67.3% at $4.40 per task, against 65.8% at $14.30 for Claude Opus 5.5. It does not lead everywhere: in OpenAI's own table Claude Fable 5.2 is higher on the Artificial Analysis Intelligence Index (64.8 against 64.0) and on FrontierCode-AA 2.0 (48.8% against 48.4%).
