@@ -5,7 +5,7 @@ seoTitle: "Attacks on US unemployment systems, AI claimed"
 seoDescription: "AP reported on 10 Dec 2026 that unemployment systems in at least 17 US states were attacked; the AI link rests on one unnamed official."
 lang: en
 publishedAt: 2026-12-11T20:23:00Z
-updatedAt: 2026-12-12T06:55:00Z
+updatedAt: 2026-12-12T18:23:29Z
 entities:
   - Associated Press
   - US Department of Labor
