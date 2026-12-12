@@ -4,7 +4,7 @@ summary: "SCMP and China Daily reported on 12 December 2026 that Huawei rotating
 seoTitle: "Huawei Ascend tops 1 million chips: reports"
 seoDescription: "Press reports on 12 December 2026 say Huawei's Ascend chip shipments passed 1 million units this year, with tenfold growth expected in five years."
 lang: en
-publishedAt: 2026-12-12T18:30:00Z
+publishedAt: 2026-12-12T18:23:06Z
 entities:
   - Huawei
   - Ascend
