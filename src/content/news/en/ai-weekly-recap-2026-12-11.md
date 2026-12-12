@@ -26,6 +26,8 @@ topics:
 translationKey: ai-weekly-recap-2026-12-11
 image: /images/news/ai-weekly-recap-2026-12-11.jpg
 imageAlt: "Deyron Labs AI News This Week, 11 December 2026: Nvidia probes, AI attacks, Claude risk update"
+video: "https://www.youtube.com/watch?v=2aiCwnaHJ_E"
+videoPublishedAt: 2026-12-11
 sources:
   - title: "NVIDIA Corporation Form 10-Q for the quarter ended 25 October 2026"
     url: "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
