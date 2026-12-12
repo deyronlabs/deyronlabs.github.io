@@ -4,7 +4,7 @@ summary: "A National Security Presidential Memorandum dated 11 December 2026 giv
 seoTitle: "NSPM-19: federal cyber deadlines for AI era"
 seoDescription: "NSPM-19, dated 11 Dec 2026, gives US civilian agencies 30 days to inventory internet-facing systems and 90 days to assess and remediate them."
 lang: en
-publishedAt: 2026-12-12T06:54:00Z
+publishedAt: 2026-12-12T18:22:38Z
 entities:
   - "White House"
   - "Donald Trump"
