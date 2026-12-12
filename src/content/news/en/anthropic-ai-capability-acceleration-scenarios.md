@@ -4,7 +4,7 @@ summary: "A paper published by Anthropic on 10 December 2026 models how automati
 seoTitle: "Anthropic paper: AI progress may double pace"
 seoDescription: "An Anthropic paper of 10 Dec 2026 finds most of 219 scenarios put its AI capability index above 300 by end-2028 if progress is not paced."
 lang: en
-publishedAt: 2026-12-12T06:54:00Z
+publishedAt: 2026-12-12T18:22:53Z
 entities:
   - "Anthropic"
   - "Epoch AI"
