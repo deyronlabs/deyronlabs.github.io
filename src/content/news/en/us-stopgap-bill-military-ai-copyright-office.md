@@ -4,7 +4,7 @@ summary: "President Trump signed H.R. 1520 on 12 December 2026, funding the gove
 seoTitle: "US stopgap law: $2B for military cyber and AI"
 seoDescription: "H.R. 1520, signed on 12 December 2026, is a stopgap funding law whose text adds $2 billion for Pentagon cybersecurity and artificial intelligence."
 lang: en
-publishedAt: 2026-12-12T18:30:00Z
+publishedAt: 2026-12-12T18:23:09Z
 entities:
   - US Congress
   - US Department of Defense
