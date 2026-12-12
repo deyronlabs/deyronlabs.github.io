@@ -4,7 +4,7 @@ summary: "Unitree's RobotSkills repository on GitHub offers 18 skills across 15 
 seoTitle: "Unitree open-sources RobotSkills for agents"
 seoDescription: "Unitree's RobotSkills library, read on 12 December 2026, lists 18 Apache 2.0 skills that AI agents can use to control its robots."
 lang: en
-publishedAt: 2026-12-12T18:30:00Z
+publishedAt: 2026-12-12T18:23:23Z
 entities:
   - Unitree
   - RobotSkills
