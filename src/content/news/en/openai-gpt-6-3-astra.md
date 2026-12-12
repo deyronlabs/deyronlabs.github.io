@@ -20,6 +20,8 @@ topics:
   - Safety
   - Security
 translationKey: openai-gpt-6-3-astra
+video: https://youtu.be/84eJ1h9T2zw
+videoPublishedAt: 2026-12-12T18:50:16Z
 image: /images/news/openai-gpt-6-3-astra-2026-12-12.jpg
 imageAlt: "Deyron Labs graphic: OpenAI GPT-6.3 Astra, API price unchanged at $8 input and $40 output per million tokens, 3x usage for Plus, Pro and Business; figures reported by OpenAI"
 sources:
