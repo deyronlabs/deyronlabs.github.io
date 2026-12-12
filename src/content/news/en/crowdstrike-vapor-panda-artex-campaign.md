@@ -5,7 +5,7 @@ seoTitle: "CrowdStrike: VAPOR PANDA used ARTEX AI agents"
 seoDescription: "CrowdStrike now says VAPOR PANDA ran ARTEX AI agents against about 290 organizations in nearly 60 countries, per a 10 December 2026 report."
 lang: en
 publishedAt: 2026-10-30T07:30:00Z
-updatedAt: 2026-12-12T17:30:00Z
+updatedAt: 2026-12-12T18:23:32Z
 entities:
   - CrowdStrike
   - VAPOR PANDA
