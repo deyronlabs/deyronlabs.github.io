@@ -4,7 +4,7 @@ summary: "Cloudflare released Infire under the Apache 2.0 license on 11 December
 seoTitle: "Cloudflare open-sources Infire inference engine"
 seoDescription: "Cloudflare released Infire, a Rust inference engine, under Apache 2.0 on 11 December 2026, reporting up to 44% faster prefill than SGLang 0.5.18."
 lang: en
-publishedAt: 2026-12-12T17:30:00Z
+publishedAt: 2026-12-12T18:23:16Z
 entities:
   - Cloudflare
   - Infire
