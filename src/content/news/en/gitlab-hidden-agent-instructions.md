@@ -4,7 +4,7 @@ summary: "The Hacker News reported on 11 December 2026 that GitLab work item pag
 seoTitle: "GitLab hid instructions for AI agents: report"
 seoDescription: "The Hacker News reported on 11 December 2026 that GitLab work item pages carried hidden instructions aimed at AI coding agents."
 lang: en
-publishedAt: 2026-12-12T18:30:00Z
+publishedAt: 2026-12-12T18:23:19Z
 entities:
   - GitLab
   - The Hacker News
