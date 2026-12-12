@@ -4,7 +4,7 @@ summary: "A Bureau of Industry and Security rule on critical quantum and semicon
 seoTitle: "US plans quantum and chip-tech export controls"
 seoDescription: "A US Commerce rule on critical quantum and semiconductor technology controls is set for Federal Register publication on 15 December 2026."
 lang: en
-publishedAt: 2026-12-12T18:30:00Z
+publishedAt: 2026-12-12T18:22:56Z
 entities:
   - Bureau of Industry and Security
   - US Department of Commerce
