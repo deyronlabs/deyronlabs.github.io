@@ -4,7 +4,7 @@ summary: "AIR Research Lab says a variant of the Shai-Hulud worm planted files i
 seoTitle: "AI Hulud worm targets AI coding agents"
 seoDescription: "AIR Research Lab says the AI Hulud worm planted agent config files in 345 repositories across 39 accounts in 44 minutes on 7 December 2026."
 lang: en
-publishedAt: 2026-12-12T17:30:00Z
+publishedAt: 2026-12-12T18:22:47Z
 entities:
   - AIR Research Lab
   - AI Hulud
