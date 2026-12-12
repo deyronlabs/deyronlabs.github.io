@@ -1,13 +1,16 @@
 ---
 title: "Cyberattacks hit unemployment systems in at least 17 US states, and an official told AP they were powered by AI"
-summary: "AP reports that unemployment-insurance systems in at least 17 states were hit over six days from 4 December 2026, with at least seven portals taken offline. The AI link comes from one unnamed official quoted by AP; the Labor Department did not respond, and AP says not all outages are clearly connected."
+summary: "AP reports unemployment-insurance systems in at least 17 US states were hit from 4 December 2026. On 11 December Maryland declared a state of emergency over AI-driven cyber incidents and said its claims system is offline. The state gave no forensic detail on how AI was used."
 seoTitle: "Attacks on US unemployment systems, AI claimed"
 seoDescription: "AP reported on 10 Dec 2026 that unemployment systems in at least 17 US states were attacked; the AI link rests on one unnamed official."
 lang: en
 publishedAt: 2026-12-11T20:23:00Z
+updatedAt: 2026-12-12T06:55:00Z
 entities:
   - Associated Press
   - US Department of Labor
+  - State of Maryland
+  - Wes Moore
 topics:
   - Security
   - Policy
@@ -19,6 +22,10 @@ sources:
     url: "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
     publisher: "Associated Press"
     primary: true
+  - title: "Governor Moore declares State of Emergency to protect Marylanders against recent AI-driven cyber incidents"
+    url: "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+    publisher: "Office of the Governor of Maryland, 11 December 2026"
+    primary: true
 ---
 
 ## What happened
@@ -27,6 +34,7 @@ The Associated Press reported, in a story updated on 10 December 2026, that unem
 
 ## Key details
 
+- **Update, 11 December (Maryland):** Governor Wes Moore declared a state of emergency over AI-driven cyber incidents. The state says its unemployment insurance system, BEACON, is temporarily offline to protect data, with claims filing and weekly certifications paused and no restoration time given. It attributes the incidents to adversaries using advanced AI tools, without publishing forensic detail, naming an attacker or giving counts of affected people. Residents are told to watch for phishing and use only official channels.
 - **Scale (per AP):** at least 17 states over six days; at least seven state portals offline.
 - **What was seen:** spikes in claims filed in the names of dead people, and unusual changes to email addresses and bank details. AP attributes all of this to one unnamed official from an affected state.
 - **Offline states:** at one point AP found nine states with systems offline: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin. AP says it is "not clear" that all of them were related to attacks.
@@ -36,4 +44,6 @@ The Associated Press reported, in a story updated on 10 December 2026, that unem
 
 ## Why it matters
 
-If automated agents are being used to file large numbers of fraudulent claims, government portals built for human applicants have to separate people from software. For now the AI element is an unnamed official's description, not a finding, and the outages may have more than one cause. The things to watch are statements from the Labor Department or state agencies.
+If automated agents are being used to file large numbers of fraudulent claims, government portals built for human applicants have to separate people from software. Maryland's government now attributes its incidents to AI-using attackers, but it has published no technical evidence, and the outages in other states may have other causes. The things to watch are statements from the Labor Department or state agencies.
+
+> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this update.
