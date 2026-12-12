@@ -4,7 +4,7 @@ summary: "OpenAI introduced GPT-6.3 Astra on 11 December 2026. API prices stay a
 seoTitle: "GPT-6.3 Astra: same price, audio input"
 seoDescription: "OpenAI released GPT-6.3 Astra on 11 Dec 2026 at $8 input and $40 output per million tokens. Audio input, persistent mode; benchmarks are OpenAI's."
 lang: en
-publishedAt: 2026-12-12T06:54:00Z
+publishedAt: 2026-12-12T18:22:34Z
 entities:
   - "OpenAI"
   - "GPT-6.3 Astra"
