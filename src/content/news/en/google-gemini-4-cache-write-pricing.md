@@ -4,7 +4,7 @@ summary: "A Gemini API changelog entry dated 11 December 2026 says cache writes 
 seoTitle: "Gemini 4 cache writes cost 1.25x from Jan 12"
 seoDescription: "From 12 January 2027 Google will bill Gemini 4 cache writes at 1.25x the base input rate, per the Gemini API changelog dated 11 December 2026."
 lang: en
-publishedAt: 2026-12-12T06:54:00Z
+publishedAt: 2026-12-12T18:22:44Z
 entities:
   - "Google"
   - "Gemini 4"
