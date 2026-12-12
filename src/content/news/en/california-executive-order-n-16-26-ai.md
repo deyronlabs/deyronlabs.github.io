@@ -4,7 +4,7 @@ summary: "Executive Order N-16-26, dated 11 December 2026, tells California agen
 seoTitle: "California AI order: shutdown guidance, RSI"
 seoDescription: "Governor Newsom's order N-16-26 asks for AI shutdown guidance, metrics on automated AI research, and a 72-hour directive to retire weak encryption."
 lang: en
-publishedAt: 2026-12-12T06:54:00Z
+publishedAt: 2026-12-12T18:22:41Z
 entities:
   - "Gavin Newsom"
   - "State of California"
