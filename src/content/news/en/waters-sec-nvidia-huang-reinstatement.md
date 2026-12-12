@@ -4,7 +4,7 @@ summary: "CNBC reported on 11 December 2026 that US Representative Maxine Waters
 seoTitle: "Waters asks SEC to probe Huang's return: CNBC"
 seoDescription: "CNBC reported on 11 December 2026 that Rep. Maxine Waters asked the SEC to examine how Jensen Huang returned as Nvidia chief executive."
 lang: en
-publishedAt: 2026-12-12T18:30:00Z
+publishedAt: 2026-12-12T18:23:26Z
 entities:
   - Maxine Waters
   - Nvidia
