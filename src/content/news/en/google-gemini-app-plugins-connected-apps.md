@@ -4,7 +4,7 @@ summary: "On 10 December 2026, Google began rolling out three Gemini app plugins
 seoTitle: "Gemini app gets plugins and 70+ connected apps"
 seoDescription: "Google began rolling out Productivity, Travel and Business plugins in the Gemini app on 10 December 2026 and says it has 70+ connected apps."
 lang: en
-publishedAt: 2026-12-12T17:30:00Z
+publishedAt: 2026-12-12T18:22:50Z
 entities:
   - Google
   - Gemini
