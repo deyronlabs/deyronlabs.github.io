@@ -67,7 +67,7 @@ Early outside reaction, as reported by The Decoder:
 - MIT mathematician Andrew Sutherland used Claude Code to check OpenAI's Lean proofs. The extended Riemann hypothesis proof passed every test he ran, and several versions of the abc conjecture passed too. Such tests check the statements as written in Lean, not whether they match what the manuscripts claim.
 - Mathematics professor Abhishek Saha described the Riemann proof as "a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics", and noted that it relies heavily on two other long AI-generated papers.
 
-We did not read the manuscripts in full or run the Lean code ourselves.
+We did not read the manuscripts themselves or run the Lean code.
 
 ## Why it matters
 
