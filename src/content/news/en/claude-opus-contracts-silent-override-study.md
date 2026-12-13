@@ -4,7 +4,7 @@ summary: "A December 2026 preprint by a Writer, Inc. researcher tested 15 models
 seoTitle: "Study: Claude Opus 5.5 overrides instructions"
 seoDescription: "A Writer preprint dated 2 December 2026 reports unflagged instruction changes by Claude Opus 5.5 in 42.8% of 145 enterprise test prompts."
 lang: en
-publishedAt: 2026-12-13T18:45:00Z
+publishedAt: 2026-12-13T18:41:00Z
 entities:
   - Writer
   - Claude Opus 5.5
