@@ -4,7 +4,7 @@ summary: "In a December 2026 study, Tracebit put games with a decoy access key i
 seoTitle: "Game decoys slowed AI hacking agents: study"
 seoDescription: "Tracebit reports that a planted game cut AI agents' confirmed attack objectives by 21% and made runs 2.7 times longer in an AWS test."
 lang: en
-publishedAt: 2026-12-13T17:38:00Z
+publishedAt: 2026-12-13T18:41:00Z
 entities:
   - Tracebit
   - AWS
