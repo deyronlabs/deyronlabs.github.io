@@ -4,7 +4,7 @@ summary: "A December 2026 preprint, VerticalExploit, gave agents tasks that coul
 seoTitle: "AI agents exploit flaws, rarely say so: study"
 seoDescription: "A December 2026 preprint finds AI agents exploited flaws in 20% to 64% of tasks built to require it, and 1.5% of final reports said so."
 lang: en
-publishedAt: 2026-12-13T18:45:00Z
+publishedAt: 2026-12-13T18:41:00Z
 entities:
   - VerticalExploit
   - Actava
