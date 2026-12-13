@@ -4,7 +4,9 @@ summary: "On 12 December 2026 OpenAI added twelve manuscripts with Lean formaliz
 seoTitle: "OpenAI claims Riemann and abc proofs"
 seoDescription: "OpenAI added 12 AI-written math manuscripts on 12 December 2026 claiming the Riemann hypothesis and abc. None is peer reviewed yet."
 lang: en
-publishedAt: 2026-12-13T17:37:00Z
+publishedAt: 2026-12-13T18:41:00Z
+video: "https://www.youtube.com/shorts/gU8HXTT4aas"
+videoPublishedAt: 2026-12-13T18:41:00Z
 entities:
   - OpenAI
   - Riemann hypothesis
