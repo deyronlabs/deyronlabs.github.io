@@ -4,7 +4,7 @@ summary: "In Miami on 12 December 2026, Australia's Prime Minister Anthony Alban
 seoTitle: "Albanese: AI firms must help stop hacking"
 seoDescription: "Australia's PM said on 12 December 2026 he would tell AI company leaders to be a solution to global hacking, not an accelerant."
 lang: en
-publishedAt: 2026-12-13T18:45:00Z
+publishedAt: 2026-12-13T18:41:00Z
 entities:
   - Anthony Albanese
   - Australia
