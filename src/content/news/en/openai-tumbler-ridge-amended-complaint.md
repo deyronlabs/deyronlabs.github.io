@@ -4,7 +4,7 @@ summary: "Plaintiffs filed an amended complaint against OpenAI and Sam Altman in
 seoTitle: "OpenAI faces amended Tumbler Ridge lawsuit"
 seoDescription: "An 8 December 2026 amended complaint alleges OpenAI flagged an attacker's ChatGPT account eight months before the Tumbler Ridge shooting."
 lang: en
-publishedAt: 2026-12-13T18:45:00Z
+publishedAt: 2026-12-13T18:41:00Z
 entities:
   - OpenAI
   - ChatGPT
