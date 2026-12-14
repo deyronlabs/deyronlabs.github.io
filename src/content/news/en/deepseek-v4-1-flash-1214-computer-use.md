@@ -4,8 +4,7 @@ summary: "DeepSeek's changelog for 14 December 2026 says deepseek-flash now runs
 seoTitle: "DeepSeek V4.1-Flash-1214 adds computer use"
 seoDescription: "DeepSeek moved deepseek-flash to V4.1-Flash-1214 on 14 December 2026: computer use, unchanged price and 61.1 on Terminal-Bench 4.1 (own figure)."
 lang: en
-publishedAt: 2026-12-14T17:50:00Z
-updatedAt: 2026-12-14T18:45:00Z
+publishedAt: 2026-12-14T19:52:48Z
 entities:
   - DeepSeek
   - DeepSeek-V4.1-Flash-1214
