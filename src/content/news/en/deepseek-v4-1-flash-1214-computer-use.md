@@ -18,6 +18,8 @@ topics:
 translationKey: deepseek-v4-1-flash-1214-computer-use
 image: /images/news/deepseek-v4-1-flash-1214-computer-use-2026-12-14.jpg
 imageAlt: "Deyron Labs graphic: DeepSeek V4.1-Flash-1214 adds computer use; Terminal-Bench 4.1 score 39.2 to 61.1, DeepSeek's own figures; API price unchanged"
+video: "https://www.youtube.com/shorts/U4P6enElRBA"
+videoPublishedAt: 2026-12-14T19:54:57Z
 sources:
   - title: "DeepSeek API docs: change log, entry of 2026-12-14"
     url: "https://api-docs.deepseek.com/updates/"
