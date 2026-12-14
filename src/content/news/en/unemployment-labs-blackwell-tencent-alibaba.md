@@ -4,7 +4,7 @@ summary: "Unemployment Labs, in a report dated 12 December 2026, says Tencent's 
 seoTitle: "Tencent, Alibaba models show Blackwell traces"
 seoDescription: "A 12 December 2026 independent report says six Chinese AI labs' models show Nvidia Blackwell traces. The findings are not confirmed by the companies."
 lang: en
-publishedAt: 2026-12-14T06:45:00Z
+publishedAt: 2026-12-14T19:49:49Z
 entities:
   - Nvidia
   - Tencent
