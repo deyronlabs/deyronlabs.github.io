@@ -4,7 +4,7 @@ summary: "In a CBS News 60 Minutes interview aired on 13 December 2026, Anthropi
 seoTitle: "Amodei on 60 Minutes: no model too dangerous"
 seoDescription: "Anthropic CEO Dario Amodei told 60 Minutes on 13 December 2026 that no model is too dangerous to release and that he wants a circuit-breaker."
 lang: en
-publishedAt: 2026-12-14T06:45:00Z
+publishedAt: 2026-12-14T19:51:42Z
 entities:
   - Anthropic
   - Dario Amodei
