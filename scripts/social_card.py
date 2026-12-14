@@ -1,9 +1,19 @@
 #!/usr/bin/env python3
 """Deyron Labs card generator (Inter, #1a1a1a, green #22c55e, amber #f59e0b).
 Usage: social_card.py spec.json   (spec: tag, title, bullets[], footer, outputs[{path,w,h}])"""
-import json, sys
+import json, os, sys
 from PIL import Image, ImageDraw, ImageFont
 F = "/usr/share/fonts/opentype/inter/"
+CUBE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public", "brand", "cube-official.png")
+def paste_cube(im, w, h, content_end):
+    """Official cube (never drawn by hand), bottom right. Shrinks if the text reaches into that corner."""
+    W, H = im.size; S = W / w
+    ch = int((120 * w / 1080 if h > w else 100 * w / 1280) * S)
+    right, bottom = W - int(67 * w / 1280 * S), H - int(65 * w / 1280 * S)
+    ch = max(int(ch * 0.6), min(ch, bottom - int(content_end)))
+    c = Image.open(CUBE).convert("RGBA"); c = c.crop(c.getbbox())
+    c = c.resize((round(c.width * ch / c.height), ch), Image.LANCZOS)
+    im.paste(c, (right - c.width, bottom - ch), c)
 def font(w, s): return ImageFont.truetype(F + f"Inter-{w}.otf", s)
 GREEN, AMBER, WHITE, GREY, BG = "#22c55e", "#f59e0b", "#ffffff", "#9a9a9a", "#1a1a1a"
 def wrap(d, text, f, maxw):
@@ -45,9 +55,12 @@ def render(spec, w, h, path):
         for l in ls: d.text((pad+int(fb.size*1.3), y), l, font=fb, fill=WHITE); y += bh
         y += int(fb.size*0.45)
     fy = H - int(pad*0.8) - int(ff.size*2.7)
-    for l in wrap(d, spec["footer"], ff, maxw):
+    content_end = y
+    cube_room = int((170 if h > w else 130) * w / (1080 if h > w else 1280) * S)  # keep the footer clear of the cube
+    for l in wrap(d, spec["footer"], ff, maxw - cube_room):
         d.text((pad, fy), l, font=ff, fill=AMBER); fy += int(ff.size*1.3)
     d.text((pad, fy+int(ff.size*0.3)), "deyronlabs.com", font=font("Bold", int(ff.size*1.15)), fill=GREY)
+    paste_cube(im, w, h, content_end)
     im = im.resize((w, h), Image.LANCZOS)
     if path.endswith(".jpg"): im.save(path, quality=92)
     else: im.save(path)
