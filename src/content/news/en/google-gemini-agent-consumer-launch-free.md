@@ -4,7 +4,7 @@ summary: "Google announced a new Gemini agent on 14 December 2026. It keeps one 
 seoTitle: "Gemini agent is free in four countries"
 seoDescription: "Google launched a free Gemini agent on 14 December 2026 in the US, Canada, Australia and South Korea, with more countries due early 2027."
 lang: en
-publishedAt: 2026-12-14T17:45:00Z
+publishedAt: 2026-12-14T19:53:47Z
 entities:
   - Google
   - Gemini agent
@@ -17,6 +17,8 @@ topics:
 translationKey: google-gemini-agent-consumer-launch-free
 image: /images/news/google-gemini-agent-consumer-launch-free-2026-12-14.jpg
 imageAlt: "Deyron Labs graphic: Google launches a free Gemini agent on 14 December 2026 in the US, Canada, Australia and South Korea; more countries early next year"
+video: "https://www.youtube.com/watch?v=YrvgDQ7whfk"
+videoPublishedAt: 2026-12-14T19:53:47Z
 sources:
   - title: "Google introduces the new proactive Gemini agent"
     url: "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
