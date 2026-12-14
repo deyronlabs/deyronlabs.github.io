@@ -4,7 +4,7 @@ summary: "In a 9 December 2026 blog post on TensorFlow 2.22, Google says it will
 seoTitle: "TensorFlow 2.22 enters maintenance mode"
 seoDescription: "Google says TensorFlow is now in maintenance mode as of version 2.22: critical bug fixes and dependency updates only, per a 9 December 2026 post."
 lang: en
-publishedAt: 2026-12-14T06:45:00Z
+publishedAt: 2026-12-14T19:49:01Z
 entities:
   - Google
   - TensorFlow
