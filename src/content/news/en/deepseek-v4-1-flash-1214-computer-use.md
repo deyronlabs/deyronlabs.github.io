@@ -1,10 +1,11 @@
 ---
 title: "DeepSeek updates V4.1-Flash to 1214, adds computer use and keeps API prices unchanged"
-summary: "DeepSeek's changelog for 14 December 2026 says deepseek-flash now runs V4.1-Flash-1214, with computer use on macOS and Windows and unchanged prices. DeepSeek reports 61.1 on Terminal-Bench 4.1 against 39.2 for the October version. These are the company's own figures."
+summary: "DeepSeek's changelog for 14 December 2026 says deepseek-flash now runs V4.1-Flash-1214, with computer use on macOS and Windows and unchanged prices. The weights are on Hugging Face under an MIT license. DeepSeek reports 61.1 on Terminal-Bench 4.1, up from 39.2, and says the model still trails leading proprietary models."
 seoTitle: "DeepSeek V4.1-Flash-1214 adds computer use"
 seoDescription: "DeepSeek moved deepseek-flash to V4.1-Flash-1214 on 14 December 2026: computer use, unchanged price and 61.1 on Terminal-Bench 4.1 (own figure)."
 lang: en
 publishedAt: 2026-12-14T17:50:00Z
+updatedAt: 2026-12-14T18:45:00Z
 entities:
   - DeepSeek
   - DeepSeek-V4.1-Flash-1214
@@ -14,6 +15,7 @@ topics:
   - Models
   - Agents
   - China
+  - Open weights
 translationKey: deepseek-v4-1-flash-1214-computer-use
 image: /images/news/deepseek-v4-1-flash-1214-computer-use-2026-12-14.jpg
 imageAlt: "Deyron Labs graphic: DeepSeek V4.1-Flash-1214 adds computer use; Terminal-Bench 4.1 score 39.2 to 61.1, DeepSeek's own figures; API price unchanged"
@@ -30,14 +32,10 @@ sources:
     url: "https://api-docs.deepseek.com/guides/computer_use/"
     publisher: "DeepSeek"
     primary: true
-  - title: "Latest open artifacts (#26): New DeepSeek Today"
-    url: "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
-    publisher: "Interconnects"
-    primary: false
-  - title: "DeepSeek V4.1 Flash jumps from 39.2 to 61.1 on Terminal-Bench 4.1"
-    url: "https://maccus.fr/en/deepseek-v4-1-flash-1214/"
-    publisher: "MACCUS"
-    primary: false
+  - title: "DeepSeek-V4.1-Flash-1214 model card"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    publisher: "DeepSeek on Hugging Face"
+    primary: true
 ---
 
 ## What happened
@@ -50,10 +48,12 @@ On 14 December 2026, DeepSeek updated its V4.1-Flash model to **DeepSeek-V4.1-Fl
 - **Computer use:** the model can operate apps on macOS 14 or later and Windows 11 x64 through DeepSeek Harness, Codex, Claude Code or OpenCode. In Harness it is off by default and asks for approval per app. DeepSeek warns that setting consent to "allow" approves every app request, and suggests it only for unattended runs.
 - **Price, per million tokens (checked 14 December):** off-peak $0.003 for cached input, $0.15 for other input and $0.60 for output; peak rates are double. Peak hours are 01:00-04:00 and 06:00-10:00 UTC on weekdays, excluding Chinese public holidays.
 - **Chips:** DeepSeek says the model was jointly trained on NVIDIA and Ascend 950DT (Huawei) GPUs. It does not say how the work was split.
-- **Open weights:** Interconnects and MACCUS report that the weights are on Hugging Face under an MIT license. The changelog entry does not mention weights, and we could not open the model page ourselves, so we treat this as reported.
+- **Open weights:** the weights are published on Hugging Face under an MIT license. The model page displays 763B parameters for the published files.
+- **Where it stands, per DeepSeek:** the model card says overall performance is "on par with open-source models several times its size, though it still trails leading proprietary models".
+- **Against other models (DeepSeek's table):** on Terminal-Bench 4.1, 1214 scores 61.1, against 68.2 for Kimi K3.1 Pro, 66.4 for Claude Opus 5.5 and 61.5 for GPT-6.2 Sol. On THU-ResearchMath it scores 65.7, against 86.2 for GPT-6.2 Sol and 81.3 for Claude Opus 5.5. On SWE-sweep, DeepSeek lists 13.1 for 1214, above 11.6 for GPT-6.2 Sol and 10.1 for Claude Opus 5.5.
 
 ## Why it matters
 
 Anyone already calling `deepseek-flash` is now using a different model at the same price, so it is worth re-running your own tests, since output and behaviour may change. Computer use gives a model control of real applications: approve only the apps a task needs, and keep sensitive accounts out of reach. The scores are DeepSeek's and should not be read as an independent ranking.
 
-> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article.
+> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article; Claude Opus 5.5 appears in DeepSeek's comparison. We read the model card on 14 December 2026 and did not run the model.
