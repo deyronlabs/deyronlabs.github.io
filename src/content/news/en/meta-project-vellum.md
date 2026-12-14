@@ -4,7 +4,7 @@ summary: "Politico reports, citing newly unsealed court documents, that Meta bou
 seoTitle: "Meta scanned books for AI training: report"
 seoDescription: "Politico reported on 14 December 2026 that Meta cut up and scanned bought books to train Muse Spark models, citing unsealed court documents."
 lang: en
-publishedAt: 2026-12-14T18:45:00Z
+publishedAt: 2026-12-14T19:47:54Z
 entities:
   - Meta
   - Project Vellum
