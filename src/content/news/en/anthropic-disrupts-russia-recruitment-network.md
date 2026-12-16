@@ -4,7 +4,7 @@ summary: "Anthropic reported on 15 December 2026 that it banned a network of acc
 seoTitle: "Claude misused in Russian army recruitment"
 seoDescription: "Anthropic's 15 Dec 2026 report describes banned accounts that used Claude in recruiting foreigners into the Russian army."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:49:48Z
 entities:
   - "Anthropic"
   - "Claude"
