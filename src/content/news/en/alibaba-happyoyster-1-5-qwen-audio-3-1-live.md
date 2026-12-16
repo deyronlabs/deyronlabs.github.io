@@ -4,7 +4,7 @@ summary: "On 16 December 2026 Alibaba announced HappyOyster 1.5, a world model w
 seoTitle: "Alibaba HappyOyster 1.5 and Qwen-Audio 3.1"
 seoDescription: "Alibaba's HappyOyster 1.5 (16 Dec 2026) adds real-time text control and 3+ minute 720p sessions; Qwen-Audio 3.1 adds a live voice model."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:48:58Z
 entities:
   - "Alibaba"
   - "HappyOyster"
