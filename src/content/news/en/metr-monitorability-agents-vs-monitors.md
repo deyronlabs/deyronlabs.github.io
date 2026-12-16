@@ -4,7 +4,7 @@ summary: "The research group METR reported on 15 December 2026 that AI systems u
 seoTitle: "METR: are AI monitors keeping up with agents?"
 seoDescription: "METR's 15 Dec 2026 study of 13 agents and 27 monitors finds both improved, with monitors not clearly pulling ahead."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:47:28Z
 entities:
   - "METR"
   - "Claude Opus 5"
