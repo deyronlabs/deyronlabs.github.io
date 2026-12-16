@@ -4,7 +4,7 @@ summary: "On 15 December 2026 Hugging Face introduced a preview of Diffusers.js,
 seoTitle: "Diffusers.js runs AI models in the browser"
 seoDescription: "Hugging Face's Diffusers.js preview (15 Dec 2026) runs image, video and music generation locally in the browser; downloads 3.6 to 13.1 GB."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:48:48Z
 entities:
   - "Hugging Face"
   - "Diffusers.js"
