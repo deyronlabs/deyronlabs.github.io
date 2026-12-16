@@ -4,7 +4,7 @@ summary: "Google's Gemini Decision 2, announced on 15 December 2026, is a model 
 seoTitle: "Gemini Decision 2: $0.10 per 1M input tokens"
 seoDescription: "Google's Gemini Decision 2 (15 Dec 2026) takes text, images, audio, video and PDFs for $0.10 per 1M input tokens, output free."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:50:18Z
 entities:
   - "Google"
   - "Gemini Decision 2"
