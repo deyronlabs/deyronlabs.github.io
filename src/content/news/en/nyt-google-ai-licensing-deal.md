@@ -4,7 +4,7 @@ summary: "The New York Times Company announced on 15 December 2026 that it is ex
 seoTitle: "NYT licenses content to Google for AI"
 seoDescription: "The New York Times said on 15 Dec 2026 it is licensing content for Google's AI products and services. No sum or duration was given."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:51:18Z
 entities:
   - "The New York Times"
   - "Google"
