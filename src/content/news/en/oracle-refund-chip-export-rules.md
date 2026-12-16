@@ -4,7 +4,7 @@ summary: "Oracle's quarterly filing for the period ended 30 November 2026 says c
 seoTitle: "Oracle to refund $13.3B after new US rules"
 seoDescription: "Oracle's 10-Q for the quarter to 30 Nov 2026 lists $6.5B and $6.8B in refundable prepayments tied to new US regulatory requirements."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:51:38Z
 entities:
   - "Oracle"
   - "SEC"
