@@ -4,7 +4,7 @@ summary: "Sakana AI released Sakana Code and Fugu Max v2 on 15 December 2026. Th
 seoTitle: "Sakana Code: open-source agent, Fugu Max v2"
 seoDescription: "Sakana AI released Sakana Code (Apache 2.0) and Fugu Max v2 on 15 Dec 2026 at $1 input and $4.50 output per million tokens; scores are Sakana's own."
 lang: en
-publishedAt: 2026-12-15T18:10:00Z
+publishedAt: 2026-12-16T05:28:00Z
 entities:
   - Sakana AI
   - Sakana Code
