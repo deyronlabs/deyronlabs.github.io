@@ -17,6 +17,8 @@ topics:
   - Products
   - OpenAI
 translationKey: openai-skydive-mac-computer-use
+video: "https://www.youtube.com/shorts/Wn37XCrlG_o"
+videoPublishedAt: 2026-12-16T07:05:00Z
 image: /images/news/openai-skydive-mac-computer-use-2026-12-15.jpg
 imageAlt: "Deyron Labs graphic: OpenAI Skydive, announced 14 December 2026, lets ChatGPT see a Mac screen live; OpenAI reports 17x to 26x faster response and about 2 minutes per task versus 11"
 sources:
