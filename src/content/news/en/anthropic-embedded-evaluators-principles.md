@@ -4,7 +4,7 @@ summary: "Anthropic published seven principles on 15 December 2026 for independe
 seoTitle: "Anthropic's plan for embedded AI evaluators"
 seoDescription: "Anthropic's 15 Dec 2026 principles call for independent evaluators inside AI labs, public reports and legislation in 2027."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:47:58Z
 entities:
   - "Anthropic"
   - "METR"
