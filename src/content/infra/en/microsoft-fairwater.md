@@ -5,6 +5,7 @@ lang: en
 episode: 9
 publishedAt: 2026-12-23T16:00:00Z
 factsAsOf: 2026-12-16
+video: "https://youtu.be/SD4-FvvvvfA"
 durationSeconds: 339
 image: /images/infra/microsoft-fairwater-ai-infrastructure-09.jpg
 imageAlt: "AI Infrastructure episode 9 cover: Microsoft Fairwater in Mount Pleasant, Wisconsin, with the title Most Powerful?"
