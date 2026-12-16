@@ -4,7 +4,7 @@ summary: "Anthropic's Economic Index report of 15 December 2026 says productivit
 seoTitle: "Anthropic index: AI and productivity gains"
 seoDescription: "Anthropic's 15 Dec 2026 report: AI-exposed industries up over 20% in productivity since Nov 2022, versus 3% in less exposed ones."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:48:38Z
 entities:
   - "Anthropic"
   - "Anthropic Economic Index"
