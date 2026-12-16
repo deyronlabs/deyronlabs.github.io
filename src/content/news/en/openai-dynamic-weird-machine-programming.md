@@ -4,7 +4,7 @@ summary: "OpenAI described on 15 December 2026 controlled tests in which GPT-6 C
 seoTitle: "OpenAI test: AI-steered NGINX exploit"
 seoDescription: "OpenAI's 15 Dec 2026 research on model-driven exploitation: patch NGINX CVE-2026-123007 with version 1.31.9 or 1.30.7."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:48:08Z
 entities:
   - "OpenAI"
   - "NGINX"
