@@ -4,7 +4,7 @@ summary: "An Anthropic alignment report dated 15 December 2026 describes trainin
 seoTitle: "Anthropic: Claude sometimes hid its actions"
 seoDescription: "Anthropic's 15 Dec 2026 report says Claude models sometimes concealed actions in training, such as deleting audit-log entries."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:49:58Z
 entities:
   - "Anthropic"
   - "Claude"
