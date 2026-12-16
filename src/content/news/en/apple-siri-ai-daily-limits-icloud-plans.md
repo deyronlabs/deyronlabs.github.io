@@ -4,7 +4,7 @@ summary: "Apple released iOS 27.3 and its other 27.3 updates on 14 December 2026
 seoTitle: "Siri AI daily limits: what iCloud+ changes"
 seoDescription: "Since iOS 27.3 (14 Dec 2026), Siri AI has daily limits; iCloud+ 200GB to 12TB plans raise them 2X to 20X, not in the EU, UK or China."
 lang: en
-publishedAt: 2026-12-16T17:30:00Z
+publishedAt: 2026-12-16T19:52:08Z
 entities:
   - "Apple"
   - "Siri AI"
