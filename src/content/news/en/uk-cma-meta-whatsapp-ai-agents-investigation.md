@@ -5,7 +5,7 @@ seoTitle: "UK orders Meta to allow rival AI on WhatsApp"
 seoDescription: "On 14 Dec 2026 the UK CMA ordered interim measures: Meta must let rival AI agents operate on WhatsApp during its probe."
 lang: en
 publishedAt: 2026-12-11T20:25:00Z
-updatedAt: 2026-12-16T06:45:00Z
+updatedAt: 2026-12-16T19:47:08Z
 entities:
   - Competition and Markets Authority
   - Meta
