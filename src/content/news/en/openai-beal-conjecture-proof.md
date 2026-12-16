@@ -4,7 +4,7 @@ summary: "OpenAI's public math repository, in an entry dated 14 December 2026, s
 seoTitle: "OpenAI claims proof of Beal's conjecture"
 seoDescription: "OpenAI's math repo (14 Dec 2026) says an internal model proved Beal's conjecture, with a Lean formalisation. No independent review yet."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:50:58Z
 entities:
   - "OpenAI"
   - "Beal's conjecture"
