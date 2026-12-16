@@ -4,7 +4,7 @@ summary: "Kling AI announced Kling 4.5 Preview on 14 December 2026. The company 
 seoTitle: "Kling 4.5 Preview makes 45-second AI videos"
 seoDescription: "Kling AI's 14 Dec 2026 release: Kling 4.5 Preview generates 3-45 second videos and adds a cheaper 480p Draft Mode before 1080p."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:51:28Z
 entities:
   - "Kling AI"
   - "Kling 4.5 Preview"
