@@ -4,7 +4,7 @@ summary: "US Senator Josh Hawley announced the No AI Chips to China Act on 14 De
 seoTitle: "Hawley bill would ban AI chip sales to China"
 seoDescription: "Sen. Hawley's No AI Chips to China Act (14 Dec 2026) would ban AI chip exports, services, research ties and investment. Not yet law."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:49:18Z
 entities:
   - "Josh Hawley"
   - "No AI Chips to China Act"
