@@ -4,7 +4,7 @@ summary: "On 16 December 2026 ElevenLabs released Voice Design v4. It turns a wr
 seoTitle: "ElevenLabs Voice Design v4 released"
 seoDescription: "ElevenLabs Voice Design v4 (16 Dec 2026) makes Eleven v4 voices from text descriptions, in ElevenCreative and the API."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:47:38Z
 entities:
   - "ElevenLabs"
   - "Voice Design v4"
