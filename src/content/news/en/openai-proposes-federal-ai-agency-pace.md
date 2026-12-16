@@ -4,7 +4,7 @@ summary: "On 15 December 2026 OpenAI's global affairs team proposed a new US fed
 seoTitle: "OpenAI proposes a new federal AI agency"
 seoDescription: "OpenAI's 15 Dec 2026 proposal: a US federal AI agency with capability limits, safety checkpoints and inspections, plus an international body."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:49:28Z
 entities:
   - "OpenAI"
   - "US federal government"
