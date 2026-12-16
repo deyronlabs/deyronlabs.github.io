@@ -1,0 +1,20 @@
+---
+import NewsView from '../../../../components/NewsView.astro';
+import { ENABLED_LANGS, type Lang } from '../../../../site';
+import { getArticles } from '../../../../lib/articles';
+import { extraPages } from '../../../../lib/paginate';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of ENABLED_LANGS) {
+    for (const page of extraPages((await getArticles(lang)).length)) {
+      paths.push({ params: { lang, page: String(page) } });
+    }
+  }
+  return paths;
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<NewsView lang={lang} page={Number(Astro.params.page)} />

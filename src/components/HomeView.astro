@@ -8,6 +8,7 @@ import { getEpisodes, episodeUrlPath } from '../lib/lab';
 import { getInfraEpisodes, infraUrlPath } from '../lib/infra';
 import { getArticlesByActivity, activityDate, pathOf, wasUpdated } from '../lib/articles';
 import { staticAlternates } from '../lib/seo';
+import { PAGE_SIZE, pageHref } from '../lib/paginate';
 
 interface Props {
   lang: Lang;
@@ -20,8 +21,8 @@ const articles = await getArticlesByActivity(lang);
 const episodes = (await getEpisodes(lang)).slice(0, 1);
 const infraEpisodes = (await getInfraEpisodes(lang)).slice(0, 1);
 const [lede, ...rest] = articles;
-const BATCH = 8;
-const latest = rest;
+// Știrea principală + restul = exact prima pagină din /news/, deci „More” continuă de la pagina 2.
+const latest = rest.slice(0, PAGE_SIZE - 1);
 ---
 
 <Base
@@ -76,13 +77,10 @@ const latest = rest;
             <h2 id="latest-h">{t('home.latest')}</h2>
             <a href={`/${lang}/news/`}>{t('home.all')}</a>
           </div>
-          <Timeline articles={latest} lang={lang} visible={BATCH} />
-          {latest.length > BATCH && (
-            <div class="load-more" data-load-more data-batch={BATCH}>
-              <button type="button" hidden>{t('home.more')}</button>
-              <noscript>
-                <a class="load-more-link" href={`/${lang}/news/`}>{t('home.all')}</a>
-              </noscript>
+          <Timeline articles={latest} lang={lang} />
+          {rest.length > latest.length && (
+            <div class="load-more">
+              <a class="load-more-link" href={pageHref(`/${lang}/news/`, 2)}>{t('home.more')}</a>
             </div>
           )}
         </section>
@@ -146,21 +144,3 @@ const latest = rest;
     </section>
   </div>
 </Base>
-
-<script>
-  document.querySelectorAll<HTMLElement>('[data-load-more]').forEach((box) => {
-    const button = box.querySelector('button');
-    const list = box.previousElementSibling as HTMLElement | null;
-    if (!button || !list) return;
-    const batch = Number(box.dataset.batch) || 8;
-    const pending = () => Array.from(list.querySelectorAll<HTMLElement>('li[data-more][hidden]'));
-    if (pending().length === 0) return;
-    button.hidden = false;
-    button.addEventListener('click', () => {
-      const items = pending();
-      items.slice(0, batch).forEach((li) => (li.hidden = false));
-      (items[0]?.querySelector('a') as HTMLElement | null)?.focus();
-      if (items.length <= batch) button.hidden = true;
-    });
-  });
-</script>
