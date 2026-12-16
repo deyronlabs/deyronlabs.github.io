@@ -5,6 +5,8 @@ seoTitle: "Google Lyria 4: music model with song outlines"
 seoDescription: "Google's Lyria 4 (15 Dec 2026) makes songs of 45 seconds to 5 minutes with section editing, stem swaps and SynthID watermarks."
 lang: en
 publishedAt: 2026-12-16T19:51:58Z
+updatedAt: 2026-12-16T20:06:25Z
+video: https://www.youtube.com/shorts/zSFtzC8X5Fo
 entities:
   - "Google"
   - "Google DeepMind"

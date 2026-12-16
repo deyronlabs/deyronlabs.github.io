@@ -5,6 +5,8 @@ seoTitle: "Gemini computer use on Mac is now free"
 seoDescription: "Google's 15 Dec 2026 release notes: Gemini computer use on Mac is rolling out free in the US, India, Japan and Korea, in English."
 lang: en
 publishedAt: 2026-12-16T19:52:18Z
+updatedAt: 2026-12-16T20:06:25Z
+video: https://www.youtube.com/shorts/yePLbpyhfFQ
 entities:
   - "Google"
   - "Gemini"

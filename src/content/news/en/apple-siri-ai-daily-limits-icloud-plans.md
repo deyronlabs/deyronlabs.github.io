@@ -5,6 +5,8 @@ seoTitle: "Siri AI daily limits: what iCloud+ changes"
 seoDescription: "Since iOS 27.3 (14 Dec 2026), Siri AI has daily limits; iCloud+ 200GB to 12TB plans raise them 2X to 20X, not in the EU, UK or China."
 lang: en
 publishedAt: 2026-12-16T19:52:08Z
+updatedAt: 2026-12-16T20:06:25Z
+video: https://www.youtube.com/shorts/43LPJqdrcy4
 entities:
   - "Apple"
   - "Siri AI"
