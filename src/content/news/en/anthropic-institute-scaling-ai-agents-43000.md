@@ -4,7 +4,7 @@ summary: "An Anthropic Institute report of 15 December 2026 says about 43,000 ag
 seoTitle: "Anthropic ran about 43,000 agents at once"
 seoDescription: "Anthropic Institute, 15 Dec 2026: about 43,000 concurrent agents on its top internal platform in October, against roughly 5,300 employees."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:48:28Z
 entities:
   - "Anthropic"
   - "Anthropic Institute"
