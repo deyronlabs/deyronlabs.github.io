@@ -4,7 +4,7 @@ summary: "NVIDIA published Nemotron 3.5 Decision on 15 December 2026, an 8.49 bi
 seoTitle: "Nemotron 3.5 Decision: NVIDIA's open 8B model"
 seoDescription: "NVIDIA's Nemotron 3.5 Decision (15 Dec 2026) is an 8.49B open-weight model for agent decisions, about 18 ms median on one GPU."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:50:08Z
 entities:
   - "NVIDIA"
   - "Nemotron 3.5 Decision"
