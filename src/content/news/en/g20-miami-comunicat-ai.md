@@ -4,7 +4,7 @@ summary: "The G20 leaders' Doral Declaration, published by the White House on 15
 seoTitle: "G20 Doral Declaration: what it says on AI"
 seoDescription: "The G20 Doral Declaration of 15 Dec 2026 calls AI \"Super Intelligence\", names cyber risks and keeps international cooperation voluntary."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:51:48Z
 entities:
   - "G20"
   - "Doral Declaration"
