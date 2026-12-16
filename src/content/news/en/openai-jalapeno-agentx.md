@@ -4,7 +4,7 @@ summary: "SemiAnalysis posted on 15 December 2026 that OpenAI submitted its firs
 seoTitle: "OpenAI Jalapeño: up to 17x per watt, report"
 seoDescription: "SemiAnalysis (15 Dec 2026) reports OpenAI's Jalapeño chip at up to 17x the performance per watt of Nvidia Vera Rubin NVL72 on AgentX."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:50:38Z
 entities:
   - "OpenAI"
   - "Jalapeño"
