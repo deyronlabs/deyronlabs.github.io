@@ -4,7 +4,7 @@ summary: "In a Form 8-K dated 15 December 2026, Allstate says it saw periods of 
 seoTitle: "Allstate blames outage on AI-driven attacks"
 seoDescription: "Allstate's 8-K of 15 Dec 2026 says it now believes activity starting 18 Nov was AI-driven cyberattacks; no material impact expected."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:51:08Z
 entities:
   - "Allstate"
   - "SEC"
