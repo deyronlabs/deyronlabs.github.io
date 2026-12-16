@@ -4,7 +4,7 @@ summary: "OpenAI announced Skydive on 14 December 2026, a macOS ChatGPT mode tha
 seoTitle: "OpenAI Skydive: live computer use on Mac"
 seoDescription: "OpenAI launched Skydive on 14 December 2026: ChatGPT sees a Mac screen as live video and operates apps by voice, for Pro and Business Premium."
 lang: en
-publishedAt: 2026-12-15T17:50:00Z
+publishedAt: 2026-12-16T05:28:00Z
 updatedAt: 2026-12-15T18:23:00Z
 entities:
   - OpenAI
