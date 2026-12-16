@@ -4,7 +4,7 @@ summary: "Anthropic is testing widgets that Claude builds from a description, fo
 seoTitle: "Claude widgets come to iPhone and Android"
 seoDescription: "Anthropic's beta lets Claude Pro, Max and Ultra users create home screen widgets on iOS 26.4+ and Android 12+."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:49:38Z
 entities:
   - "Anthropic"
   - "Claude"
