@@ -4,7 +4,7 @@ summary: "OpenAI data published on 15 December 2026 puts the gap between frontie
 seoTitle: "OpenAI: enterprise AI usage gap hits 8.1x"
 seoDescription: "OpenAI's 15 Dec 2026 data: top 10% of firms use 8.1x the output per user of typical ones; agentic products reach 76% of tokens."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:47:48Z
 entities:
   - "OpenAI"
   - "ChatGPT Enterprise"
