@@ -4,7 +4,7 @@ summary: "Google announced Lyria 4 on 15 December 2026. It drafts a timestamped 
 seoTitle: "Google Lyria 4: music model with song outlines"
 seoDescription: "Google's Lyria 4 (15 Dec 2026) makes songs of 45 seconds to 5 minutes with section editing, stem swaps and SynthID watermarks."
 lang: en
-publishedAt: 2026-12-16T06:40:00Z
+publishedAt: 2026-12-16T19:51:58Z
 entities:
   - "Google"
   - "Google DeepMind"
