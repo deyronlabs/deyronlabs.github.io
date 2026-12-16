@@ -4,7 +4,7 @@ summary: "Volcano Engine documentation, read on 16 December 2026, describes Doub
 seoTitle: "ByteDance Seed-World 1.0: invite-only preview"
 seoDescription: "ByteDance's Seed-World 1.0 world model is in invite-only testing: 60-second sessions at 720p. Seedance 2.6 is reported, not confirmed."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:50:28Z
 entities:
   - "ByteDance"
   - "Volcano Engine"
