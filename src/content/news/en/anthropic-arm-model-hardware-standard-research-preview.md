@@ -4,7 +4,7 @@ summary: "On 16 December 2026 Anthropic announced that Arm and HHMI Janelia are 
 seoTitle: "Model Hardware Standard: Anthropic with Arm"
 seoDescription: "Anthropic, Arm and HHMI Janelia expand the Model Hardware Standard (16 Dec 2026), a research preview for agents that control devices."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:48:18Z
 entities:
   - "Anthropic"
   - "Arm"
