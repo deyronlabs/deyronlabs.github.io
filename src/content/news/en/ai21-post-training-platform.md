@@ -4,7 +4,7 @@ summary: "On 16 December 2026 AI21 announced a platform for training specialized
 seoTitle: "AI21 launches a post-training platform"
 seoDescription: "AI21's post-training platform (16 Dec 2026) tunes specialized models with the customer's team; sales access only, no public pricing."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:47:18Z
 entities:
   - "AI21"
   - "AI21 Platform"
