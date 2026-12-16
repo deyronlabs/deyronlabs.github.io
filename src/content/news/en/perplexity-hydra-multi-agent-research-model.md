@@ -4,7 +4,7 @@ summary: "On 16 December 2026 Perplexity described Hydra, a multi-agent reinforc
 seoTitle: "Perplexity Hydra 1 Flash: open 321B model"
 seoDescription: "Perplexity's Hydra 1 Flash (16 Dec 2026): 321B MoE, MIT license, built from GLM-5.3-Flash, with lab-reported research benchmark gains."
 lang: en
-publishedAt: 2026-12-16T17:35:00Z
+publishedAt: 2026-12-16T19:49:08Z
 entities:
   - "Perplexity"
   - "Hydra"
