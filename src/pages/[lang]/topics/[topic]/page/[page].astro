@@ -1,0 +1,23 @@
+---
+import TopicView from '../../../../../components/TopicView.astro';
+import { ENABLED_LANGS, type Lang } from '../../../../../site';
+import { getTopicGroups } from '../../../../../lib/topics';
+import { extraPages } from '../../../../../lib/paginate';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of ENABLED_LANGS) {
+    for (const group of await getTopicGroups(lang)) {
+      for (const page of extraPages(group.articles.length)) {
+        paths.push({ params: { lang, topic: group.def.slug, page: String(page) }, props: { group } });
+      }
+    }
+  }
+  return paths;
+}
+
+const { group } = Astro.props;
+const lang = Astro.params.lang as Lang;
+---
+
+<TopicView lang={lang} group={group} page={Number(Astro.params.page)} />

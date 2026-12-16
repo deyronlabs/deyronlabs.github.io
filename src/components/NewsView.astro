@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import Timeline from './Timeline.astro';
+import Pager from './Pager.astro';
+import { ENABLED_LANGS, type Lang } from '../site';
+import { useTranslations } from '../i18n/utils';
+import { getArticlesByActivity } from '../lib/articles';
+import { staticAlternates } from '../lib/seo';
+import { pageCount, pageHref, pageItems } from '../lib/paginate';
+
+interface Props {
+  lang: Lang;
+  page: number;
+}
+const { lang, page } = Astro.props;
+const t = useTranslations(lang);
+const articles = await getArticlesByActivity(lang);
+const pages = pageCount(articles.length);
+const base = `/${lang}/news/`;
+const suffix = page > 1 ? ` – ${t('pager.page').replace('{n}', String(page))}` : '';
+---
+
+<Base
+  title={`${t('news.title')}${suffix}`}
+  description={`${t('news.description')}${suffix}`}
+  lang={lang}
+  path={pageHref(base, page)}
+  alternates={page === 1 ? staticAlternates(ENABLED_LANGS, 'news/') : undefined}
+>
+  <div class="wrap page">
+    <h1>{t('news.title')}{suffix}</h1>
+    <p class="lead">{t('news.intro')}</p>
+    {articles.length > 0 ? <Timeline articles={pageItems(articles, page)} lang={lang} /> : <p class="empty">{t('home.empty')}</p>}
+    <Pager base={base} page={page} pages={pages} lang={lang} />
+  </div>
+</Base>

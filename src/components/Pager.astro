@@ -1,0 +1,36 @@
+---
+import { pageHref } from '../lib/paginate';
+import { useTranslations } from '../i18n/utils';
+import type { Lang } from '../site';
+
+interface Props {
+  base: string;
+  page: number;
+  pages: number;
+  lang: Lang;
+}
+const { base, page, pages, lang } = Astro.props;
+const t = useTranslations(lang);
+const shown = [...new Set([1, page - 1, page, page + 1, pages])]
+  .filter((n) => n >= 1 && n <= pages)
+  .sort((a, b) => a - b);
+---
+
+{
+  pages > 1 && (
+    <nav class="pager" aria-label={t('pager.label')}>
+      {page > 1 && <a href={pageHref(base, page - 1)} rel="prev">{t('pager.newer')}</a>}
+      <ol>
+        {shown.map((n, i) => (
+          <>
+            {i > 0 && n - shown[i - 1] > 1 && <li aria-hidden="true">…</li>}
+            <li>
+              <a href={pageHref(base, n)} aria-current={n === page ? 'page' : undefined}>{n}</a>
+            </li>
+          </>
+        ))}
+      </ol>
+      {page < pages && <a href={pageHref(base, page + 1)} rel="next">{t('pager.older')}</a>}
+    </nav>
+  )
+}

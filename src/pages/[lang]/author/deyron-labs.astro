@@ -5,6 +5,7 @@ import { ENABLED_LANGS, type Lang } from '../../../site';
 import { langPaths, useTranslations } from '../../../i18n/utils';
 import { getArticlesByActivity } from '../../../lib/articles';
 import { staticAlternates } from '../../../lib/seo';
+import { PAGE_SIZE, pageHref } from '../../../lib/paginate';
 
 export function getStaticPaths() {
   return langPaths();
@@ -33,7 +34,12 @@ const body = t('author.body');
       articles.length > 0 && (
         <section class="section" aria-labelledby="by-desk">
           <div class="section-head"><h2 id="by-desk">{t('author.stories')}</h2></div>
-          <Timeline articles={articles} lang={lang} />
+          <Timeline articles={articles.slice(0, PAGE_SIZE)} lang={lang} />
+          {articles.length > PAGE_SIZE && (
+            <div class="load-more">
+              <a class="load-more-link" href={pageHref(`/${lang}/news/`, 2)}>{t('home.more')}</a>
+            </div>
+          )}
         </section>
       )
     }

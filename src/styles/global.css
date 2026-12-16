@@ -1273,3 +1273,34 @@ ul.plain {
     padding-left: 1rem;
   }
 }
+
+/* Paginare pentru listele de știri */
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem 1.2rem;
+  margin-top: 2rem;
+  font-weight: 600;
+}
+.pager ol {
+  display: flex;
+  gap: 0.35rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pager a {
+  display: inline-block;
+  min-width: 2.25rem;
+  padding: 0.35rem 0.6rem;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.pager a:hover,
+.pager a[aria-current='page'] {
+  border-color: var(--accent);
+}
