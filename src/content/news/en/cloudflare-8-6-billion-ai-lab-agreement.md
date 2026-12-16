@@ -4,7 +4,7 @@ summary: "Cloudflare said on 14 December 2026 that it signed a seven-year agreem
 seoTitle: "Cloudflare $8.6B seven-year AI company deal"
 seoDescription: "Cloudflare announced a seven-year agreement worth over $8.6 billion with an unnamed American AI company on 14 December 2026, per its press release."
 lang: en
-publishedAt: 2026-12-15T18:40:00Z
+publishedAt: 2026-12-16T05:29:00Z
 entities:
   - Cloudflare
 topics:
