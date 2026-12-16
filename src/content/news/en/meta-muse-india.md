@@ -4,7 +4,7 @@ summary: "Meta announced on 16 December 2026 that its Muse agent is available in
 seoTitle: "Meta's Muse agent launches in India"
 seoDescription: "Meta's Muse agent arrived in India on 16 Dec 2026 on iOS and WhatsApp with nearly 20 local partners; Android is coming soon."
 lang: en
-publishedAt: 2026-12-16T19:50:00Z
+publishedAt: 2026-12-16T19:50:48Z
 entities:
   - "Meta"
   - "Muse"
