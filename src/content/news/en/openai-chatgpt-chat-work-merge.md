@@ -4,7 +4,7 @@ summary: "OpenAI's ChatGPT release notes dated 14 December 2026 say the separate
 seoTitle: "ChatGPT merges Chat and Work into one place"
 seoDescription: "OpenAI removed ChatGPT's separate Chat and Work tabs on 14 December 2026; ChatGPT and Codex now share one usage allowance, per OpenAI's release notes."
 lang: en
-publishedAt: 2026-12-15T18:30:00Z
+publishedAt: 2026-12-16T05:29:00Z
 entities:
   - OpenAI
   - ChatGPT
