@@ -4,7 +4,7 @@ summary: "President Donald Trump wrote on 16 December 2026 that he agreed to let
 seoTitle: "Amazon, Microsoft to join White House AI pact"
 seoDescription: "Amazon and Microsoft back the voluntary White House AI accord, after Trump said on 16 December 2026 that he agreed to let them sign."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T21:25:00Z
 entities:
   - "Donald Trump"
   - "Amazon"
