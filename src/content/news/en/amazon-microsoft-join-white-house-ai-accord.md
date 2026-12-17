@@ -1,8 +1,8 @@
 ---
-title: "Trump says Amazon and Microsoft will sign the White House accord on superintelligence"
-summary: "President Donald Trump wrote on Truth Social on 16 December 2026 that he agreed to let Amazon and Microsoft sign the voluntary White House accord on frontier AI. The September accord commits signatories to internal controls, outside audits and independent board oversight, with no stated enforcement."
+title: "Amazon and Microsoft back the White House accord on superintelligence after Trump lets them sign"
+summary: "President Donald Trump wrote on 16 December 2026 that he agreed to let Amazon and Microsoft sign the voluntary White House accord on frontier AI, and both companies have since voiced their commitment. The September accord commits signatories to internal controls, outside audits and independent board oversight, with no stated enforcement."
 seoTitle: "Amazon, Microsoft to join White House AI pact"
-seoDescription: "Trump said on 16 December 2026 that Amazon and Microsoft will sign the voluntary White House AI accord with its audit commitments."
+seoDescription: "Amazon and Microsoft back the voluntary White House AI accord, after Trump said on 16 December 2026 that he agreed to let them sign."
 lang: en
 publishedAt: 2026-12-17T08:45:00Z
 entities:
@@ -30,6 +30,10 @@ sources:
     url: "https://www.trumpstruth.org/statuses/43965"
     publisher: "Trump's Truth"
     primary: false
+  - title: "Fox Business: Amazon and Microsoft on the accord"
+    url: "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord"
+    publisher: "Fox Business"
+    primary: false
   - title: "White House Accord on Super Intelligence: text (29 September 2026)"
     url: "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence"
     publisher: "The American Presidency Project"
@@ -38,7 +42,9 @@ sources:
 
 ## What happened
 
-President Donald Trump wrote on Truth Social on the evening of 16 December 2026 (US Eastern time) that he agreed to let Amazon and Microsoft sign the White House Accord on Super Intelligence and make the same commitments as the original signers. He called the accord "a resounding success". Deyron Labs did not find statements from Amazon or Microsoft confirming that they have signed.
+President Donald Trump wrote on Truth Social on the evening of 16 December 2026 (US Eastern time) that he agreed to let Amazon and Microsoft sign the White House Accord on Super Intelligence and make the same commitments as the original signers. He called the accord "a resounding success".
+
+Both companies have since commented, according to Fox Business. Amazon's chief global affairs and legal officer, David Zapolsky, said its "focus on strong internal controls, independent assessment, and oversight builds on how we already work." Microsoft President Brad Smith said the company is "committed to implementing the Accord."
 
 ## Key details
 
