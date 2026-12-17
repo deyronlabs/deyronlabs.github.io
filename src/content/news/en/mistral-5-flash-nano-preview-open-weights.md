@@ -4,7 +4,7 @@ summary: "Mistral published two open-weight preview models on 17 December 2026: 
 seoTitle: "Mistral 5 Flash and Nano open weights"
 seoDescription: "Mistral released Mistral 5 Flash and Nano previews on 17 December 2026: open weights, 1M-token context, with limits for large companies."
 lang: en
-publishedAt: 2026-12-17T17:55:00Z
+publishedAt: 2026-12-17T21:25:00Z
 entities:
   - Mistral AI
   - Mistral 5 Flash
