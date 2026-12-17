@@ -4,7 +4,7 @@ summary: "Google DeepMind announced Gemini Titanium on 16 December 2026, a model
 seoTitle: "Gemini Titanium: Google's cyber defense model"
 seoDescription: "Google announced Gemini Titanium on 16 December 2026 for vetted cyber defenders, priced at $6 input and $30 output per million tokens."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:06:58Z
 entities:
   - "Google"
   - "Google DeepMind"
