@@ -4,7 +4,7 @@ summary: "Robotics company Physical Intelligence released π1 on 16 December 202
 seoTitle: "π1 robot model: tasks of nearly 7 minutes"
 seoDescription: "Physical Intelligence released π1 on 16 December 2026, reporting a task horizon of just under 7 minutes, up from 39 seconds for π0.7."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:07:16Z
 entities:
   - "Physical Intelligence"
   - "π1"
