@@ -4,7 +4,7 @@ summary: "House Democratic leaders published an AI Bill of Rights framework on 1
 seoTitle: "House Democrats' 10-point AI Bill of Rights"
 seoDescription: "House Democrats released a 10-point AI Bill of Rights on 16 December 2026, with pre-release review of frontier models. It is not yet a bill."
 lang: en
-publishedAt: 2026-12-17T17:55:00Z
+publishedAt: 2026-12-17T21:25:00Z
 entities:
   - House Democrats
   - Hakeem Jeffries
