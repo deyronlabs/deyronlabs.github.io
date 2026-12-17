@@ -4,7 +4,7 @@ summary: "Samsung announced on 16 December 2026 that it will expand its Texas in
 seoTitle: "Samsung: up to $133B for Texas chip fabs"
 seoDescription: "Samsung plans up to $133 billion in Texas (16 December 2026), including three more Taylor fabs for 2nm logic and HBM base dies."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:07:28Z
 entities:
   - "Samsung"
   - "Samsung Austin Semiconductor"
