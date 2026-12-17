@@ -4,7 +4,7 @@ summary: "South Korea's Ministry of Science and ICT announced on 14 December 202
 seoTitle: "South Korea launches free state-backed AI agents"
 seoDescription: "South Korea launched three state-backed AI agents from SK Telecom, KT and Kakao on 15 Dec 2026; basic use is reported to be free, with a trial to 30 Dec."
 lang: en
-publishedAt: 2026-12-17T21:30:00Z
+publishedAt: 2026-12-17T21:24:00Z
 entities:
   - South Korea Ministry of Science and ICT
   - SK Telecom
