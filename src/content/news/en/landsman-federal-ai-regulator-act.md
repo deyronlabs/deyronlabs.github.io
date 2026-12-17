@@ -4,7 +4,7 @@ summary: "US Representative Greg Landsman introduced the Federal AI Regulator Ac
 seoTitle: "AI licensing bill: fines up to $10 million"
 seoDescription: "The Federal AI Regulator Act, introduced 16 December 2026, would license frontier AI models and fine violations up to $10 million."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:07:04Z
 entities:
   - "Greg Landsman"
   - "US Congress"
