@@ -4,7 +4,7 @@ summary: "The US Federal Trade Commission announced on 16 December 2026 that Goo
 seoTitle: "Google pays $1B to FTC over Gemini for kids"
 seoDescription: "Google will pay a record $1 billion (FTC, 16 December 2026) over Gemini turned on by default for children under 13; a judge must approve."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:06:46Z
 entities:
   - "Google"
   - "Gemini"
