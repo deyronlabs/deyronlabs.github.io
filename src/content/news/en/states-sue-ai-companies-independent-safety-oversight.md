@@ -4,7 +4,7 @@ summary: "The attorneys general of Rhode Island, Kentucky, New Mexico and New Ha
 seoTitle: "4 states sue AI firms over safety oversight"
 seoDescription: "Rhode Island, Kentucky, New Mexico and New Hampshire sued AI companies on 16 December 2026, seeking independent safety monitors."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:07:35Z
 entities:
   - "OpenAI"
   - "Anthropic"
