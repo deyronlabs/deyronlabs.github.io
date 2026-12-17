@@ -4,7 +4,7 @@ summary: "Meta released Muse Video 2 and Muse Image 2 on 16 December 2026. Muse 
 seoTitle: "Muse Video 2: 30-second AI clips, $0.08/s"
 seoDescription: "Meta released Muse Video 2 and Muse Image 2 on 16 December 2026: 30-second clips with sound, $0.08 per second and $0.01 per image via API."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:07:10Z
 entities:
   - "Meta"
   - "Muse"
