@@ -4,7 +4,7 @@ summary: "Databricks announced a $4 billion strategic funding round at a $236 bi
 seoTitle: "Databricks raises $4B at $236B valuation"
 seoDescription: "Databricks said on 16 December 2026 it raised $4 billion at a $236 billion valuation, with revenue run-rate above $8 billion."
 lang: en
-publishedAt: 2026-12-17T17:55:00Z
+publishedAt: 2026-12-17T21:25:00Z
 entities:
   - Databricks
   - TPG
