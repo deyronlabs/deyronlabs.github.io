@@ -4,7 +4,7 @@ summary: "On 17 December 2026 Commerce Secretary Howard Lutnick testified at the
 seoTitle: "Lutnick at Senate hearing on Megaspeed probe"
 seoDescription: "Commerce Secretary Lutnick testified to Senate Banking on 17 Dec 2026; TechCrunch reports he said BIS began the Megaspeed probe in late 2024."
 lang: en
-publishedAt: 2026-12-17T21:30:00Z
+publishedAt: 2026-12-17T21:24:00Z
 entities:
   - Howard Lutnick
   - U.S. Department of Commerce
