@@ -4,7 +4,7 @@ summary: "Google announced Gemini Live 1 and Gemini Live Duplex 1 on 16 December
 seoTitle: "Gemini Live 1 and Live Duplex 1 launch"
 seoDescription: "Google's Gemini Live 1 voice model is rolling out in the Gemini app (16 December 2026) with 70+ languages; Duplex 1 sees and talks at once."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:06:52Z
 entities:
   - "Google"
   - "Gemini Live 1"
