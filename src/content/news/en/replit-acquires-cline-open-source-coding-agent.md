@@ -4,7 +4,7 @@ summary: "Replit announced on 16 December 2026 that it acquired Cline, the compa
 seoTitle: "Replit acquires Cline, keeps it open source"
 seoDescription: "Replit acquired the Cline coding agent (16 December 2026). Cline stays Apache 2.0; Cline says user data is deleted within 60 days."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:07:23Z
 entities:
   - "Replit"
   - "Cline"
