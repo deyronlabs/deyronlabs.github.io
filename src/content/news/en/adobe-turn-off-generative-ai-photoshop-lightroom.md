@@ -4,7 +4,7 @@ summary: "Adobe said on 16 December 2026 that Photoshop and Lightroom users can 
 seoTitle: "Adobe lets you switch off generative AI"
 seoDescription: "Since 16 December 2026, Photoshop 28.1 and Lightroom have a setting that turns off generative AI features; it is on by default."
 lang: en
-publishedAt: 2026-12-17T08:45:00Z
+publishedAt: 2026-12-17T16:06:34Z
 entities:
   - "Adobe"
   - "Photoshop"
