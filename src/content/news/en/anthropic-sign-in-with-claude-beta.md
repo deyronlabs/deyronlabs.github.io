@@ -4,7 +4,7 @@ summary: "Anthropic introduced Sign in with Claude on 16 December 2026. People o
 seoTitle: "Anthropic launches Sign in with Claude"
 seoDescription: "Anthropic launched Sign in with Claude in beta on 16 December 2026: log in to supported plugins and apps with your Claude account."
 lang: en
-publishedAt: 2026-12-17T17:55:00Z
+publishedAt: 2026-12-17T21:25:00Z
 entities:
   - Anthropic
   - Claude
