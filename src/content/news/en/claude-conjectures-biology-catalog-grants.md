@@ -4,7 +4,7 @@ summary: "On 17 December 2026 Anthropic published Claude Conjectures, an open ca
 seoTitle: "Claude Conjectures: $100M biology grants"
 seoDescription: "Anthropic's Claude Conjectures (17 Dec 2026) lists AI-found biology hypotheses and offers $120,000 plus $100,000 in Claude credits per grant."
 lang: en
-publishedAt: 2026-12-18T07:30:00Z
+publishedAt: 2026-12-19T13:22:00Z
 entities:
   - Anthropic
   - Claude
