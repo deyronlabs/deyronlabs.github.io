@@ -30,6 +30,8 @@ topics:
 translationKey: ai-weekly-recap-2026-12-19
 image: /images/news/ai-weekly-recap-2026-12-19.jpg
 imageAlt: 'Deyron Labs AI News This Week, 19 December 2026: chip exports, AI hacks, Claude reports'
+video: "https://www.youtube.com/watch?v=s9HHNgmYjyE"
+videoPublishedAt: 2026-12-19
 sources:
 - title: AI Hulud
   url: https://www.air.security/blog-posts/ai-hulud
