@@ -4,7 +4,7 @@ summary: "On 17 December 2026 Perplexity released Perplexity for Engineering in 
 seoTitle: "Perplexity for Engineering coding agent launches"
 seoDescription: "Perplexity launched Perplexity for Engineering on 17 Dec 2026, a coding agent for Pro and Max users that switches models mid-task."
 lang: en
-publishedAt: 2026-12-18T07:40:00Z
+publishedAt: 2026-12-19T13:22:00Z
 entities:
   - Perplexity
   - Perplexity for Engineering
