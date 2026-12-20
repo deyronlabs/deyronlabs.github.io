@@ -4,7 +4,7 @@ summary: "On 17 December 2026 Thinking Machines Lab opened a public playground f
 seoTitle: "Inkling Interaction: real-time model, US test"
 seoDescription: "Thinking Machines Lab opened Inkling Interaction on 17 Dec 2026: ~410B parameters, free US playground, API for design partners only."
 lang: en
-publishedAt: 2026-12-20T06:30:00Z
+publishedAt: 2026-12-20T20:00:00Z
 entities:
   - Thinking Machines Lab
   - Inkling Interaction
