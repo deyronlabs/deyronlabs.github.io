@@ -4,7 +4,7 @@ summary: "In a study published on 18 December 2026, OpenAI reports that Codex ma
 seoTitle: "OpenAI: Codex made 16x more research decisions"
 seoDescription: "OpenAI's 18 Dec 2026 study: Codex made 16x more research design decisions in November than April; researchers got top ones right 51% of the time."
 lang: en
-publishedAt: 2026-12-20T21:00:00Z
+publishedAt: 2026-12-20T19:55:00Z
 entities:
   - OpenAI
   - Codex
