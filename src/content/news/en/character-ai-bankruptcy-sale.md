@@ -4,7 +4,7 @@ summary: "Character.AI says a Delaware bankruptcy court approved the sale of its
 seoTitle: "Character.AI sale approved; under-18 data stays"
 seoDescription: "A Delaware bankruptcy court approved the sale of Character.AI's consumer platform; the company says under-18 accounts and data will not transfer."
 lang: en
-publishedAt: 2026-12-20T21:00:00Z
+publishedAt: 2026-12-20T19:57:00Z
 entities:
   - Character.AI
   - Smirks and Pangs Acquisition LLC
