@@ -1,7 +1,7 @@
 ---
 title: "Character.AI's consumer platform sale is approved in bankruptcy court; accounts of users under 18 will not transfer"
 summary: "Character.AI says a Delaware bankruptcy court approved the sale of its consumer platform to Smirks and Pangs Acquisition LLC for more than $32 million, and a $20 million deal giving Disney a licence to certain assets. Accounts and data of users under 18 will not transfer. Reuters reports different figures, so we attribute each number to its source."
-seoTitle: "Character.AI sale approved; under-18 accounts out"
+seoTitle: "Character.AI sale approved; under-18 data stays"
 seoDescription: "A Delaware bankruptcy court approved the sale of Character.AI's consumer platform; the company says under-18 accounts and data will not transfer."
 lang: en
 publishedAt: 2026-12-20T21:00:00Z
