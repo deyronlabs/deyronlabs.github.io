@@ -4,7 +4,7 @@ summary: "In a post dated 18 December 2026, Microsoft said it is accelerating it
 seoTitle: "Microsoft pulls post-quantum deadline to 2027"
 seoDescription: "Microsoft said on 18 Dec 2026 it will move critical products to post-quantum hybrid cryptography by end-2027, two years earlier than planned."
 lang: en
-publishedAt: 2026-12-20T21:00:00Z
+publishedAt: 2026-12-20T19:53:00Z
 entities:
   - Microsoft
   - Mark Russinovich
