@@ -26,6 +26,10 @@ sources:
   - title: "Meta releases Muse Glimmer 1.5 for local coding and AI agents"
     url: "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
     publisher: "TestingCatalog"
+  - title: "Muse-Glimmer-1.5-30B (model card, License: apache-2.0)"
+    url: "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    publisher: "Hugging Face (meta-models)"
+    primary: true
   - title: "Meta: Muse Glimmer 1.5 (model listing)"
     url: "https://openrouter.ai/meta/muse-glimmer-1.5"
     publisher: "OpenRouter"
@@ -46,7 +50,7 @@ The model is the successor to Muse Glimmer 1.0, which Meta released in August 20
 - **Not a clean sweep:** Meta's own table shows other models ahead on some rows. For example, Inkling 2 Mini leads on ScreenSpot Pro, and Qwen4-35B-A3B leads on AA-Omniscience, where Glimmer 1.5 scores -5.9.
 - **Price:** Meta's page gives no hosted-API price. OpenRouter lists the model at $0.30 per million input tokens and $1.20 per million output tokens, with a 1.0M context window.
 
-We checked these figures against Meta's announcement page on 20 December 2026. We found no independent evaluation of the benchmark rows.
+We checked these figures against Meta's announcement page, and the Apache 2.0 licence against the Hugging Face model card, on 20 December 2026. Meta's table also reports an Artificial Analysis Intelligence Index of 34 for the model, attributed to Artificial Analysis. We found no independent evaluation of the benchmark rows.
 
 ## Why it matters
 
