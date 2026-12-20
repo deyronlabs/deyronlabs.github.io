@@ -4,7 +4,7 @@ summary: "The Bureau of Industry and Security's public-inspection copy of a fina
 seoTitle: "Commerce adds 47 entities to the Entity List"
 seoDescription: "BIS's final rule adds 47 entities in 12 destinations to the Entity List and revises three entries, effective 18 Dec 2026; Federal Register print is 22 Dec."
 lang: en
-publishedAt: 2026-12-20T21:00:00Z
+publishedAt: 2026-12-20T19:54:00Z
 entities:
   - Bureau of Industry and Security
   - U.S. Department of Commerce
