@@ -4,7 +4,7 @@ summary: "In a post dated 18 December 2026, Anthropic said its next Opus model w
 seoTitle: "Anthropic to block LLM pretraining research"
 seoDescription: "Anthropic's 18 December 2026 post says its next Opus model will block LLM pretraining research, while internal research models keep full access."
 lang: en
-publishedAt: 2026-12-19T18:00:00Z
+publishedAt: 2026-12-20T19:59:00Z
 entities:
   - "Anthropic"
   - "Claude Opus"
