@@ -4,7 +4,7 @@ summary: "On 18 December 2026 Meta released Muse Glimmer 1.5, a 30-billion-param
 seoTitle: "Meta Muse Glimmer 1.5: open 30B, Apache 2.0"
 seoDescription: "Meta released Muse Glimmer 1.5 on 18 Dec 2026: a 30B dense multimodal open-weight model under Apache 2.0 that Meta says runs on a single consumer GPU."
 lang: en
-publishedAt: 2026-12-20T18:30:00Z
+publishedAt: 2026-12-20T19:58:00Z
 entities:
   - Meta
   - Muse Glimmer 1.5
