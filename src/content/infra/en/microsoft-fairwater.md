@@ -3,7 +3,7 @@ title: "Microsoft Fairwater: the most powerful AI data center, checked"
 summary: "Episode 9 of AI Infrastructure follows Microsoft's Fairwater campus in Mount Pleasant, Wisconsin: what Microsoft says it built, what Epoch AI estimates is inside, cooling and water, the Public Service Commission's new rate for very large customers, the Atlanta link, the noise lawsuit, and what can and cannot be checked. Figures are from public sources and attributed."
 lang: en
 episode: 9
-publishedAt: 2026-12-23T16:00:00Z
+publishedAt: 2026-12-16T16:00:00Z
 factsAsOf: 2026-12-16
 video: "https://youtu.be/SD4-FvvvvfA"
 durationSeconds: 339
