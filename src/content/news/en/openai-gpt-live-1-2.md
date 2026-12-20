@@ -4,7 +4,7 @@ summary: "OpenAI's system card and API guide describe GPT-Live-1.2, the first mo
 seoTitle: "GPT-Live-1.2: voice with video, High bio/chem"
 seoDescription: "OpenAI's GPT-Live-1.2 is its first voice model with native full-duplex video, in ChatGPT and the API, and the first GPT-Live rated High for bio/chem."
 lang: en
-publishedAt: 2026-12-20T21:00:00Z
+publishedAt: 2026-12-20T19:52:00Z
 entities:
   - OpenAI
   - GPT-Live-1.2
