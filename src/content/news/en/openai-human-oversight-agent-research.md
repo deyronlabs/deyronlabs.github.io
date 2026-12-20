@@ -2,7 +2,7 @@
 title: "OpenAI study: Codex made 16x more research design decisions in November than April"
 summary: "In a study published on 18 December 2026, OpenAI reports that Codex made 16 times more AI-research design decisions in November than in April, as traffic grew 8-fold. Researchers picked the right option 51% of the time on the most important decisions, against a 33% random baseline. The sample is internal and OpenAI says it is a limited window."
 seoTitle: "OpenAI: Codex made 16x more research decisions"
-seoDescription: "OpenAI's 18 Dec 2026 study says Codex took 16x more AI-research design decisions in November than April; researchers got the biggest ones right 51% of the time."
+seoDescription: "OpenAI's 18 Dec 2026 study: Codex made 16x more research design decisions in November than April; researchers got top ones right 51% of the time."
 lang: en
 publishedAt: 2026-12-20T21:00:00Z
 entities:
