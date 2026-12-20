@@ -4,7 +4,7 @@ summary: "Google's AI Studio release notes list Gemini Helium (gemini-helium) as
 seoTitle: "Gemini Helium: $1.50/$7.50, 1M context, GA"
 seoDescription: "Google made Gemini Helium generally available on 18 Dec 2026 at $1.50 input and $7.50 output per million tokens, with a 1M-token context window."
 lang: en
-publishedAt: 2026-12-20T21:00:00Z
+publishedAt: 2026-12-20T19:52:00Z
 entities:
   - Google
   - Gemini Helium
