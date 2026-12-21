@@ -4,7 +4,7 @@ summary: "On 20 December 2026 the US Senate unanimously passed an export control
 seoTitle: "Senate passes AI chip export control package"
 seoDescription: "The US Senate passed a chip export control package on 20 Dec 2026, including the Chip Security and AI Overwatch Acts. It is not yet law."
 lang: en
-publishedAt: 2026-12-21T06:00:00Z
+publishedAt: 2026-12-21T07:24:00Z
 entities:
   - "US Senate"
   - "Chip Security Act"
