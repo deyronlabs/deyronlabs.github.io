@@ -4,7 +4,7 @@ summary: "On 18 December 2026 Prime Intellect released INTELLECT-4, a mixture-of
 seoTitle: "INTELLECT-4: 284B open model, MIT license"
 seoDescription: "Prime Intellect released INTELLECT-4 on 18 Dec 2026: a 284B open-weight MoE, 13B active, 1M context, MIT license on Hugging Face."
 lang: en
-publishedAt: 2026-12-21T06:00:00Z
+publishedAt: 2026-12-21T07:25:00Z
 entities:
   - "Prime Intellect"
   - "INTELLECT-4"
