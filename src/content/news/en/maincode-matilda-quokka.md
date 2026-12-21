@@ -4,7 +4,7 @@ summary: "Maincode has published Matilda Quokka 1 40B on Hugging Face under Apac
 seoTitle: "Matilda Quokka 1 40B: open Apache 2.0 model"
 seoDescription: "Maincode's Matilda Quokka 1 40B is an Apache 2.0 text-and-image model with 262,144-token context; it reports 73.8% on SWE-bench Verified."
 lang: en
-publishedAt: 2026-12-21T07:30:00Z
+publishedAt: 2026-12-21T07:22:00Z
 entities:
   - "Maincode"
   - "Matilda Quokka 1 40B"
