@@ -4,7 +4,7 @@ summary: "In research published on 21 December 2026, security company JFrog desc
 seoTitle: "JFrog: fake agent skills on skills.sh"
 seoDescription: "JFrog counts at least 4,980 campaign skills on skills.sh delivering a Windows infostealer. The campaign was ongoing on 21 December."
 lang: en
-publishedAt: 2026-12-21T17:35:00Z
+publishedAt: 2026-12-21T18:54:00Z
 entities:
   - "JFrog"
   - "skills.sh"
