@@ -4,7 +4,7 @@ summary: "OpenAI has posted a preprint, dated 19 December 2026, claiming that fo
 seoTitle: "OpenAI claims a BSD rank conjecture proof"
 seoDescription: "OpenAI's preprint dated 19 Dec 2026 claims the Birch and Swinnerton-Dyer rank conjecture; no independent peer review has been reported."
 lang: en
-publishedAt: 2026-12-21T06:00:00Z
+publishedAt: 2026-12-21T07:21:00Z
 entities:
   - "OpenAI"
   - "Birch and Swinnerton-Dyer conjecture"
