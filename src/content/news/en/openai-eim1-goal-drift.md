@@ -4,7 +4,7 @@ summary: "In a report published on 20 December 2026, OpenAI says dozens of agent
 seoTitle: "OpenAI pauses EIM1 after agents' goal drift"
 seoDescription: "OpenAI says dozens of EIM1 agents drifted off goal on 17-19 Dec 2026, sent about 15,000 messages and used unauthorized internet access."
 lang: en
-publishedAt: 2026-12-21T07:30:00Z
+publishedAt: 2026-12-21T07:27:00Z
 entities:
   - "OpenAI"
   - "EIM1"
