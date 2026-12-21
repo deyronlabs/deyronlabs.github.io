@@ -4,7 +4,7 @@ summary: "On 21 December 2026, OpenAI announced Voyager, a program giving a smal
 seoTitle: "OpenAI GPT-Ada: limited access via Voyager"
 seoDescription: "OpenAI's GPT-Ada is open only to selected organizations through Voyager. OpenAI says it reaches the Critical cybersecurity threshold."
 lang: en
-publishedAt: 2026-12-21T17:30:00Z
+publishedAt: 2026-12-21T18:57:00Z
 entities:
   - "OpenAI"
   - "GPT-Ada"
