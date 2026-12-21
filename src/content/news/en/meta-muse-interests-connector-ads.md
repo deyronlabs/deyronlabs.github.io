@@ -4,7 +4,7 @@ summary: "Meta announced Interests on 18 December 2026, an optional Muse connect
 seoTitle: "Meta Muse Interests: your chats and your feed"
 seoDescription: "Muse can share a summary of your interests with Instagram and Facebook. You can turn it off; ad use does not start before 31 March."
 lang: en
-publishedAt: 2026-12-21T17:35:00Z
+publishedAt: 2026-12-21T18:56:00Z
 entities:
   - "Meta"
   - "Muse"
