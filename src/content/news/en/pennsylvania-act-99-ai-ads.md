@@ -4,7 +4,7 @@ summary: "Pennsylvania's Act 99 of 2026, signed on 22 October, takes effect 60 d
 seoTitle: "Pennsylvania's AI ad disclosure law starts"
 seoDescription: "Pennsylvania Act 99 requires disclosure of misleading synthetic content in ads, with penalties up to $3,000, from 21 December 2026."
 lang: en
-publishedAt: 2026-12-21T07:30:00Z
+publishedAt: 2026-12-21T07:18:00Z
 entities:
   - "Pennsylvania"
   - "Act 99 of 2026"
