@@ -4,7 +4,7 @@ summary: "Security researcher Paul Koeck says he could receive other people's Ge
 seoTitle: "Gemini flaw exposed other users' chat titles"
 seoDescription: "A researcher says a Gemini flaw leaked chat titles and IDs, not prompts or answers; Google fixed it on 19 Nov 2026, his write-up says."
 lang: en
-publishedAt: 2026-12-21T07:30:00Z
+publishedAt: 2026-12-21T07:23:00Z
 entities:
   - "Google"
   - "Gemini"
