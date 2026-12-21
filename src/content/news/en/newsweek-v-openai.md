@@ -4,7 +4,7 @@ summary: "Newsweek has sued OpenAI in federal court in New York, seeking to repr
 seoTitle: "Newsweek sues OpenAI for publishers"
 seoDescription: "Newsweek filed a proposed copyright class action against OpenAI in New York, case 1:26-cv-11125, its lawyers announced on 17 Dec 2026."
 lang: en
-publishedAt: 2026-12-21T07:30:00Z
+publishedAt: 2026-12-21T07:19:00Z
 entities:
   - "Newsweek"
   - "OpenAI"
