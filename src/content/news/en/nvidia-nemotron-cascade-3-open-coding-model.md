@@ -4,7 +4,7 @@ summary: "NVIDIA has published Nemotron-Labs-Cascade-3-30B-A3B on Hugging Face u
 seoTitle: "NVIDIA Nemotron Cascade 3: open 30B for coding"
 seoDescription: "NVIDIA's Nemotron Cascade 3 is an open-weight 30B MoE with about 3B active parameters; NVIDIA reports 85.3 on Terminal-Bench 2.1."
 lang: en
-publishedAt: 2026-12-21T06:00:00Z
+publishedAt: 2026-12-21T07:26:00Z
 entities:
   - "NVIDIA"
   - "Nemotron Cascade 3"
