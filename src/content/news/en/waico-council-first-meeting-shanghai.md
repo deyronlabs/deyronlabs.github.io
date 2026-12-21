@@ -4,7 +4,7 @@ summary: "China's Foreign Ministry says the Council of the World AI Cooperation 
 seoTitle: "World AI Cooperation Organization starts work"
 seoDescription: "China says WAICO's council met in Shanghai on 19 December 2026, adopted its rules and named Chen Jie as first Secretary-General."
 lang: en
-publishedAt: 2026-12-21T17:35:00Z
+publishedAt: 2026-12-21T18:49:00Z
 entities:
   - "World AI Cooperation Organization"
   - "China"
