@@ -4,7 +4,7 @@ summary: "On 18 December 2026, Stripe introduced Vault, storage for payment cred
 seoTitle: "Stripe Vault: card tokens for AI agents"
 seoDescription: "Stripe Vault, announced 18 December 2026, stores payment credentials and lets agent developers issue Visa and Mastercard agentic tokens."
 lang: en
-publishedAt: 2026-12-21T18:50:00Z
+publishedAt: 2026-12-21T18:51:00Z
 entities:
   - "Stripe"
   - "Stripe Vault"
