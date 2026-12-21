@@ -4,7 +4,7 @@ summary: "On 21 December 2026, Amazon said US users of Instinct, a personal AI a
 seoTitle: "Amazon opens Alexa for Shopping to Instinct"
 seoDescription: "US users of the Instinct assistant can get Amazon product picks over iMessage and RCS, then finish research and checkout with Amazon."
 lang: en
-publishedAt: 2026-12-21T17:35:00Z
+publishedAt: 2026-12-21T18:53:00Z
 entities:
   - "Amazon"
   - "Instinct"
