@@ -4,7 +4,7 @@ summary: "LiteLLM published a critical security advisory on 18 December 2026, ra
 seoTitle: "LiteLLM critical flaw: update your proxy"
 seoDescription: "A 9.9 severity LiteLLM flaw let any virtual key read proxy credentials. Update to 1.108.33, 1.112.9, 1.113.7 or 1.114.1."
 lang: en
-publishedAt: 2026-12-21T17:35:00Z
+publishedAt: 2026-12-21T18:52:00Z
 entities:
   - "LiteLLM"
   - "BerriAI"
