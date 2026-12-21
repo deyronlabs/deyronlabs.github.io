@@ -4,7 +4,7 @@ summary: "On 18 December 2026 Noetra announced Noetra-110B and Noetra-226B-A20B,
 seoTitle: "Noetra opens Japan's 110B and 226B models"
 seoDescription: "Noetra released 110B and 226B models on 18 Dec 2026: non-commercial use only, and at first only for Japan-based organizations."
 lang: en
-publishedAt: 2026-12-21T06:00:00Z
+publishedAt: 2026-12-21T07:20:00Z
 entities:
   - "Noetra"
   - "NEDO"
