@@ -1,7 +1,7 @@
 ---
 title: "Anthropic reports a 14-day \"speed limit\" pilot that held a new model off capabilities research"
 summary: "In a post dated 21 December 2026, Anthropic says it kept a new internal model out of capabilities research for 14 days after training finished. It reports that about 0.3% of the model's compute went to that work, versus roughly 12% for its predecessor, and calls the test small and preliminary."
-seoTitle: "Anthropic's 14-day AI self-improvement pause pilot"
+seoTitle: "Anthropic 14-day AI self-improvement pilot"
 seoDescription: "Anthropic's 21 Dec 2026 post reports a 14-day pilot that kept a new model off capabilities research: about 0.3% of compute versus roughly 12%."
 lang: en
 publishedAt: 2026-12-22T07:45:00Z
