@@ -4,7 +4,7 @@ summary: "On 21 December 2026 OpenAI introduced GPT-6.2 Cyber, a model for vulne
 seoTitle: "OpenAI GPT-6.2 Cyber: ExploitBench PLUS 82.7%"
 seoDescription: "OpenAI released GPT-6.2 Cyber on 21 December 2026 for select Daybreak Red customers and reports 82.7% on ExploitBench PLUS. Figures are OpenAI's."
 lang: en
-publishedAt: 2026-12-22T19:45:00Z
+publishedAt: 2026-12-22T18:41:00Z
 entities:
   - OpenAI
   - GPT-6.2 Cyber
