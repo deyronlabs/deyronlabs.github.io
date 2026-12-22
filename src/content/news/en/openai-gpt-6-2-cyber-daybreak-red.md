@@ -18,6 +18,7 @@ topics:
   - Security
   - Safety
 translationKey: openai-gpt-6-2-cyber-daybreak-red
+video: "https://youtube.com/shorts/3Ip90tqiSYM"
 image: /images/news/openai-gpt-6-2-cyber-daybreak-red-2026-12-22.jpg
 imageAlt: "Deyron Labs graphic: OpenAI GPT-6.2 Cyber, 21 December 2026; OpenAI-reported ExploitBench PLUS 82.7% vs Gemini Titanium 63.5% and Claude Mythos 5.2 36.5%; access limited to select Daybreak Red customers"
 sources:
