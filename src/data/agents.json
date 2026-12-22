@@ -103,7 +103,7 @@
       "company": "Google",
       "category": "General",
       "url": "https://gemini.google/",
-      "what": "Deep Research and Agent Mode: cited research and agentic browsing tied into Google Workspace.",
+      "what": "Deep Research and Agent Mode, plus a new proactive Agent tab (14 Dec 2026): cited research, work across Gmail, Calendar and Drive, and calls to businesses.",
       "scores": {
         "adoption": 5,
         "autonomy": 3,
@@ -114,11 +114,11 @@
         "transparency": 4,
         "momentum": 4
       },
-      "pricing": "Free tier; AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra from $99.99/mo. Agent Mode is named only for Ultra",
-      "pricingSource": "https://gemini.google/subscriptions/",
+      "pricing": "The new Gemini agent is free for eligible users in the US, Canada, Australia and South Korea (the page does not define eligible); Gemini plans: Free; AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra from $99.99/mo",
+      "pricingSource": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "pricingVerified": true,
-      "verified": "2026-10-31",
-      "why": "Huge reach and a free tier, but agent mode is named only for the top plan, so autonomy is capped."
+      "verified": "2026-12-22",
+      "why": "Huge reach and a free agent in four countries; it asks for confirmation before sending messages or buying, and calling and purchases are limited to a few countries."
     },
     {
       "id": "github-copilot",
@@ -172,7 +172,7 @@
       "company": "Anthropic",
       "category": "General",
       "url": "https://claude.com/",
-      "what": "Long-running work on files, documents and code with tool use. Claude Duet, a proactive background agent, is in research preview on a waitlist.",
+      "what": "Long-running work on files, documents and code with tool use. Claude Duet, a proactive background agent, left research preview on 10 Dec 2026 with no waitlist, on Pro, Max, Ultra and Team plans (not yet in the EEA, UK and Switzerland).",
       "scores": {
         "adoption": 4,
         "autonomy": 4,
@@ -191,11 +191,11 @@
     },
     {
       "id": "cursor",
-      "name": "Cursor",
+      "name": "Grok Build (formerly Cursor)",
       "company": "Anysphere",
       "category": "Coding",
       "url": "https://cursor.com/",
-      "what": "AI-first IDE with a multi-file agent; the most cited daily driver for developers.",
+      "what": "AI-first IDE with a multi-file agent. Cursor was renamed Grok Build on 30 Nov 2026; the desktop app and a companion terminal TUI share Cursor's agent harness.",
       "scores": {
         "adoption": 4,
         "autonomy": 4,
@@ -210,7 +210,7 @@
       "pricingSource": "https://cursor.com/pricing",
       "pricingVerified": true,
       "verified": "2026-10-31",
-      "why": "Strong daily-driver for developers; governance is the weak spot, and plans have been renamed recently.",
+      "why": "Strong daily-driver for developers; governance is the weak spot, and the product and its plans have been renamed recently.",
       "note": "The Plus tier includes Grok models only."
     },
     {
@@ -644,11 +644,11 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "Free and open source (Apache 2.0); free tier of 60 requests/min and 1,000/day with a personal Google account",
-      "pricingSource": "https://github.com/google-gemini/gemini-cli",
+      "pricing": "Software is free and open source (Apache 2.0). Since 18 Jun 2026 it no longer serves Google AI Pro, Ultra or free personal accounts; those users move to Antigravity CLI",
+      "pricingSource": "https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
       "pricingVerified": true,
-      "why": "Open source with a generous free tier and active maintenance; fewer enterprise controls than paid rivals.",
-      "verified": "2026-10-31"
+      "why": "Open source, but the free personal-account tier ended in June 2026; Google points those users to Antigravity CLI.",
+      "verified": "2026-12-22"
     },
     {
       "id": "cline",
@@ -840,7 +840,7 @@
       "company": "Amazon (AWS)",
       "category": "Coding",
       "url": "https://aws.amazon.com/q/developer/",
-      "what": "AWS coding assistant with agentic requests and code upgrades.",
+      "what": "AWS coding assistant with agentic requests and code upgrades. New sign-ups closed on 15 May 2026; IDE plugins and paid subscriptions reach end of support on 30 Apr 2027. Kiro is the successor.",
       "scores": {
         "adoption": 3,
         "autonomy": 3,
@@ -854,7 +854,7 @@
       "pricing": "Free $0 (50 agentic requests/mo); Pro $19/user/mo",
       "pricingSource": "https://aws.amazon.com/q/developer/pricing/",
       "pricingVerified": true,
-      "why": "Trusted inside AWS with clear prices; momentum is lower than newer coding agents.",
+      "why": "Trusted inside AWS with clear prices, but it is being retired in favor of Kiro; momentum is low.",
       "verified": "2026-10-31"
     },
     {
@@ -1227,11 +1227,11 @@
     },
     {
       "id": "le-chat",
-      "name": "Le Chat",
+      "name": "Vibe (formerly Le Chat)",
       "company": "Mistral AI",
       "category": "General",
-      "url": "https://mistral.ai",
-      "what": "Mistral's assistant with custom agents and scheduled tasks.",
+      "url": "https://mistral.ai/products/vibe/",
+      "what": "Mistral's assistant and agent for work and code, with Work, Code and Chat modes, custom agents and scheduled workflows.",
       "scores": {
         "adoption": 3,
         "autonomy": 3,
@@ -1242,11 +1242,11 @@
         "transparency": 4,
         "momentum": 3
       },
-      "pricing": "Free; Pro $14.99/mo; Team $24.99/user/mo; Enterprise custom (the page frames these plans around Mistral's assistant and Vibe coding agent)",
+      "pricing": "Free; Pro $14.99/mo; Team $24.99/user/mo; Enterprise custom",
       "pricingSource": "https://mistral.ai/pricing",
       "pricingVerified": true,
-      "why": "Good access and a European option; the page's plan mapping is unclear.",
-      "verified": "2026-10-31"
+      "why": "Good access and a European option; Le Chat and the Vibe coding agent are now one product.",
+      "verified": "2026-12-22"
     },
     {
       "id": "north",
@@ -1872,10 +1872,10 @@
     {
       "id": "liveperson",
       "name": "LivePerson",
-      "company": "LivePerson",
+      "company": "LivePerson (SoundHound AI)",
       "category": "Customer support",
       "url": "https://www.liveperson.com",
-      "what": "Platform for conversations handled by AI bots and human agents.",
+      "what": "Platform for conversations handled by AI bots and human agents. SoundHound AI announced the completed acquisition on 4 Sep 2026.",
       "scores": {
         "adoption": 3,
         "autonomy": 2,
@@ -1890,29 +1890,6 @@
       "pricingSource": "https://www.liveperson.com/pricing/",
       "pricingVerified": true,
       "why": "Mature platform; prices are by quote and momentum is lower.",
-      "verified": "2026-10-31"
-    },
-    {
-      "id": "jules",
-      "name": "Jules",
-      "company": "Google",
-      "category": "Coding",
-      "url": "https://jules.google",
-      "what": "Autonomous coding agent for bug fixes, version bumps and tests.",
-      "scores": {
-        "adoption": 3,
-        "autonomy": 4,
-        "reliability": 3,
-        "governance": 3,
-        "integrations": 3,
-        "access": 4,
-        "transparency": 3,
-        "momentum": 4
-      },
-      "pricing": "Free plan with 15 tasks/day; Jules in Pro (100/day) and Jules in Ultra (300/day) come with Google AI Pro and Ultra subscriptions",
-      "pricingSource": "https://jules.google/docs/usage-limits/",
-      "pricingVerified": true,
-      "why": "Google-backed autonomous coder with tiered limits; prices not shown.",
       "verified": "2026-10-31"
     },
     {
@@ -2868,6 +2845,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-22",
+      "text": "Corrections from official pages, scores not changed. Removed Jules: Google winds it down on 31 Dec 2026 and it has been read-only since 11 Nov. Cursor is now Grok Build and Le Chat is now Vibe. Gemini CLI no longer serves free personal accounts (since 18 Jun 2026). Gemini Agent: the new proactive agent is free for eligible users in four countries (14 Dec). Amazon Q Developer is closed to new sign-ups and ends support on 30 Apr 2027 (Kiro is the successor). Claude Duet left research preview on 10 Dec. LivePerson was acquired by SoundHound AI."
+    },
     {
       "date": "2026-11-02",
       "text": "Augment Code: Harness acquired Cosmos, the Auggie CLI and the Context Engine on 2026-10-08. Claude: added the Ultra plan ($200/mo) and a note on Claude Duet, a research preview on a waitlist. Prices checked on the official pages."
