@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-31",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "langchain-langgraph",
@@ -200,6 +200,16 @@
       "what": "Coding assistant for JetBrains IDEs with an agent and autocomplete.",
       "status": "Active",
       "note": "Free to try; little public detail on pricing or scope, so it is listed without a score."
+    },
+    {
+      "id": "cohere-north-code",
+      "name": "Cohere North Code",
+      "company": "Cohere",
+      "category": "Coding",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "what": "Enterprise coding agents for implementation, code review and maintenance, with a governance layer for models, budgets and audit logs.",
+      "status": "Active",
+      "note": "Launched 17 Dec 2026 for enterprise deployments only, with no public price; on-premises deployment is planned for 2027. Listed without a score."
     }
   ]
 }

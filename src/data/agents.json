@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-12-22",
   "criteria": [
     {
       "key": "adoption",
@@ -71,8 +71,9 @@
       "pricing": "Plus $20/mo; Pro from $100/mo",
       "pricingSource": "https://learn.chatgpt.com/docs/pricing.md",
       "pricingVerified": true,
-      "verified": "2026-10-31",
-      "why": "Top on reach and access: it sits inside the most used AI app, with public plan prices."
+      "verified": "2026-12-22",
+      "why": "Top on reach and access: it sits inside the most used AI app, with public plan prices.",
+      "note": "Also includes dots, a proactive assistant (Plus, Pro, Business), and Skydive, real-time computer control in the ChatGPT desktop app for Mac and Windows (Pro and Business Premium)."
     },
     {
       "id": "claude-code",
@@ -94,7 +95,7 @@
       "pricing": "Pro $20/mo ($17 billed annually); Max $100/mo; Ultra $200/mo",
       "pricingSource": "https://claude.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Highest autonomy among coding tools, with permission gates and public pricing; momentum is strong."
     },
     {
@@ -103,7 +104,7 @@
       "company": "Google",
       "category": "General",
       "url": "https://gemini.google/",
-      "what": "Deep Research and Agent Mode: cited research and agentic browsing tied into Google Workspace.",
+      "what": "Deep Research and Agent Mode, plus a new proactive Agent tab (14 Dec 2026): cited research, work across Gmail, Calendar and Drive, and calls to businesses.",
       "scores": {
         "adoption": 5,
         "autonomy": 3,
@@ -114,11 +115,11 @@
         "transparency": 4,
         "momentum": 4
       },
-      "pricing": "Free tier; AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra from $99.99/mo. Agent Mode is named only for Ultra",
-      "pricingSource": "https://gemini.google/subscriptions/",
+      "pricing": "The new Gemini agent is free for eligible users in the US, Canada, Australia and South Korea (the page does not define eligible); Gemini plans: Free; AI Plus $4.99/mo; AI Pro $19.99/mo; AI Ultra from $99.99/mo",
+      "pricingSource": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "pricingVerified": true,
-      "verified": "2026-10-31",
-      "why": "Huge reach and a free tier, but agent mode is named only for the top plan, so autonomy is capped."
+      "verified": "2026-12-22",
+      "why": "Huge reach and a free agent in four countries; it asks for confirmation before sending messages or buying, and calling and purchases are limited to a few countries."
     },
     {
       "id": "github-copilot",
@@ -140,7 +141,7 @@
       "pricing": "Pro $10/mo; Pro+ $39/mo; Max $100/mo; Business $19/seat; Enterprise $39/seat. Coding agent on paid plans",
       "pricingSource": "https://docs.github.com/en/copilot/get-started/plans",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Best governance and reliability score among coding agents for teams; public per-seat pricing."
     },
     {
@@ -160,10 +161,10 @@
         "transparency": 5,
         "momentum": 5
       },
-      "pricing": "Included in Plus $20/mo; Pro from $100/mo; Business $20/user/mo billed annually",
+      "pricing": "Included in Plus $20/mo; Pro from $100/mo (tiers $100/$200/$500); Go $8/mo; Business $20/user/mo billed annually ($25 monthly)",
       "pricingSource": "https://learn.chatgpt.com/docs/pricing.md",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Strong autonomy and momentum, bundled into plans many teams already pay for."
     },
     {
@@ -172,7 +173,7 @@
       "company": "Anthropic",
       "category": "General",
       "url": "https://claude.com/",
-      "what": "Long-running work on files, documents and code with tool use. Claude Duet, a proactive background agent, is in research preview on a waitlist.",
+      "what": "Long-running work on files, documents and code with tool use. Claude Duet, a proactive background agent, left research preview on 10 Dec 2026 with no waitlist, on Pro, Max, Ultra and Team plans (not yet in the EEA, UK and Switzerland).",
       "scores": {
         "adoption": 4,
         "autonomy": 4,
@@ -186,16 +187,16 @@
       "pricing": "Free; Pro $20/mo ($17/mo billed annually); Max $100/mo; Ultra $200/mo; Team from $20/seat/mo billed annually",
       "pricingSource": "https://claude.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-11-02",
+      "verified": "2026-12-22",
       "why": "Balanced across criteria; long-running file and code work with a free tier and clear plans."
     },
     {
       "id": "cursor",
-      "name": "Cursor",
+      "name": "Grok Build (formerly Cursor)",
       "company": "Anysphere",
       "category": "Coding",
       "url": "https://cursor.com/",
-      "what": "AI-first IDE with a multi-file agent; the most cited daily driver for developers.",
+      "what": "AI-first IDE with a multi-file agent. Cursor was renamed Grok Build on 30 Nov 2026; the desktop app and a companion terminal TUI share Cursor's agent harness.",
       "scores": {
         "adoption": 4,
         "autonomy": 4,
@@ -207,10 +208,10 @@
         "momentum": 4
       },
       "pricing": "Free; Plus $8/mo; Premium $30/mo; Super $100/mo; Ultra $200/mo; Teams from $30/user",
-      "pricingSource": "https://cursor.com/pricing",
+      "pricingSource": "https://grok.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
-      "why": "Strong daily-driver for developers; governance is the weak spot, and plans have been renamed recently.",
+      "verified": "2026-12-22",
+      "why": "Strong daily-driver for developers; governance is the weak spot, and the product and its plans have been renamed recently.",
       "note": "The Plus tier includes Grok models only."
     },
     {
@@ -299,10 +300,10 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "$2 per conversation; Flex Credits $500 per 100k; employee add-ons $125/user/mo",
+      "pricing": "$2 per conversation; Flex Credits $500 per 100k; add-ons $150/user/mo (Industries $175); Agentforce User License $5/user/mo; Max Edition from $550/user/mo; Foundations free",
       "pricingSource": "https://www.salesforce.com/agentforce/pricing/",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Strong governance and reliability on CRM data; access is limited to Salesforce customers."
     },
     {
@@ -325,7 +326,7 @@
       "pricing": "Pay-as-you-go $0.01 per credit; capacity pack $200/mo for 25,000 credits (annual billing)",
       "pricingSource": "https://www.microsoft.com/licensing/guidance/Microsoft-Copilot-Studio",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Excellent governance and integrations for building agents in Microsoft environments; metered pricing."
     },
     {
@@ -371,7 +372,7 @@
       "pricing": "Free; Pro $20/mo; Max $200/mo; Teams usage-based, $80/mo minimum",
       "pricingSource": "https://cognition.com/blog/new-self-serve-plans-for-devin",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Very autonomous software engineer; reliability and breadth are lower than the leaders."
     },
     {
@@ -391,10 +392,10 @@
         "transparency": 3,
         "momentum": 4
       },
-      "pricing": "Free for individuals; paid tiers are not itemized on the official page",
+      "pricing": "Individual free ($0); Google AI Pro $19.99/mo; Google AI Ultra from $99.99/mo; Gemini Team from $20/seat/mo annual ($25 monthly), Team Premium from $100/seat annual ($125 monthly); Workspace pay-as-you-go $0 seat fee; Gemini Enterprise from $30/seat/mo annual",
       "pricingSource": "https://antigravity.google/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Interesting parallel-agent design, free for individuals; paid tiers are not itemized."
     },
     {
@@ -417,7 +418,7 @@
       "pricing": "Core $20/mo ($18 annual); Pro $100/mo ($90 annual)",
       "pricingSource": "https://replit.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Lets non-engineers ship apps and has clear pricing; reliability and governance are middling."
     },
     {
@@ -437,10 +438,10 @@
         "transparency": 5,
         "momentum": 3
       },
-      "pricing": "Business $21/seat/mo; Standard/Plus $30/seat/mo",
+      "pricing": "Starts at $30/seat/mo; Business edition and Standard/Plus editions, no per-edition prices shown",
       "pricingSource": "https://gemini.google/subscriptions/",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Strong governance on company data; adoption and momentum are still catching up."
     },
     {
@@ -463,7 +464,7 @@
       "pricing": "From $0.99 per outcome; no seats for the standalone product",
       "pricingSource": "https://www.intercom.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Reliable support agent with a transparent per-outcome price; narrow in scope."
     },
     {
@@ -486,7 +487,7 @@
       "pricing": "Cloud Starter €20/mo and Pro €50/mo billed annually; Community Edition free to self-host",
       "pricingSource": "https://n8n.io/pricing/",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Open source and self-hostable with transparent pricing; autonomy and adoption are moderate."
     },
     {
@@ -506,10 +507,10 @@
         "transparency": 4,
         "momentum": 3
       },
-      "pricing": "Free; Plus $8/mo; Premium $30/mo (4x Plus usage); Super $100/mo (15x)",
+      "pricing": "Free; Plus $8/mo; Premium $30/mo (4x Plus usage); Super $100/mo (15x); Ultra $200/mo (50x); Enterprise custom",
       "pricingSource": "https://x.ai/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Unique real-time X data and public tiers; weaker on governance and integrations."
     },
     {
@@ -532,7 +533,7 @@
       "pricing": "No public prices; quote or demo only",
       "pricingSource": "https://www.servicenow.com/products/ai-agents.html",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Reliable and well governed for IT and HR; no public prices and access is via sales only."
     },
     {
@@ -552,10 +553,10 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "Usage-based: Runtime $0.0895 per vCPU-hour; Gateway $0.005 per 1,000 calls; up to $200 credits for new AWS customers",
+      "pricing": "Usage-based: Runtime from $0.0997 per vCPU-hour (arm, committed; $0.1276 at consumption rate); Gateway $0.005 per 1,000 calls; up to $200 credits for new AWS customers",
       "pricingSource": "https://aws.amazon.com/bedrock/agentcore/pricing/",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Strong governance on AWS with fully published unit prices; adoption is still developing."
     },
     {
@@ -578,7 +579,7 @@
       "pricing": "Community free; Basic from $25/mo; Standard and Enterprise on request",
       "pricingSource": "https://www.uipath.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Reliable, governed automation for existing UiPath customers; enterprise tiers are on request."
     },
     {
@@ -601,7 +602,7 @@
       "pricing": "No public prices; quote or demo only",
       "pricingSource": "https://www.glean.com/pricing",
       "pricingVerified": true,
-      "verified": "2026-10-31",
+      "verified": "2026-12-22",
       "why": "Excellent integrations and governance; no public prices and access is via a demo."
     },
     {
@@ -621,11 +622,11 @@
         "transparency": 4,
         "momentum": 3
       },
-      "pricing": "30-day free trial; Essentials from $530/mo; Standard from $6,360/mo; Premium on request",
+      "pricing": "30-day free trial; Essentials from $578/mo; Standard from $6,930/mo; Premium on request",
       "pricingSource": "https://www.ibm.com/products/watsonx-orchestrate/pricing",
       "pricingVerified": true,
       "why": "Strong governance and integrations, with published entry prices; aimed at large buyers, so access is limited.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "gemini-cli",
@@ -644,11 +645,11 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "Free and open source (Apache 2.0); free tier of 60 requests/min and 1,000/day with a personal Google account",
-      "pricingSource": "https://github.com/google-gemini/gemini-cli",
+      "pricing": "Software is free and open source (Apache 2.0). Since 18 Jun 2026 it no longer serves Google AI Pro, Ultra or free personal accounts; those users move to Antigravity CLI",
+      "pricingSource": "https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/",
       "pricingVerified": true,
-      "why": "Open source with a generous free tier and active maintenance; fewer enterprise controls than paid rivals.",
-      "verified": "2026-10-31"
+      "why": "Open source, but the free personal-account tier ended in June 2026; Google points those users to Antigravity CLI.",
+      "verified": "2026-12-22"
     },
     {
       "id": "cline",
@@ -667,11 +668,11 @@
         "transparency": 5,
         "momentum": 3
       },
-      "pricing": "Free plan (you pay only for model usage); Enterprise on request",
-      "pricingSource": "https://cline.bot/pricing",
+      "pricing": "No longer sold: Cline joined Replit; new sign-ups closed 2026-12-16; credits/ClinePass can't be bought and end 2027-01-15; the open-source code stays free under Apache 2.0 (you pay your model provider)",
+      "pricingSource": "https://docs.cline.bot/joining-replit",
       "pricingVerified": true,
       "why": "Open and transparent, with free access; governance depends on how a team sets it up.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "lovable",
@@ -694,7 +695,7 @@
       "pricingSource": "https://lovable.dev/pricing",
       "pricingVerified": true,
       "why": "Fast app building with a free start; plan prices could not be confirmed here.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "bolt",
@@ -717,7 +718,7 @@
       "pricingSource": "https://bolt.new/pricing",
       "pricingVerified": true,
       "why": "Clear public pricing and a free tier; limited governance for companies.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "v0",
@@ -740,7 +741,7 @@
       "pricingSource": "https://v0.app/pricing",
       "pricingVerified": true,
       "why": "Backed by a major platform with clear prices; strongest for web interfaces.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "sierra",
@@ -763,7 +764,7 @@
       "pricingSource": "https://sierra.ai",
       "pricingVerified": true,
       "why": "Strong enterprise support agent, but no public prices and access is through sales.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "decagon",
@@ -786,7 +787,7 @@
       "pricingSource": "https://decagon.ai",
       "pricingVerified": true,
       "why": "Well regarded in support, but prices and trials are not public.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "genspark",
@@ -805,11 +806,11 @@
         "transparency": 4,
         "momentum": 4
       },
-      "pricing": "$24.99/mo (10,000 credits); $49.99/mo (21,000 credits); $249.99/mo (125,000 credits); yearly saves 20%",
-      "pricingSource": "https://www.genspark.ai/pricing",
+      "pricing": "Free $0 (100 credits/day); Plus $24.99/mo monthly or $19.99/mo annual (10,000 credits); Pro $249.99/mo or $199.99/mo annual (125,000 credits); Team $40/seat/mo ($35 annual); Enterprise custom",
+      "pricingSource": "https://www.genspark.ai/business/pricing",
       "pricingVerified": true,
       "why": "Broad task agent with strong momentum; prices could not be confirmed here.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "kiro",
@@ -832,7 +833,7 @@
       "pricingSource": "https://kiro.dev/pricing",
       "pricingVerified": true,
       "why": "Spec-driven agentic IDE with AWS governance and full public pricing.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "amazon-q-developer",
@@ -840,7 +841,7 @@
       "company": "Amazon (AWS)",
       "category": "Coding",
       "url": "https://aws.amazon.com/q/developer/",
-      "what": "AWS coding assistant with agentic requests and code upgrades.",
+      "what": "AWS coding assistant with agentic requests and code upgrades. New sign-ups closed on 15 May 2026; IDE plugins and paid subscriptions reach end of support on 30 Apr 2027. Kiro is the successor.",
       "scores": {
         "adoption": 3,
         "autonomy": 3,
@@ -854,8 +855,8 @@
       "pricing": "Free $0 (50 agentic requests/mo); Pro $19/user/mo",
       "pricingSource": "https://aws.amazon.com/q/developer/pricing/",
       "pricingVerified": true,
-      "why": "Trusted inside AWS with clear prices; momentum is lower than newer coding agents.",
-      "verified": "2026-10-31"
+      "why": "Trusted inside AWS with clear prices, but it is being retired in favor of Kiro; momentum is low.",
+      "verified": "2026-12-22"
     },
     {
       "id": "make",
@@ -897,11 +898,11 @@
         "transparency": 5,
         "momentum": 3
       },
-      "pricing": "Free $0; Team $29.99/user/mo; Enterprise custom",
+      "pricing": "Free $0 ($50 free credits, valid 7 days); Team $49.99/user/mo (5,000 credits/mo); Enterprise custom",
       "pricingSource": "https://www.lindy.ai/pricing",
       "pricingVerified": true,
       "why": "Broad integrations and clear prices; smaller user base than the leaders.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "relevance-ai",
@@ -924,7 +925,7 @@
       "pricingSource": "https://relevanceai.com/pricing",
       "pricingVerified": true,
       "why": "Capable builder for teams; the pricing page shows only an Enterprise plan via sales.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "dust",
@@ -947,7 +948,7 @@
       "pricingSource": "https://dust.tt/home/pricing",
       "pricingVerified": true,
       "why": "Strong integrations with transparent seat prices (listed in euros).",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "gumloop",
@@ -970,7 +971,7 @@
       "pricingSource": "https://www.gumloop.com/pricing",
       "pricingVerified": true,
       "why": "Flexible builder with public entry pricing; no free plan listed.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "sana",
@@ -993,7 +994,7 @@
       "pricingSource": "https://sana.ai",
       "pricingVerified": true,
       "why": "Good knowledge agent with an easy start; prices are not public.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "zendesk-ai-agents",
@@ -1016,7 +1017,7 @@
       "pricingSource": "https://www.zendesk.com/pricing/",
       "pricingVerified": true,
       "why": "Reliable and well governed inside Zendesk; price per resolution is public.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "kore-ai",
@@ -1039,7 +1040,7 @@
       "pricingSource": "https://kore.ai",
       "pricingVerified": true,
       "why": "Mature enterprise platform; sales-led and no public prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "cognigy",
@@ -1062,7 +1063,7 @@
       "pricingSource": "https://www.cognigy.com",
       "pricingVerified": true,
       "why": "Strong contact-center fit; branded NiCE Cognigy, with no public prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "ada",
@@ -1085,7 +1086,7 @@
       "pricingSource": "https://www.ada.cx",
       "pricingVerified": true,
       "why": "Established support agent; access is through sales.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "retell-ai",
@@ -1104,11 +1105,11 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "Pay as you go: voice agents $0.07 to $0.31/min; $10 free credits; chat agents from $0.002/message",
+      "pricing": "Pay as you go: voice agents $0.07 to $0.44/min; $10 free credits; chat agents from $0.002/message",
       "pricingSource": "https://www.retellai.com/pricing",
       "pricingVerified": true,
       "why": "Detailed public pricing and a free start; strong for phone automation.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "elevenlabs-agents",
@@ -1127,11 +1128,11 @@
         "transparency": 4,
         "momentum": 5
       },
-      "pricing": "Free $0; Starter $6/mo ($1 first month until Nov 8); Creator $22/mo ($11 first month); Pro $99/mo; larger plans on the page",
+      "pricing": "Free $0; Starter $6/mo ($1 first month until Dec 29); Creator $22/mo ($11 first month); Pro $99/mo; Scale $299/mo; Business $990/mo; Enterprise custom",
       "pricingSource": "https://elevenlabs.io/pricing/agents",
       "pricingVerified": true,
       "why": "Leading voice quality and momentum; agent rates could not be confirmed here.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "vapi",
@@ -1154,7 +1155,7 @@
       "pricingSource": "https://vapi.ai/pricing",
       "pricingVerified": true,
       "why": "Flexible and fully priced; developer-oriented.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "kimi",
@@ -1200,7 +1201,7 @@
       "pricingSource": "https://api-docs.deepseek.com/quick_start/pricing",
       "pricingVerified": true,
       "why": "Huge reach and free access, but limited agent controls.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "qwen",
@@ -1227,11 +1228,11 @@
     },
     {
       "id": "le-chat",
-      "name": "Le Chat",
+      "name": "Vibe (formerly Le Chat)",
       "company": "Mistral AI",
       "category": "General",
-      "url": "https://mistral.ai",
-      "what": "Mistral's assistant with custom agents and scheduled tasks.",
+      "url": "https://mistral.ai/products/vibe/",
+      "what": "Mistral's assistant and agent for work and code, with Work, Code and Chat modes, custom agents and scheduled workflows.",
       "scores": {
         "adoption": 3,
         "autonomy": 3,
@@ -1242,11 +1243,11 @@
         "transparency": 4,
         "momentum": 3
       },
-      "pricing": "Free; Pro $14.99/mo; Team $24.99/user/mo; Enterprise custom (the page frames these plans around Mistral's assistant and Vibe coding agent)",
+      "pricing": "Free; Pro $14.99/mo; Team $24.99/user/mo; Enterprise custom",
       "pricingSource": "https://mistral.ai/pricing",
       "pricingVerified": true,
-      "why": "Good access and a European option; the page's plan mapping is unclear.",
-      "verified": "2026-10-31"
+      "why": "Good access and a European option; Le Chat and the Vibe coding agent are now one product.",
+      "verified": "2026-12-22"
     },
     {
       "id": "north",
@@ -1269,7 +1270,7 @@
       "pricingSource": "https://cohere.com/north",
       "pricingVerified": true,
       "why": "Governance-first enterprise platform; no public prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "meta-ai",
@@ -1292,7 +1293,7 @@
       "pricingSource": "https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-new-ai-focused-plans/",
       "pricingVerified": true,
       "why": "Largest reach through Meta's apps; limited agent autonomy.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "nova-act",
@@ -1338,7 +1339,7 @@
       "pricingSource": "https://www.notion.com/pricing",
       "pricingVerified": true,
       "why": "Large user base and clear prices; agent features sit in higher plans.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "aider",
@@ -1361,7 +1362,7 @@
       "pricingSource": "https://github.com/Aider-AI/aider",
       "pricingVerified": true,
       "why": "Popular open-source tool under Apache 2.0; the last commit on its main branch was about five months ago.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "opencode",
@@ -1380,11 +1381,11 @@
         "transparency": 5,
         "momentum": 5
       },
-      "pricing": "Free and open source (MIT); optional Zen account for tested models",
+      "pricing": "Free and open source (MIT); free models need no account; optional OpenCode Go from $10/mo",
       "pricingSource": "https://opencode.ai",
       "pricingVerified": true,
       "why": "Open, flexible and fast-growing; governance is up to the user.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "qodo",
@@ -1403,11 +1404,11 @@
         "transparency": 4,
         "momentum": 3
       },
-      "pricing": "Credits at $0.012 each, pooled by team; 14-day trial; Enterprise on request",
+      "pricing": "14-day free trial; Pro Team $30/mo incl ~2,000 credits, credits $0.015 each pooled by team; Enterprise on request",
       "pricingSource": "https://www.qodo.ai/pricing/",
       "pricingVerified": true,
       "why": "Focused on review quality; no permanent free tier.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "openhands",
@@ -1430,7 +1431,7 @@
       "pricingSource": "https://github.com/OpenHands/OpenHands",
       "pricingVerified": true,
       "why": "Open and actively maintained; good fit for teams that self-host.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "autogpt",
@@ -1453,7 +1454,7 @@
       "pricingSource": "https://agpt.co/pricing",
       "pricingVerified": true,
       "why": "A pioneer with a large community; now a paid hosted platform with a 7-day trial, and reliability trails newer agents.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "bardeen",
@@ -1476,7 +1477,7 @@
       "pricingSource": "https://www.bardeen.ai/pricing",
       "pricingVerified": true,
       "why": "Useful for sales workflows with clear prices; narrower scope.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "botpress",
@@ -1499,7 +1500,7 @@
       "pricingSource": "https://botpress.com/pricing",
       "pricingVerified": true,
       "why": "Solid builder with a free plan and public prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "dify",
@@ -1522,7 +1523,7 @@
       "pricingSource": "https://dify.ai/pricing",
       "pricingVerified": true,
       "why": "Open source with strong integrations and published annual prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "mindstudio",
@@ -1541,11 +1542,11 @@
         "transparency": 5,
         "momentum": 3
       },
-      "pricing": "Free $0 (plus usage); Individual $20/mo ($16 annual); Business custom",
+      "pricing": "Legacy: Individual $20/mo ($16 annual) plus usage; Business custom. New product Remy $99/mo after 30-day free trial, tokens billed at cost",
       "pricingSource": "https://www.mindstudio.ai/pricing",
       "pricingVerified": true,
       "why": "Easy to start with public prices; smaller adoption.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "stackai",
@@ -1591,7 +1592,7 @@
       "pricingSource": "https://www.moxo.com",
       "pricingVerified": true,
       "why": "Process-focused with trial access; limited public detail.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "rasa",
@@ -1614,7 +1615,7 @@
       "pricingSource": "https://rasa.com/pricing/",
       "pricingVerified": true,
       "why": "Long-standing platform with a free edition; momentum is modest.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "atlassian-rovo",
@@ -1637,7 +1638,7 @@
       "pricingSource": "https://www.atlassian.com/software/rovo",
       "pricingVerified": true,
       "why": "Excellent governance and integrations for Atlassian customers; no separate price.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "browser-use",
@@ -1656,11 +1657,11 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "Pay as you go: cloud browsers $0.02/hour; web agents model cost +20%; $1 free credit",
+      "pricing": "Pay as you go: cloud browsers $0.06/hour; default BU 4.0 agent model $1.80/M input and $9.00/M output tokens; own-key models cost +20%; $1 free credit",
       "pricingSource": "https://browser-use.com/pricing",
       "pricingVerified": true,
       "why": "Popular open-source option with transparent usage prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "writer",
@@ -1680,10 +1681,10 @@
         "momentum": 3
       },
       "pricing": "No public prices; Starter plan with a 14-day trial; Enterprise via sales",
-      "pricingSource": "https://www.writer.com/pricing/",
+      "pricingSource": "https://writer.com/pricing",
       "pricingVerified": true,
       "why": "Strong governance for enterprises; prices are not public.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "harvey",
@@ -1706,7 +1707,7 @@
       "pricingSource": "https://www.harvey.ai",
       "pricingVerified": true,
       "why": "Leading legal agent with strong momentum; sales-only access.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "hebbia",
@@ -1748,11 +1749,11 @@
         "transparency": 4,
         "momentum": 4
       },
-      "pricing": "Free $0; Launch $167/mo; Growth $446/mo; Enterprise custom (the page FAQ shows different starting prices)",
+      "pricing": "Free $0; Flex $50/mo; Launch $167/mo; Growth $446/mo; Enterprise custom",
       "pricingSource": "https://www.clay.com/pricing",
       "pricingVerified": true,
       "why": "Deep integrations and a free tier; page prices are inconsistent, so confirm before buying.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "11x",
@@ -1775,7 +1776,7 @@
       "pricingSource": "https://www.11x.ai",
       "pricingVerified": true,
       "why": "Ambitious autonomous sales agents; limited public proof of reliability.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "artisan",
@@ -1798,7 +1799,7 @@
       "pricingSource": "https://www.artisan.co/pricing",
       "pricingVerified": true,
       "why": "Autonomous outbound agent; no public prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "polyai",
@@ -1817,11 +1818,11 @@
         "transparency": 3,
         "momentum": 3
       },
-      "pricing": "Platform API: 2 cents per connected minute plus tokens; the voice agent platform has no public price",
+      "pricing": "Model API 2c/min plus tokens; Platform pay-as-you-go from 9.5c/min; plans Essentials $49/mo (250 min), Plus $199/mo (1,000 min), Scale $299/mo per location (1,500 min), Enterprise custom",
       "pricingSource": "https://poly.ai/pricing",
       "pricingVerified": true,
       "why": "Strong enterprise voice agent; part of the pricing is public.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "bland",
@@ -1844,7 +1845,7 @@
       "pricingSource": "https://www.bland.ai/pricing",
       "pricingVerified": true,
       "why": "Simple per-minute pricing and a free start.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "tidio",
@@ -1863,19 +1864,19 @@
         "transparency": 5,
         "momentum": 3
       },
-      "pricing": "Free $0; Starter $24.17/mo; Growth from $49.17; Plus from $300; Lyro AI Agent from $32.50/mo",
+      "pricing": "Free $0; Starter (AI) $33/mo or $390/yr; Growth (AI) from $63/mo or $750/yr; Plus from $300/mo plus usage; Lyro AI is an option inside each plan, not a separate plan",
       "pricingSource": "https://www.tidio.com/pricing/",
       "pricingVerified": true,
       "why": "Accessible to small businesses with clear prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "liveperson",
       "name": "LivePerson",
-      "company": "LivePerson",
+      "company": "LivePerson (SoundHound AI)",
       "category": "Customer support",
       "url": "https://www.liveperson.com",
-      "what": "Platform for conversations handled by AI bots and human agents.",
+      "what": "Platform for conversations handled by AI bots and human agents. SoundHound AI announced the completed acquisition on 4 Sep 2026.",
       "scores": {
         "adoption": 3,
         "autonomy": 2,
@@ -1890,30 +1891,7 @@
       "pricingSource": "https://www.liveperson.com/pricing/",
       "pricingVerified": true,
       "why": "Mature platform; prices are by quote and momentum is lower.",
-      "verified": "2026-10-31"
-    },
-    {
-      "id": "jules",
-      "name": "Jules",
-      "company": "Google",
-      "category": "Coding",
-      "url": "https://jules.google",
-      "what": "Autonomous coding agent for bug fixes, version bumps and tests.",
-      "scores": {
-        "adoption": 3,
-        "autonomy": 4,
-        "reliability": 3,
-        "governance": 3,
-        "integrations": 3,
-        "access": 4,
-        "transparency": 3,
-        "momentum": 4
-      },
-      "pricing": "Free plan with 15 tasks/day; Jules in Pro (100/day) and Jules in Ultra (300/day) come with Google AI Pro and Ultra subscriptions",
-      "pricingSource": "https://jules.google/docs/usage-limits/",
-      "pricingVerified": true,
-      "why": "Google-backed autonomous coder with tiered limits; prices not shown.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "amp",
@@ -1936,7 +1914,7 @@
       "pricingSource": "https://ampcode.com/pricing",
       "pricingVerified": true,
       "why": "Very active product with strong momentum; prices not confirmed.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "warp",
@@ -1959,7 +1937,7 @@
       "pricingSource": "https://www.warp.dev/pricing",
       "pricingVerified": true,
       "why": "Easy to start with clear prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "factory",
@@ -1978,11 +1956,11 @@
         "transparency": 5,
         "momentum": 4
       },
-      "pricing": "Pro $20/mo; Plus $100; Max $200; Teams $60/team plus $40/seat; Business and Enterprise on request",
+      "pricing": "Free $0 (bring your own inference); Pro $20/mo; Plus $100; Max $200; Teams $60/team plus $40/seat; Business and Enterprise on request",
       "pricingSource": "https://factory.com/pricing",
       "pricingVerified": true,
       "why": "Enterprise-minded coding agents with transparent prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "augment-code",
@@ -2005,7 +1983,7 @@
       "pricingSource": "https://www.augmentcode.com/pricing",
       "pricingVerified": true,
       "why": "Flat team pricing and good integrations.",
-      "verified": "2026-11-02"
+      "verified": "2026-12-22"
     },
     {
       "id": "base44",
@@ -2028,7 +2006,7 @@
       "pricingSource": "https://www.base44.com/pricing",
       "pricingVerified": true,
       "why": "Easy for non-developers with clear prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "hubspot-breeze",
@@ -2051,7 +2029,7 @@
       "pricingSource": "https://www.hubspot.com/products/artificial-intelligence/breeze",
       "pricingVerified": true,
       "why": "Strong CRM grounding for HubSpot customers; credit prices not on the page.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "moveworks",
@@ -2074,7 +2052,7 @@
       "pricingSource": "https://www.moveworks.com",
       "pricingVerified": true,
       "why": "Enterprise assistant now part of ServiceNow; sales-only access.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "emergent",
@@ -2097,7 +2075,7 @@
       "pricingSource": "https://emergent.sh/pricing",
       "pricingVerified": true,
       "why": "Fast-moving app builder with public prices.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "hippocratic-ai",
@@ -2120,7 +2098,7 @@
       "pricingSource": "https://www.hippocraticai.com",
       "pricingVerified": true,
       "why": "Safety-focused healthcare agents; limited public access.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "junie",
@@ -2162,11 +2140,11 @@
         "transparency": 4,
         "momentum": 4
       },
-      "pricing": "Essentials $24/user/mo; Team $48; Advanced $72; Enterprise custom (billing basis not stated)",
+      "pricing": "Per-review pricing in Carrots (1 Carrot = $1): Essentials 1 Carrot/review (max base $5); Advanced 3 Carrots/review (max base $10); 14-day trial; Enterprise custom annual Carrot commitment",
       "pricingSource": "https://www.coderabbit.ai/pricing",
       "pricingVerified": true,
       "why": "Widely used review agent with public prices; narrow scope.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "kilo-code",
@@ -2189,7 +2167,7 @@
       "pricingSource": "https://kilo.ai",
       "pricingVerified": true,
       "why": "Open, flexible and growing fast.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "greptile",
@@ -2208,11 +2186,11 @@
         "transparency": 5,
         "momentum": 3
       },
-      "pricing": "Starter $0 (1 developer, 50 credits/mo); Pro $1 per credit, no seat fees; Enterprise custom",
+      "pricing": "Pro $1 per credit pay-as-you-go, unlimited developers, 100 free credits; Core $100/mo for one developer with unlimited Lite reviews, extra $1 per credit; Enterprise custom; free for qualified open-source projects",
       "pricingSource": "https://www.greptile.com/pricing",
       "pricingVerified": true,
       "why": "Free start and simple credit pricing; narrow scope.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "crescendo",
@@ -2235,7 +2213,7 @@
       "pricingSource": "https://www.crescendo.ai",
       "pricingVerified": true,
       "why": "Ambitious platform with limited public information.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
     },
     {
       "id": "zoom-ai-companion",
@@ -2350,7 +2328,168 @@
       "pricingSource": "https://devin.ai/pricing",
       "pricingVerified": true,
       "why": "Widely used agentic IDE; windsurf.com now serves Devin Desktop, so plans follow Devin's pricing.",
-      "verified": "2026-10-31"
+      "verified": "2026-12-22"
+    },
+    {
+      "id": "perplexity-engineering",
+      "name": "Perplexity for Engineering",
+      "company": "Perplexity",
+      "category": "Coding",
+      "url": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "what": "Coding agent that switches between models from different providers in one task, runs on a laptop or a remote server, and keeps persistent Teammates working after the laptop closes.",
+      "scores": {
+        "adoption": 2,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 4,
+        "access": 3,
+        "transparency": 3,
+        "momentum": 4
+      },
+      "pricing": "Included in Perplexity Pro and Max plans; no separate price listed",
+      "pricingSource": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "New (17 Dec 2026) multi-model coding agent with approval gates for consequential actions; too recent for strong adoption or reliability evidence."
+    },
+    {
+      "id": "hermes-agent",
+      "name": "Hermes Agent",
+      "company": "Nous Research",
+      "category": "General",
+      "url": "https://hermesagent.com/",
+      "what": "Open-source agent that runs locally or in the cloud, works through chat apps and the CLI, keeps memory, and runs scheduled unattended tasks with subagents.",
+      "scores": {
+        "adoption": 3,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 2,
+        "integrations": 4,
+        "access": 5,
+        "transparency": 5,
+        "momentum": 5
+      },
+      "pricing": "Software is free (MIT); Nous Portal plans: Free $0; Plus $20/mo; Super $100/mo; Ultra $200/mo",
+      "pricingSource": "https://hermesagent.com/",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Open source with a free tier and public plans; self-hosting leaves governance to the user, and version 1.0 only shipped on 8 Dec 2026."
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "company": "OpenClaw Foundation",
+      "category": "General",
+      "url": "https://openclaw.ai/",
+      "what": "Open-source agent that works on your own computer with your apps, files and browser, takes tasks from chat apps, and can run on a schedule.",
+      "scores": {
+        "adoption": 4,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 2,
+        "integrations": 4,
+        "access": 5,
+        "transparency": 5,
+        "momentum": 4
+      },
+      "pricing": "Free and open source (MIT); no paid version. You pay your own AI model provider",
+      "pricingSource": "https://openclaw.ai/",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Very widely used open-source agent with no price; you choose what it can access, but there are no admin or audit controls."
+    },
+    {
+      "id": "meta-muse",
+      "name": "Muse",
+      "company": "Meta",
+      "category": "General",
+      "url": "https://muse.ai/",
+      "what": "Personal agent with its own cloud computer and browser that handles email, bookings and shopping, keeps working after the app closes, and asks approval before sending or buying.",
+      "scores": {
+        "adoption": 3,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 3,
+        "access": 4,
+        "transparency": 3,
+        "momentum": 5
+      },
+      "pricing": "Free with usage limit; Power $20/mo (500M tokens/week, 10 calls/day); Maximum $100/mo (3B tokens/week, 20 calls/day); limited testing, not available everywhere",
+      "pricingSource": "https://www.meta.com/help/subscriptions/1021145227643680/",
+      "pricingVerified": false,
+      "verified": "2026-12-22",
+      "why": "Autonomous, with approvals and an audit trail, and a free tier; prices not confirmed and availability still varies by country."
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "company": "xAI",
+      "category": "General",
+      "url": "https://grok.com/product/bot",
+      "what": "Permanent AI teammates, each with a shared cloud computer, that use connected apps, browse, sign in and buy, and run on routines or triggers; coding work goes to Grok Build cloud agents.",
+      "scores": {
+        "adoption": 2,
+        "autonomy": 5,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 4,
+        "access": 2,
+        "transparency": 5,
+        "momentum": 5
+      },
+      "pricing": "Included in Premium $30/mo, Super $100/mo and Ultra $200/mo; not in Plus; team seats $30, $100 or $200 per seat per month",
+      "pricingSource": "https://docs.grok.com/x-subscription/pricing",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Most actions run without asking after an automatic review, with custom ask-first rules; entry price starts at $30 and all bots share one computer and sign-ins."
+    },
+    {
+      "id": "muse-code",
+      "name": "Muse Code",
+      "company": "Meta",
+      "category": "Coding",
+      "url": "https://dev.meta.ai/products/muse-code",
+      "what": "Coding agent for the terminal and CI that runs several agents in parallel, logs its actions for review, and can operate browsers, desktop and mobile apps.",
+      "scores": {
+        "adoption": 2,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 3,
+        "access": 4,
+        "transparency": 3,
+        "momentum": 4
+      },
+      "pricing": "Monthly plans $5, $15, $50 and $200 on the official page; the copy we could read dates from 27 Oct 2026, so current prices are unconfirmed",
+      "pricingSource": "https://dev.meta.ai/products/muse-code",
+      "pricingVerified": false,
+      "verified": "2026-12-22",
+      "why": "Low entry price and parallel agents with auditable actions; new, with little independent evidence yet and prices not reconfirmed."
+    },
+    {
+      "id": "databricks-genie",
+      "name": "Databricks Genie",
+      "company": "Databricks",
+      "category": "Enterprise",
+      "url": "https://www.databricks.com/en/blog/introducing-genie-one-genie-ontology-and-genie-agents",
+      "what": "Agentic coworker on company data: domain-specific Genie Agents run multi-step workflows, scheduled tasks and writes to external systems, with Slack, Teams and MCP integrations.",
+      "scores": {
+        "adoption": 3,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 4,
+        "access": 3,
+        "transparency": 3,
+        "momentum": 4
+      },
+      "pricing": "No seat price; each user gets up to $10 of free usage per month, then you pay for AI usage",
+      "pricingSource": "https://www.databricks.com/en/blog/introducing-genie-one-genie-ontology-and-genie-agents",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Generally available since June 2026 with real workflow autonomy; usage-based pricing has no itemized rates, and it needs a Databricks workspace."
     }
   ],
   "history": [
@@ -2868,6 +3007,18 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-22",
+      "text": "Monthly price check against the official pages, scores and ranks not changed. Updated prices for 23 agents, among them OpenAI Codex, Agentforce, Gemini Enterprise, Antigravity, Grok, Genspark, Greptile, CodeRabbit, Lindy and IBM watsonx Orchestrate. Cline is no longer sold: it joined Replit and its hosted service ends on 15 Jan 2027. 17 agents could not be reconfirmed (pages need a login or do not render) and keep their previous prices and check date."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Added 7 agents: Perplexity for Engineering, Hermes Agent, OpenClaw, Muse (Meta), Grok Bot, Muse Code and Databricks Genie. Scores are editorial and open to review. Prices for Muse and Muse Code could not be reconfirmed and are marked unverified. Added a note on dots and Skydive to ChatGPT Agent."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Corrections from official pages, scores not changed. Removed Jules: Google winds it down on 31 Dec 2026 and it has been read-only since 11 Nov. Cursor is now Grok Build and Le Chat is now Vibe. Gemini CLI no longer serves free personal accounts (since 18 Jun 2026). Gemini Agent: the new proactive agent is free for eligible users in four countries (14 Dec). Amazon Q Developer is closed to new sign-ups and ends support on 30 Apr 2027 (Kiro is the successor). Claude Duet left research preview on 10 Dec. LivePerson was acquired by SoundHound AI."
+    },
     {
       "date": "2026-11-02",
       "text": "Augment Code: Harness acquired Cosmos, the Auggie CLI and the Context Engine on 2026-10-08. Claude: added the Ultra plan ($200/mo) and a note on Claude Duet, a research preview on a waitlist. Prices checked on the official pages."
