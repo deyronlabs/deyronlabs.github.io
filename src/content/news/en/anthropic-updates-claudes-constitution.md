@@ -4,7 +4,7 @@ summary: "On 21 December 2026 Anthropic published an updated constitution for Cl
 seoTitle: "Anthropic publishes Claude constitution v2"
 seoDescription: "Anthropic's 21 Dec 2026 update to Claude's constitution is shorter, drops \"corrigibility\" and adds guidance on working with other AI agents."
 lang: en
-publishedAt: 2026-12-22T07:50:00Z
+publishedAt: 2026-12-22T08:13:00Z
 entities:
   - "Anthropic"
   - "Claude"
