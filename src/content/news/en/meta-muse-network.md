@@ -4,7 +4,7 @@ summary: "On 21 December 2026 Meta introduced Muse Network, a feature in the Mus
 seoTitle: "Meta Muse Network: agents that coordinate"
 seoDescription: "Meta launched Muse Network on 21 December 2026 so Muse agents can coordinate with those of trusted people; WhatsApp support is coming."
 lang: en
-publishedAt: 2026-12-22T19:50:00Z
+publishedAt: 2026-12-22T18:41:00Z
 entities:
   - Meta
   - Muse
