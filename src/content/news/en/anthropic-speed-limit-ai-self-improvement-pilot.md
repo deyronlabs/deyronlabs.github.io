@@ -4,7 +4,7 @@ summary: "In a post dated 21 December 2026, Anthropic says it kept a new interna
 seoTitle: "Anthropic 14-day AI self-improvement pilot"
 seoDescription: "Anthropic's 21 Dec 2026 post reports a 14-day pilot that kept a new model off capabilities research: about 0.3% of compute versus roughly 12%."
 lang: en
-publishedAt: 2026-12-22T07:45:00Z
+publishedAt: 2026-12-22T08:12:00Z
 entities:
   - "Anthropic"
 topics:
