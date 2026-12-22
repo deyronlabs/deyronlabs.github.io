@@ -4,7 +4,7 @@ summary: "On 21 December 2026 Anthropic released Claude Opus 5.6 ($4 / $20 per m
 seoTitle: "Claude Opus 5.6 and Sonnet 5.6: prices, tests"
 seoDescription: "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026 at unchanged prices; see benchmarks, safeguards and availability."
 lang: en
-publishedAt: 2026-12-22T07:30:00Z
+publishedAt: 2026-12-22T08:09:00Z
 entities:
   - "Anthropic"
   - "Claude Opus 5.6"
