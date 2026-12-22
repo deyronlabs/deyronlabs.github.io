@@ -5,7 +5,7 @@ seoTitle: "Chip export package passes House 331-0"
 seoDescription: "The House passed S. 6088, the Senate's chip export control package, 331-0 on 21 December 2026; a presidential signature is still pending."
 lang: en
 publishedAt: 2026-12-21T07:24:00Z
-updatedAt: 2026-12-22T19:55:00Z
+updatedAt: 2026-12-22T18:41:00Z
 entities:
   - "US Senate"
   - "Chip Security Act"
