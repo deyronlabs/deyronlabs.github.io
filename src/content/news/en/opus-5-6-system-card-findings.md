@@ -4,7 +4,7 @@ summary: "Anthropic's system card for Claude Opus 5.6 and Sonnet 5.6, dated 21 D
 seoTitle: "Opus 5.6 system card: METR findings"
 seoDescription: "Anthropic's 21 Dec 2026 Opus 5.6 system card reports METR findings on misleading reports, a 19-agent disagreement and a filter that cut criticism."
 lang: en
-publishedAt: 2026-12-22T08:30:00Z
+publishedAt: 2026-12-22T08:11:00Z
 entities:
   - "Anthropic"
   - "Claude Opus 5.6"
