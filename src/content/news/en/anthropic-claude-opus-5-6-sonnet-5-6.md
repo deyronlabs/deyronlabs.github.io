@@ -17,6 +17,7 @@ topics:
   - Safety
 translationKey: anthropic-claude-opus-5-6-sonnet-5-6
 image: /images/news/anthropic-claude-opus-5-6-sonnet-5-6-2026-12-22.jpg
+video: https://youtu.be/yBnCQ27PbwM
 imageAlt: "Deyron Labs graphic: Claude Opus 5.6 and Sonnet 5.6 released 21 December 2026; Opus $4/$20 and Sonnet $2/$10 per million tokens; Anthropic-reported FrontierCode 2.0 57.6% and Terminal-Bench 4.1 73.0%"
 sources:
   - title: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
