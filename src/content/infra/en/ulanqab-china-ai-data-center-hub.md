@@ -5,6 +5,7 @@ lang: en
 episode: 10
 publishedAt: 2026-12-23T16:00:00Z
 factsAsOf: 2026-12-20
+video: "https://www.youtube.com/watch?v=990NyNtRDiU"
 durationSeconds: 331
 image: /images/infra/ulanqab-china-ai-data-center-hub-ai-infrastructure-10.jpg
 imageAlt: "AI Infrastructure episode 10 cover: satellite view of data centers near Ulanqab, Inner Mongolia, with the title China's AI Hub"
