@@ -4,7 +4,7 @@ summary: "Moonshot AI's Kimi blog lists Kimi K3.2 Flash on 21 December 2026: a s
 seoTitle: "Kimi K3.2 Flash: $0.30 input, 1M context"
 seoDescription: "Moonshot AI's Kimi K3.2 Flash, listed 21 Dec 2026, costs $0.30 per million input tokens, has 1M context and weights promised in coming weeks."
 lang: en
-publishedAt: 2026-12-22T07:55:00Z
+publishedAt: 2026-12-22T08:14:00Z
 entities:
   - "Moonshot AI"
   - "Kimi K3.2 Flash"
