@@ -72,7 +72,8 @@
       "pricingSource": "https://learn.chatgpt.com/docs/pricing.md",
       "pricingVerified": true,
       "verified": "2026-10-31",
-      "why": "Top on reach and access: it sits inside the most used AI app, with public plan prices."
+      "why": "Top on reach and access: it sits inside the most used AI app, with public plan prices.",
+      "note": "Also includes dots, a proactive assistant (Plus, Pro, Business), and Skydive, real-time computer control in the ChatGPT desktop app for Mac and Windows (Pro and Business Premium)."
     },
     {
       "id": "claude-code",
@@ -2328,6 +2329,167 @@
       "pricingVerified": true,
       "why": "Widely used agentic IDE; windsurf.com now serves Devin Desktop, so plans follow Devin's pricing.",
       "verified": "2026-10-31"
+    },
+    {
+      "id": "perplexity-engineering",
+      "name": "Perplexity for Engineering",
+      "company": "Perplexity",
+      "category": "Coding",
+      "url": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "what": "Coding agent that switches between models from different providers in one task, runs on a laptop or a remote server, and keeps persistent Teammates working after the laptop closes.",
+      "scores": {
+        "adoption": 2,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 4,
+        "access": 3,
+        "transparency": 3,
+        "momentum": 4
+      },
+      "pricing": "Included in Perplexity Pro and Max plans; no separate price listed",
+      "pricingSource": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "New (17 Dec 2026) multi-model coding agent with approval gates for consequential actions; too recent for strong adoption or reliability evidence."
+    },
+    {
+      "id": "hermes-agent",
+      "name": "Hermes Agent",
+      "company": "Nous Research",
+      "category": "General",
+      "url": "https://hermesagent.com/",
+      "what": "Open-source agent that runs locally or in the cloud, works through chat apps and the CLI, keeps memory, and runs scheduled unattended tasks with subagents.",
+      "scores": {
+        "adoption": 3,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 2,
+        "integrations": 4,
+        "access": 5,
+        "transparency": 5,
+        "momentum": 5
+      },
+      "pricing": "Software is free (MIT); Nous Portal plans: Free $0; Plus $20/mo; Super $100/mo; Ultra $200/mo",
+      "pricingSource": "https://hermesagent.com/",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Open source with a free tier and public plans; self-hosting leaves governance to the user, and version 1.0 only shipped on 8 Dec 2026."
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "company": "OpenClaw Foundation",
+      "category": "General",
+      "url": "https://openclaw.ai/",
+      "what": "Open-source agent that works on your own computer with your apps, files and browser, takes tasks from chat apps, and can run on a schedule.",
+      "scores": {
+        "adoption": 4,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 2,
+        "integrations": 4,
+        "access": 5,
+        "transparency": 5,
+        "momentum": 4
+      },
+      "pricing": "Free and open source (MIT); no paid version. You pay your own AI model provider",
+      "pricingSource": "https://openclaw.ai/",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Very widely used open-source agent with no price; you choose what it can access, but there are no admin or audit controls."
+    },
+    {
+      "id": "meta-muse",
+      "name": "Muse",
+      "company": "Meta",
+      "category": "General",
+      "url": "https://muse.ai/",
+      "what": "Personal agent with its own cloud computer and browser that handles email, bookings and shopping, keeps working after the app closes, and asks approval before sending or buying.",
+      "scores": {
+        "adoption": 3,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 3,
+        "access": 4,
+        "transparency": 3,
+        "momentum": 5
+      },
+      "pricing": "Free for most uses, with paid subscription plans; plan prices could not be reconfirmed on 22 Dec (earlier reading: Power $20/mo, Maximum $100/mo)",
+      "pricingSource": "https://www.meta.com/help/subscriptions/1021145227643680/",
+      "pricingVerified": false,
+      "verified": "2026-12-22",
+      "why": "Autonomous, with approvals and an audit trail, and a free tier; prices not confirmed and availability still varies by country."
+    },
+    {
+      "id": "grok-bot",
+      "name": "Grok Bot",
+      "company": "xAI",
+      "category": "General",
+      "url": "https://grok.com/product/bot",
+      "what": "Permanent AI teammates, each with a shared cloud computer, that use connected apps, browse, sign in and buy, and run on routines or triggers; coding work goes to Grok Build cloud agents.",
+      "scores": {
+        "adoption": 2,
+        "autonomy": 5,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 4,
+        "access": 2,
+        "transparency": 5,
+        "momentum": 5
+      },
+      "pricing": "Included in Premium $30/mo, Super $100/mo and Ultra $200/mo; not in Plus; team seats $30, $100 or $200 per seat per month",
+      "pricingSource": "https://docs.grok.com/x-subscription/pricing",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Most actions run without asking after an automatic review, with custom ask-first rules; entry price starts at $30 and all bots share one computer and sign-ins."
+    },
+    {
+      "id": "muse-code",
+      "name": "Muse Code",
+      "company": "Meta",
+      "category": "Coding",
+      "url": "https://dev.meta.ai/products/muse-code",
+      "what": "Coding agent for the terminal and CI that runs several agents in parallel, logs its actions for review, and can operate browsers, desktop and mobile apps.",
+      "scores": {
+        "adoption": 2,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 3,
+        "access": 4,
+        "transparency": 3,
+        "momentum": 4
+      },
+      "pricing": "Monthly plans $5, $15, $50 and $200 on the official page; the copy we could read dates from 27 Oct 2026, so current prices are unconfirmed",
+      "pricingSource": "https://dev.meta.ai/products/muse-code",
+      "pricingVerified": false,
+      "verified": "2026-12-22",
+      "why": "Low entry price and parallel agents with auditable actions; new, with little independent evidence yet and prices not reconfirmed."
+    },
+    {
+      "id": "databricks-genie",
+      "name": "Databricks Genie",
+      "company": "Databricks",
+      "category": "Enterprise",
+      "url": "https://www.databricks.com/en/blog/introducing-genie-one-genie-ontology-and-genie-agents",
+      "what": "Agentic coworker on company data: domain-specific Genie Agents run multi-step workflows, scheduled tasks and writes to external systems, with Slack, Teams and MCP integrations.",
+      "scores": {
+        "adoption": 3,
+        "autonomy": 4,
+        "reliability": 3,
+        "governance": 3,
+        "integrations": 4,
+        "access": 3,
+        "transparency": 3,
+        "momentum": 4
+      },
+      "pricing": "No seat price; each user gets up to $10 of free usage per month, then you pay for AI usage",
+      "pricingSource": "https://www.databricks.com/en/blog/introducing-genie-one-genie-ontology-and-genie-agents",
+      "pricingVerified": true,
+      "verified": "2026-12-22",
+      "why": "Generally available since June 2026 with real workflow autonomy; usage-based pricing has no itemized rates, and it needs a Databricks workspace."
     }
   ],
   "history": [
@@ -2845,6 +3007,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-22",
+      "text": "Added 7 agents: Perplexity for Engineering, Hermes Agent, OpenClaw, Muse (Meta), Grok Bot, Muse Code and Databricks Genie. Scores are editorial and open to review. Prices for Muse and Muse Code could not be reconfirmed and are marked unverified. Added a note on dots and Skydive to ChatGPT Agent."
+    },
     {
       "date": "2026-12-22",
       "text": "Corrections from official pages, scores not changed. Removed Jules: Google winds it down on 31 Dec 2026 and it has been read-only since 11 Nov. Cursor is now Grok Build and Le Chat is now Vibe. Gemini CLI no longer serves free personal accounts (since 18 Jun 2026). Gemini Agent: the new proactive agent is free for eligible users in four countries (14 Dec). Amazon Q Developer is closed to new sign-ups and ends support on 30 Apr 2027 (Kiro is the successor). Claude Duet left research preview on 10 Dec. LivePerson was acquired by SoundHound AI."
