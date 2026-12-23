@@ -4,7 +4,7 @@ summary: "METR, which embedded two researchers at Anthropic from 8 October to 11
 seoTitle: "METR: Anthropic agent oversight had gaps"
 seoDescription: "METR's 22 Dec 2026 report says 735 of 861 staged attacks passed Anthropic's blocking classifiers and none was caught by async monitoring."
 lang: en
-publishedAt: 2026-12-23T19:40:00Z
+publishedAt: 2026-12-23T22:07:00Z
 entities:
   - "METR"
   - "Anthropic"
