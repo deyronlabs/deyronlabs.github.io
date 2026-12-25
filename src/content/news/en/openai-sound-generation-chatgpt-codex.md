@@ -4,7 +4,7 @@ summary: "OpenAI is adding a text-to-sound model to ChatGPT and Codex for paid p
 seoTitle: "OpenAI sound generation in ChatGPT and Codex"
 seoDescription: "OpenAI added text-to-sound generation to ChatGPT and Codex on paid plans in December 2026, with SynthID watermarks and no API access at launch."
 lang: en
-publishedAt: 2026-12-25T07:30:00Z
+publishedAt: 2026-12-25T18:23:00Z
 entities:
   - OpenAI
   - ChatGPT
