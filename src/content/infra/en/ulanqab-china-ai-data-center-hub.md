@@ -1,6 +1,6 @@
 ---
 title: "Ulanqab: China's AI data center hub in Inner Mongolia, checked"
-summary: "Episode 10 of AI Infrastructure looks at Ulanqab in Inner Mongolia, one of China's national computing hubs: what Envision says it built at its Galaxy Campus, what Epoch AI estimates from satellite images, why companies build here, the water figures, Guizhou as a second hub, the reported DeepSeek and Huawei plans, Xi Jinping's October visit and his warning, and what can and cannot be checked. Figures are from public sources and attributed."
+summary: "Episode 10 of AI Infrastructure looks at Ulanqab in Inner Mongolia, one of China's national computing hubs: what Envision says it built, what Epoch AI estimates from satellite images, water figures, reported DeepSeek and Huawei plans, and what can and cannot be checked. Figures are from public sources and attributed."
 lang: en
 episode: 10
 publishedAt: 2026-12-23T16:00:00Z
