@@ -4,7 +4,7 @@ summary: "Governor Kathy Hochul's office announced on 24 December 2026 the Respo
 seoTitle: "New York data center law: 70% renewable by 2040"
 seoDescription: "New York's Responsible Data Center Development Act, announced 24 Dec 2026, requires 70% renewable power by 2040 for data centers of 20 MW or more."
 lang: en
-publishedAt: 2026-12-26T19:30:00Z
+publishedAt: 2026-12-26T18:20:00Z
 entities:
   - Kathy Hochul
   - New York State
