@@ -40,8 +40,8 @@ All figures below are from the Governor's press release.
 - **20 MW or more:** these data centers must get at least 70% of their energy from renewable sources by 2040. State sales tax breaks end for them, and they lose discounted New York Power Authority hydropower and financial incentives.
 - **36 MW or more:** operators must give notice to communities, hold at least two public hearings in each host community, and sign a legally binding community benefits agreement before the Department of Environmental Conservation approves permits.
 - **Hyperscale data centers:** must contribute at least $1 million per megawatt of power usage to a community investment fund.
-- **Moratorium:** the law extends the existing moratorium on new hyperscale data centers by six months, counted from completion of the state's Generic Environmental Impact Statement. A statement from Senator Gonzalez quoted in the same release describes it as running “until the end of 2027”, so the two descriptions may not match; we did not find the bill text.
-- **What we could not verify:** we read the press release through a stored copy and did not open the bill text, so effective dates and exact definitions (for example of “hyperscale”) are unconfirmed.
+- **Moratorium:** the law extends the existing moratorium on new data centers of 36 MW or more by six months, counted from completion of the state's Generic Environmental Impact Statement (GEIS, ordered in July 2026). The release's headline says the moratorium is “Extended Through 2027” and Senator Gonzalez is quoted as saying “until the end of 2027”; the release gives no GEIS completion date, so we cannot confirm the end date.
+- **What we could not verify:** we read the press release on the Governor's website but did not open the bill text, so the exact signing date, effective dates and definitions (for example of “hyperscale”) are unconfirmed.
 
 ## Why it matters
 
