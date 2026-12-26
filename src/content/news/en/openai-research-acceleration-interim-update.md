@@ -4,7 +4,7 @@ summary: "OpenAI published an interim update on 23 December to its November repo
 seoTitle: "OpenAI index up 22 points in 2026, 7 new models"
 seoDescription: "OpenAI's 23 December 2026 research-acceleration update reports a 22-point capability gain in 2026, agent success rates and spend; figures are OpenAI's own."
 lang: en
-publishedAt: 2026-12-26T07:10:00Z
+publishedAt: 2026-12-26T18:20:00Z
 entities:
   - OpenAI
   - OpenAI ECI
