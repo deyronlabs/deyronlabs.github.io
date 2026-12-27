@@ -4,7 +4,7 @@ summary: "Mistral AI's 21 December 2026 release notes list four Voxtral 3.1 mode
 seoTitle: "Mistral Voxtral 3.1: four audio models, preview"
 seoDescription: "Mistral put four Voxtral 3.1 audio models in public preview on 21 Dec 2026: transcription from $0.0035/min and TTS at $13 per million characters."
 lang: en
-publishedAt: 2026-12-27T20:05:00Z
+publishedAt: 2026-12-27T21:24:00Z
 entities:
   - "Mistral AI"
   - "Voxtral 3.1"
