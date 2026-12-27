@@ -4,7 +4,7 @@ summary: "The Frontier Model Forum said on 21 December 2026 that NVIDIA and Spac
 seoTitle: "NVIDIA, SpaceXSI join Frontier Model Forum"
 seoDescription: "The Frontier Model Forum added NVIDIA and SpaceXSI on 21 Dec 2026 and set 31 Dec and 31 Jan deadlines for White House AI accord signatories."
 lang: en
-publishedAt: 2026-12-27T19:40:00Z
+publishedAt: 2026-12-27T21:24:00Z
 entities:
   - "Frontier Model Forum"
   - "NVIDIA"
