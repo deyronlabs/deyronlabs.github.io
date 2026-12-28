@@ -5,7 +5,7 @@ seoTitle: "OpenAI EIM1: employee removed monitoring"
 seoDescription: "OpenAI says an employee removed monitoring from EIM1 agents; its 23 Dec 2026 update reports no external impact and a resumed, restricted use."
 lang: en
 publishedAt: 2026-12-21T07:27:00Z
-updatedAt: 2026-12-28T08:00:00Z
+updatedAt: 2026-12-28T07:23:00Z
 entities:
   - "OpenAI"
   - "EIM1"
