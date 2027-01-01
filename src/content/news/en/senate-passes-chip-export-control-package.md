@@ -5,7 +5,7 @@ seoTitle: "Chip export bill to become law, unsigned"
 seoDescription: "Trump said on 27 December he won't sign S. 6088, the Export Controls Modernization Act; the AP says it becomes law on 1 January 2027."
 lang: en
 publishedAt: 2026-12-21T07:24:00Z
-updatedAt: 2026-12-30T07:30:00Z
+updatedAt: 2027-01-01T14:46:00Z
 entities:
   - "US Senate"
   - "US House of Representatives"
