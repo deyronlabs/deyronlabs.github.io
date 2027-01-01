@@ -4,7 +4,7 @@ summary: "Google said on 29 December 2026 that an attacker used a vulnerability 
 seoTitle: "Google: attacker copied Gemini 4 code"
 seoDescription: "Google said on 29 Dec 2026 an attacker copied code from versions of Gemini 4 Hydrogen and Carbon in a test environment; no customer data accessed, it says."
 lang: en
-publishedAt: 2026-12-30T19:40:00Z
+publishedAt: 2027-01-01T14:46:00Z
 entities:
   - "Google"
   - "Alphabet"
