@@ -5,7 +5,7 @@ seoTitle: "Nvidia to keep ownership of AI cloud systems"
 seoDescription: "Axios and TechCrunch report on 10 Dec 2026 that Nvidia would keep ownership of its newest AI systems sent to regional cloud providers; unconfirmed."
 lang: en
 publishedAt: 2026-12-11T20:24:00Z
-updatedAt: 2027-01-01T18:00:00Z
+updatedAt: 2027-01-01T14:46:00Z
 entities:
   - Nvidia
   - Jensen Huang
