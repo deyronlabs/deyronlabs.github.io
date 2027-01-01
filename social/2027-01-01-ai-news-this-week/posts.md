@@ -1,9 +1,9 @@
-# Postări — AI News This Week, 1 ian 2027 — DE POSTAT DUPĂ PREMIERĂ (înlocuiește <LINK> cu linkul YouTube; George postează manual)
-Video: <LINK>
+# Postări — AI News This Week, 1 ian 2027 — DE POSTAT DUPĂ PREMIERĂ (înlocuiește https://youtu.be/Lp0hb4u84hA cu linkul YouTube; George postează manual)
+Video: https://youtu.be/Lp0hb4u84hA
 Articol: https://deyronlabs.com/en/news/ai-weekly-recap-2027-01-01/
 
 ## X — x-1280x720.png
-AI News This Week is live: the export-controls law, Claude Opus 5.6 and METR's findings, Google's Gemini 4 code incident, OpenAI's EIM1 update and more. <LINK>
+AI News This Week is live: the export-controls law, Claude Opus 5.6 and METR's findings, Google's Gemini 4 code incident, OpenAI's EIM1 update and more. https://youtu.be/Lp0hb4u84hA
 ### Răspuns
 Every story with sources: deyronlabs.com/en/news/ai-weekly-recap-2027-01-01/ Most figures are the companies' own. Not investment advice. Made with AI assistance (Claude, by Anthropic, which is covered in this episode).
 
@@ -16,7 +16,7 @@ AI News This Week, 1 January: what mattered in AI from 18 December to 1 January.
 - OpenAI updated its EIM1 incident report and announced GPT-Ada to a small group.
 
 Most figures are self-reported, so the video and article mark who says what. Not investment advice.
-Video: <LINK>
+Video: https://youtu.be/Lp0hb4u84hA
 Article with sources: https://deyronlabs.com/en/news/ai-weekly-recap-2027-01-01/
 Made with AI assistance (Claude, by Anthropic, which is covered in this episode and competes with OpenAI and Google).
 
@@ -26,4 +26,4 @@ Descriere: Two weeks of AI news explained: the chip export law, Claude Opus 5.6,
 Link: articolul recap.
 
 ## Facebook / TikTok / YouTube comunitate (George)
-AI News This Week is live. Export-controls law, Claude Opus 5.6, Gemini 4 code copied and more, with sources. <LINK>
+AI News This Week is live. Export-controls law, Claude Opus 5.6, Gemini 4 code copied and more, with sources. https://youtu.be/Lp0hb4u84hA

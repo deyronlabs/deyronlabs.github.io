@@ -28,6 +28,8 @@ topics:
 translationKey: ai-weekly-recap-2027-01-01
 image: /images/news/ai-weekly-recap-2027-01-01.jpg
 imageAlt: 'Deyron Labs AI News This Week, 1 January 2027: export law, Opus 5.6, code copied'
+video: "https://www.youtube.com/watch?v=Lp0hb4u84hA"
+videoPublishedAt: 2027-01-01
 sources:
 - title: Amazon and Instinct bring Alexa for Shopping to Instinct users
   url: https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping
