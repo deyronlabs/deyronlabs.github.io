@@ -1,8 +1,8 @@
 ---
 title: "Trump will let the Export Controls Modernization Act become law without his signature"
-summary: "President Trump said on 28 December that he will not sign S. 6088, the Export Controls Modernization Act, but will let it become law; the AP reports that happens on 1 January 2027. The enrolled bill text sets chip performance thresholds, a 50% cap on shipments to China and Macau, and higher export penalties. Congress passed it unanimously in the Senate and 331-0 in the House."
+summary: "President Trump said on 27 December that he will not sign S. 6088, the Export Controls Modernization Act, but will let it become law; the AP reports that happens on 1 January 2027. The enrolled bill text sets chip performance thresholds, a 50% cap on shipments to China and Macau, and higher export penalties. Congress passed it unanimously in the Senate and 331-0 in the House."
 seoTitle: "Chip export bill to become law, unsigned"
-seoDescription: "Trump said on 28 December he won't sign S. 6088, the Export Controls Modernization Act; the AP says it becomes law on 1 January 2027."
+seoDescription: "Trump said on 27 December he won't sign S. 6088, the Export Controls Modernization Act; the AP says it becomes law on 1 January 2027."
 lang: en
 publishedAt: 2026-12-21T07:24:00Z
 updatedAt: 2026-12-30T07:30:00Z
@@ -45,7 +45,7 @@ sources:
 ---
 ## What happened
 
-**Update, 30 December 2026:** President Donald Trump said on Sunday, 28 December, that he will not sign S. 6088, the Export Controls Modernization Act, but will let it proceed. According to the Associated Press, the bill therefore becomes law on 1 January 2027 without his signature. We have not seen a White House document or an official enactment record; the signature status and the 1 January date come from the AP report, carried by Global News and updated on 29 December.
+**Update, 30 December 2026:** President Donald Trump said on Sunday, 27 December, that he will not sign S. 6088, the Export Controls Modernization Act, but will let it proceed. According to the Associated Press, the bill therefore becomes law on 1 January 2027 without his signature. We have not seen a White House document or an official enactment record; the signature status and the 1 January date come from the AP report, carried by Global News and updated on 29 December.
 
 The AP says Trump called the bill "ridiculous" and "not necessary," and said it does "serious damage" to the US-China relationship. It also says he had indicated on Thursday, 24 December, that he would sign it, and that Beijing protested the bill and warned of retaliation. Nvidia was not quoted in the AP article.
 
