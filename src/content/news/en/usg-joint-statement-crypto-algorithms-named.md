@@ -4,7 +4,7 @@ summary: "On 30 December 2026 ODNI, ONCD, NSA, CISA and NIST issued a follow-up 
 seoTitle: "US names crypto algorithms to replace first"
 seoDescription: "A 30 Dec 2026 US joint statement names DSA, deprecated Diffie-Hellman groups and pairing-based crypto as most vulnerable and urges faster migration."
 lang: en
-publishedAt: 2027-01-01T18:00:00Z
+publishedAt: 2027-01-01T14:46:00Z
 entities:
   - ODNI
   - ONCD
