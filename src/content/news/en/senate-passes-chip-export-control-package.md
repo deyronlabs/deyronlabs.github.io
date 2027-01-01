@@ -1,68 +1,74 @@
 ---
-title: "Congress passes the Export Controls Modernization Act: Senate unanimous on 20 December, House 331-0 on 21 December"
-summary: "The US Senate passed S. 6088, the Export Controls Modernization Act, unanimously on 20 December 2026, and the House passed it 331-0 on 21 December, according to the House Clerk's roll call. Senators say the package includes the Chip Security Act, the AI Overwatch Act and the MATCH Act. We have not seen the President sign it, so it is not yet law."
-seoTitle: "Chip export package passes House 331-0"
-seoDescription: "The House passed S. 6088, the Senate's chip export control package, 331-0 on 21 December 2026; a presidential signature is still pending."
+title: "Trump will let the Export Controls Modernization Act become law without his signature"
+summary: "President Trump said on 27 December that he will not sign S. 6088, the Export Controls Modernization Act, but will let it become law; the AP reports that happens on 1 January 2027. The enrolled bill text sets chip performance thresholds, a 50% cap on shipments to China and Macau, and higher export penalties. Congress passed it unanimously in the Senate and 331-0 in the House."
+seoTitle: "Chip export bill to become law, unsigned"
+seoDescription: "Trump said on 27 December he won't sign S. 6088, the Export Controls Modernization Act; the AP says it becomes law on 1 January 2027."
 lang: en
 publishedAt: 2026-12-21T07:24:00Z
-updatedAt: 2026-12-22T18:41:00Z
+updatedAt: 2027-01-01T14:46:00Z
 entities:
   - "US Senate"
+  - "US House of Representatives"
+  - "Donald Trump"
+  - "Export Controls Modernization Act"
   - "Chip Security Act"
   - "AI Overwatch Act"
   - "MATCH Act"
-  - "Tom Cotton"
-  - "Jim Banks"
-  - "Andy Kim"
+  - "Bureau of Industry and Security"
+  - "Nvidia"
 topics:
   - Policy
   - Hardware
   - China
 translationKey: senate-passes-chip-export-control-package
-image: /images/news/senate-passes-chip-export-control-package-2026-12-22.jpg
-imageAlt: "Deyron Labs graphic: S. 6088 Export Controls Modernization Act passed the Senate unanimously on 20 December 2026 and the House 331-0 on 21 December; presidential signature not yet seen"
+image: /images/news/senate-passes-chip-export-control-package-2026-12-30.jpg
+imageAlt: "Deyron Labs graphic: S. 6088 Export Controls Modernization Act to become law without presidential signature, 50% cap on shipments to China and Macau, civil penalty cap raised from $300,000 to $1.2 million"
 sources:
-  - title: "Cotton bill to tighten chip export controls passes Senate"
-    url: "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
-    publisher: "Office of Senator Tom Cotton"
-    primary: true
-  - title: "Banks' Overwatch Act passes the Senate"
-    url: "https://www.banks.senate.gov/news/press-releases/banks-overwatch-act-passes-the-senate/"
-    publisher: "Office of Senator Jim Banks"
-    primary: true
-  - title: "Senator Kim leads passage of critical export control legislation"
-    url: "https://www.kim.senate.gov/press_release/senator-kim-leads-passage-of-critical-export-control-legislation/"
-    publisher: "Office of Senator Andy Kim"
+  - title: "S. 6088, Export Controls Modernization Act of 2026 (enrolled bill)"
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+    publisher: "US Government Publishing Office (govinfo.gov)"
     primary: true
   - title: "Roll Call 382: S. 6088, Export Controls Modernization Act, On Motion to Suspend the Rules and Pass"
     url: "https://clerk.house.gov/Votes/2026382"
     publisher: "Clerk of the US House of Representatives, 21 December 2026"
     primary: true
-  - title: "US Senate passes AI chip export curbs, and the House may vote Monday"
-    url: "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    publisher: "The Next Web"
+  - title: "US chip export controls become law without Trump's signature"
+    url: "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/"
+    publisher: "Global News, carrying The Associated Press (updated 29 December 2026)"
+  - title: "US Congress passes sweeping Export Controls Modernization Act of 2026"
+    url: "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
+    publisher: "Greenberg Traurig"
+  - title: "Cotton bill to tighten chip export controls passes Senate"
+    url: "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/"
+    publisher: "Office of Senator Tom Cotton"
+    primary: true
 ---
 ## What happened
 
-The US Senate passed an export control package unanimously on 20 December 2026. The offices of Senators Tom Cotton, Jim Banks and Andy Kim each announced it, describing it as the Export Controls Modernization Act.
+**Update, 30 December 2026:** President Donald Trump said on Sunday, 27 December, that he will not sign S. 6088, the Export Controls Modernization Act, but will let it proceed. According to the Associated Press, the bill therefore becomes law on 1 January 2027 without his signature. We have not seen a White House document or an official enactment record; the signature status and the 1 January date come from the AP report, carried by Global News and updated on 29 December.
 
-**Update, 22 December 2026:** the House passed the bill on Monday, 21 December. The House Clerk's Roll Call 382 lists S. 6088, "Export Controls Modernization Act", on a motion to suspend the rules and pass, with 331 yeas, 0 nays and 101 members not voting (the Clerk's page lists 52 Republicans, 48 Democrats and one independent among them). The Next Web identifies the Senate package as S. 6088, so this is the same bill. The Senate passed it in the early hours of Sunday, 20 December. The Senate acted by unanimous consent and the House vote had no votes against, although 101 members did not vote.
+The AP says Trump called the bill "ridiculous" and "not necessary," and said it does "serious damage" to the US-China relationship. It also says he had indicated on Thursday, 24 December, that he would sign it, and that Beijing protested the bill and warned of retaliation. Nvidia was not quoted in the AP article.
 
-The bill still has to be signed by the President before it becomes law. We have not seen a signature or a White House statement as of writing. We also did not read the bill text; the roll call page and the senators' announcements are our sources.
+The Senate passed the bill unanimously on 20 December 2026. The House passed it 331-0 on 21 December, according to the House Clerk's Roll Call 382, with 101 members not voting.
 
 ## Key details
 
-- **Chip Security Act:** according to Senator Cotton's office, it requires security mechanisms on exports of controlled chips, such as location verification or other ways to check that a product has not been diverted, and a study of further mechanisms.
-- **AI Overwatch Act:** according to Senator Banks' office, it extends a ban on exporting the most advanced chips to countries of concern by at least 18 months, requires licenses for advanced chip exports to those countries without blanket approvals, and requires Commerce to certify that licenses for less advanced chips will not harm US supply or be used to get around end-use controls.
-- **Also included, per Senator Kim's office:** the MATCH Act, which updates export controls; the BLADE Act, aimed at theft of proprietary capabilities from US frontier AI companies; and higher penalties for export control violations.
+We read the enrolled bill text on govinfo.gov, except roughly the last 12% of the page, which did not load for us; Section 6, on adversarial distillation, was only partly visible. What the text says:
 
-We relied on the senators' announcements for these descriptions and did not read the bill text.
+- **Covered chips:** an integrated circuit counts as "covered" if it is in export classifications 3A090 or 4A090, or if it meets thresholds such as total processing performance (TPP) of 4,800 or more, or DRAM bandwidth of 1,400 GB/s or more. Products not designed or marketed for data centers are excluded. A "restricted" chip is a covered chip with TPP of 21,000 or more, or DRAM bandwidth of 6,500 GB/s or more.
+- **Countries of concern:** Country Group D:5 countries and those under a comprehensive arms embargo, including Hong Kong and Macau.
+- **Shipment cap and notice:** aggregate shipments of covered chips to China and Macau may be no more than 50 percent of covered chips shipped to US end users, and Congress must receive a license application at least 15 days before approval for a country-of-concern entity.
+- **Chip security mechanism:** a software, firmware, hardware or physical measure that can show with significant confidence that a product was not illegally diverted. Examples include on-site audits, attestations and ping-based location verification. The text bars requiring kill switches, geofencing or hardware changes.
+- **Penalties:** the civil penalty cap rises from $300,000 to $1,200,000, the transaction-value multiplier from two to four times, and the limitation period for enforcement becomes ten years.
+- **Deadlines:** the text sets 60-, 90-, 150-, 180-, 210- and 270-day deadlines and a one-year deadline for the chip security requirement. Greenberg Traurig's summary reads these as running from enactment; Commerce's Bureau of Industry and Security (BIS) writes most of the rules.
+
+The AP summary says the bill bans sales of Nvidia's more advanced Blackwell chips to China. We did not find that wording in the part of the bill text we read, so we treat it as the AP's description, not as a verified provision.
 
 ## Why it matters
 
-If the package becomes law, Congress, not only the administration, would set conditions on which AI chips can go to countries of concern, and chips sold abroad could need a way to verify where they are. That matters to chip makers, cloud providers that rent out compute, and resellers.
+If the AP's account holds, Congress rather than the administration will set the baseline conditions for advanced AI chip exports from 1 January. Chip makers, cloud providers that rent compute abroad and resellers will need to watch the BIS rulemaking, since the first final rules (remote access) are due within 60 days of enactment and the chip security rules later in 2027 and 2028.
 
-For people who use AI tools nothing changes today. The next thing to watch is the President's decision and, if it becomes law, how Commerce writes the rules. Some press headlines about a House vote of 197-224 refer to an earlier vote on the defense bill, not to this one.
+For people who use AI tools nothing changes today. The open questions are how BIS defines the security mechanisms, how China responds, and whether the administration slows the rules. Both the signature status and the effective date should be checked against the official enactment record once it is published.
 
 
-> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article. Bill descriptions are the sponsoring offices' own.
+> Disclosure: Claude, made by Anthropic, was one of the AI tools used to research and draft this article. Bill descriptions are from the enrolled text we read and from the AP and law-firm summaries named above.
