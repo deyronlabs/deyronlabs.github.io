@@ -4,7 +4,7 @@ summary: "River AI, a US startup, published River-1-Base on 31 December 2026: a 
 seoTitle: "River-1-Base: 2.66T open-weight model"
 seoDescription: "River AI released River-1-Base on 31 Dec 2026: 2.66T parameters, 15.42T tokens, open weights; benchmark claims are the company's own."
 lang: en
-publishedAt: 2027-01-01T18:20:00Z
+publishedAt: 2027-01-01T19:39:00Z
 entities:
   - River AI
   - River-1-Base
