@@ -4,7 +4,7 @@ summary: "On 27 December 2026 Google DeepMind said it is updating its Generative
 seoTitle: "Google adds Gemini cryptanalysis safeguards"
 seoDescription: "Google DeepMind said on 27 Dec 2026 that Gemini Carbon and Neon now block requests that break widely used cryptography, under an updated use policy."
 lang: en
-publishedAt: 2026-12-28T19:40:00Z
+publishedAt: 2027-01-01T14:46:00Z
 entities:
   - "Google DeepMind"
   - "Google"
