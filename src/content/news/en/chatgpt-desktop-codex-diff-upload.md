@@ -4,7 +4,7 @@ summary: "A researcher reports that ChatGPT Desktop's Codex sent uncommitted cod
 seoTitle: "ChatGPT Desktop sent code diffs, analytics off"
 seoDescription: "A researcher says ChatGPT Desktop's Codex uploaded code diffs with analytics off; OpenAI confirmed a June bug on 31 Dec 2026 and says the data went unused."
 lang: en
-publishedAt: 2027-01-01T18:40:00Z
+publishedAt: 2027-01-01T19:37:00Z
 entities:
   - OpenAI
   - ChatGPT Desktop
