@@ -1,7 +1,7 @@
 ---
-title: "US agencies name the cryptography to retire first: DSA, deprecated Diffie-Hellman groups and pairing-based schemes are 'most vulnerable'"
+title: "US agencies name the cryptography to replace first: DSA, old Diffie-Hellman groups and pairing-based schemes"
 summary: "On 30 December 2026 ODNI, ONCD, NSA, CISA and NIST issued a follow-up joint statement that names the algorithms to move to post-quantum cryptography fastest. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are called the most vulnerable and should be mitigated immediately; some elliptic-curve schemes are listed too. The release gives no numeric deadlines."
-seoTitle: "US agencies name crypto algorithms to replace first"
+seoTitle: "US names crypto algorithms to replace first"
 seoDescription: "A 30 Dec 2026 US joint statement names DSA, deprecated Diffie-Hellman groups and pairing-based crypto as most vulnerable and urges faster migration."
 lang: en
 publishedAt: 2027-01-01T18:00:00Z
