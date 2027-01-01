@@ -4,7 +4,7 @@ summary: "On 31 December 2026 SpaceXSI opened a beta of Grok 5, a 1.8-trillion-p
 seoTitle: "Grok 5 beta: SpaceXSI opens 1.8T model"
 seoDescription: "SpaceXSI opened a Grok 5 beta on 31 December 2026: a 1.8T looped model, API at $2 and $6 per million tokens, 50% off during the beta."
 lang: en
-publishedAt: 2027-01-01T07:00:00Z
+publishedAt: 2027-01-01T14:46:00Z
 entities:
   - SpaceXSI
   - SpaceX
@@ -20,6 +20,7 @@ topics:
   - Pricing
   - Coding
 translationKey: spacexsi-grok-5-beta-early-access
+video: https://www.youtube.com/shorts/VU6-PsBXp1A
 image: /images/news/spacexsi-grok-5-beta-early-access-2027-01-01.jpg
 imageAlt: "Deyron Labs graphic: Grok 5 beta from SpaceXSI; 1.8T-parameter looped model; API $2 input and $6 output per million tokens, 50% off during the beta; Artificial Analysis Intelligence Index 60"
 sources:
