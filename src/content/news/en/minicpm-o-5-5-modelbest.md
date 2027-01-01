@@ -4,7 +4,7 @@ summary: "OpenBMB, the open-source group behind ModelBest, has published MiniCPM
 seoTitle: "MiniCPM-o 5.5: open full-duplex omni model"
 seoDescription: "OpenBMB published MiniCPM-o 5.5 weights under Apache-2.0 on Hugging Face; the lab reports 76.6 on Omni-StreamingEval, unverified independently."
 lang: en
-publishedAt: 2027-01-01T18:00:00Z
+publishedAt: 2027-01-01T14:46:00Z
 entities:
   - ModelBest
   - OpenBMB
