@@ -5,6 +5,7 @@ lang: en
 episode: 12
 publishedAt: 2026-12-31T16:00:00Z
 factsAsOf: 2026-12-31
+video: "https://youtu.be/sNfe3txDGVI"
 durationSeconds: 336
 image: /images/infra/stargate-frontier-shackelford-texas-ai-data-center-ai-infrastructure-12.jpg
 imageAlt: "AI Infrastructure episode 12 cover: Vantage press rendering of the Frontier data center campus in Texas, with the title Stargate Frontier"
