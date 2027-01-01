@@ -4,7 +4,7 @@ summary: "Anthropic says a fraud-prevention test ran in Claude Desktop from 15 t
 seoTitle: "Anthropic removes Claude Desktop fraud test"
 seoDescription: "Anthropic says a Claude Desktop test ran 15-27 Dec 2026 and that chat titles went to vendor Sift by mistake; both are being removed and data deleted."
 lang: en
-publishedAt: 2027-01-01T18:10:00Z
+publishedAt: 2027-01-01T19:38:00Z
 entities:
   - Anthropic
   - Claude Desktop
