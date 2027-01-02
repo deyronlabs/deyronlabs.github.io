@@ -4,7 +4,7 @@ summary: "On 1 January 2027 Arcee AI published two open-weight base models: Neo-
 seoTitle: "Arcee Neo-Flash-Base: 426B open-weight model"
 seoDescription: "Arcee released Neo-Flash-Base (426B, 7.04B active) and Neo-Lite-Base (206B) on 1 Jan 2027 as open-weight base models; benchmarks are Arcee's own."
 lang: en
-publishedAt: 2027-01-02T08:30:00Z
+publishedAt: 2027-01-02T07:54:00Z
 entities:
   - Arcee AI
   - Neo-Flash-Base
