@@ -4,7 +4,7 @@ summary: "OpenAI's public math repository was updated on 31 December 2026 with n
 seoTitle: "OpenAI math repo adds 45 listed papers"
 seoDescription: "OpenAI's math repository added four paper families on 31 Dec 2026, 45 listed by its history file; OpenAI's claims are not independently reviewed."
 lang: en
-publishedAt: 2027-01-02T20:00:00Z
+publishedAt: 2027-01-02T07:53:00Z
 entities:
   - OpenAI
   - openai/math
